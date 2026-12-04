@@ -5,6 +5,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } fr
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { CATEGORIES, sdDate, sdMonth, slugify, TIME_ZONE, type Category, type Overrides, type Story } from "./store.js";
+import { timeLabel } from "./format.js";
 import * as T from "./templates.js";
 
 export const CONTACT_EMAIL = "eltercerelias3@hotmail.com";
@@ -61,11 +62,10 @@ const fmt = (o: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat("es-DO", 
 const dayMonthFmt = fmt({ day: "numeric", month: "long" });
 const weekdayFmt = fmt({ weekday: "long" });
 const dateYearFmt = fmt({ day: "numeric", month: "long", year: "numeric" });
-const timeFmt = fmt({ hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
 const monthFmt = fmt({ month: "long", year: "numeric" });
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
-export const timeLabel = (iso: string) => timeFmt.format(new Date(iso));
+export { timeLabel };
 export const monthLabel = (month: string) => cap(monthFmt.format(new Date(`${month}-15T12:00:00-04:00`)));
 export const categorySlug = (c: Category) => slugify(c);
 

@@ -169,3 +169,11 @@ describe("renderSite", () => {
     expect(items[0].description).toContain("inteligencia artificial");
   });
 });
+
+describe("time labels", () => {
+  it("uses 12-hour time with a. m. / p. m. in Santo Domingo, kept on one line", async () => {
+    const { timeLabel } = await import("./render.js");
+    expect(timeLabel("2026-12-04T23:51:00Z")).toBe("7:51\u00a0p.\u00a0m.");
+    expect(timeLabel("2026-12-04T13:05:00Z")).toBe("9:05\u00a0a.\u00a0m.");
+  });
+});

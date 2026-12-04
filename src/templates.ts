@@ -13,7 +13,7 @@ const root = (base: string) => base || "./";
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
 
 const editionDate = new Intl.DateTimeFormat("es-DO", { timeZone: TIME_ZONE, day: "numeric", month: "short", year: "numeric" });
-const editionTime = new Intl.DateTimeFormat("es-DO", { timeZone: TIME_ZONE, hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+import { timeLabel } from "./format.js";
 
 const BRAND_MARK = `<svg class="brand-mark" viewBox="0 0 24 28" fill="none" aria-hidden="true"><path d="M3 2h7v24H3zM14 2h7v7h-7zM14 13h7v13h-7z" fill="currentColor"/></svg>`;
 
@@ -37,7 +37,7 @@ function head(m: PageMeta): string {
 
 function masthead(m: PageMeta, current: "archivo" | "acerca" | null = null): string {
   const d = new Date(m.generatedAt);
-  return `<a class="skip" href="#contenido">Saltar al contenido</a><div class="masthead-band"><header class="masthead wrap"><div class="brand-row"><div><a class="brand" href="${root(m.base)}">${BRAND_MARK}<span class="brand-name">Barahona al Día</span></a><p class="tagline">Noticias de Barahona, con sus fuentes.</p></div><nav class="utility" aria-label="Enlaces principales"><a href="${m.base}archivo/"${current === "archivo" ? ' aria-current="page"' : ""}>Archivo mensual</a><a href="${m.base}acerca.html"${current === "acerca" ? ' aria-current="page"' : ""}>Acerca</a></nav></div><div class="edition"><span><span class="place">Provincia de Barahona · </span>${esc(editionDate.format(d))}</span><span>Actualizado a las <time datetime="${m.generatedAt}">${editionTime.format(d)}</time><span class="zone"> · Santo Domingo</span></span></div></header></div>`;
+  return `<a class="skip" href="#contenido">Saltar al contenido</a><div class="masthead-band"><header class="masthead wrap"><div class="brand-row"><div><a class="brand" href="${root(m.base)}">${BRAND_MARK}<span class="brand-name">Barahona al Día</span></a><p class="tagline">Noticias de Barahona, con sus fuentes.</p></div><nav class="utility" aria-label="Enlaces principales"><a href="${m.base}archivo/"${current === "archivo" ? ' aria-current="page"' : ""}>Archivo mensual</a><a href="${m.base}acerca.html"${current === "acerca" ? ' aria-current="page"' : ""}>Acerca</a></nav></div><div class="edition"><span><span class="place">Provincia de Barahona · </span>${esc(editionDate.format(d))}</span><span>Actualizado a las <time datetime="${m.generatedAt}">${timeLabel(m.generatedAt)}</time><span class="zone"> · Santo Domingo</span></span></div></header></div>`;
 }
 
 function categoryNav(m: PageMeta, nav: NavVM, active: Category | "Todas" | null): string {
