@@ -182,6 +182,7 @@ async function main(): Promise<void> {
       sensitive,
       place: firstPlace(text),
       sources: [toSource(c, sensitive)],
+      ...(c.image ? { image: { url: c.image, outlet: c.outlet, articleUrl: c.url } } : {}),
       needsResummary: false,
       lastViolations: [],
     };
@@ -198,6 +199,7 @@ async function main(): Promise<void> {
       for (const x of s.sources) x.title = "";
     }
     s.sources.push(toSource(c, s.sensitive));
+    if (!s.image && c.image) s.image = { url: c.image, outlet: c.outlet, articleUrl: c.url };
     if (c.publishedAt < s.publishedAt) s.publishedAt = c.publishedAt;
     s.updatedAt = nowIso;
     if (s.status === "summarized" && newOutlet) s.needsResummary = true;
@@ -238,6 +240,13 @@ async function main(): Promise<void> {
       }
     }
     createStory(c, d.category);
+  }
+
+  // Photos for recent stories that have none yet (e.g. stored before photos were added)
+  for (const s of stories) {
+    if (s.image || now.getTime() - Date.parse(s.publishedAt) > SUMMARIZE_MAX_AGE_MS) continue;
+    const withImage = s.sources.map((src) => itemByUrl.get(src.url)).find((it) => it?.image);
+    if (withImage?.image) s.image = { url: withImage.image, outlet: withImage.outlet, articleUrl: withImage.url };
   }
 
   // Summaries

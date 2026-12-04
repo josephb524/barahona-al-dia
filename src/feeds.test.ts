@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { canonicalUrl, fetchFeed, htmlToText, parseFeed, type FeedSource } from "./feeds.js";
+import { canonicalUrl, fetchFeed, htmlToText, parseFeed, pickImage, type FeedSource } from "./feeds.js";
 
 const SOURCE: FeedSource = { id: "t", name: "Prueba", homepage: "https://example.com/", url: "https://example.com/feed", mode: "tag" };
 
@@ -46,6 +46,35 @@ describe("parseFeed", () => {
   });
   it("rejects an HTML page (bot check) instead of a feed", () => {
     expect(() => parseFeed("<!DOCTYPE html><html><body>Just a moment...</body></html>", SOURCE)).toThrow(/HTML/);
+  });
+});
+
+describe("pickImage", () => {
+  const base = "https://example.com/nota";
+  it("prefers the widest media:content image", () => {
+    const it0 = { "media:content": [{ "@_url": "https://cdn.example.com/a-200.jpg", "@_width": "200" }, { "@_url": "https://cdn.example.com/a-900.jpg", "@_width": "900" }] };
+    expect(pickImage(it0, "", base)).toBe("https://cdn.example.com/a-900.jpg");
+  });
+  it("upscales Blogger thumbnails", () => {
+    const it0 = { "media:thumbnail": { "@_url": "https://blogger.googleusercontent.com/img/b/R29v/AVvX/s72-c/foto.jpg" } };
+    expect(pickImage(it0, "", base)).toBe("https://blogger.googleusercontent.com/img/b/R29v/AVvX/s1200/foto.jpg");
+    const it1 = { "media:thumbnail": { "@_url": "https://blogger.googleusercontent.com/img/a/AVvX=s72-c" } };
+    expect(pickImage(it1, "", base)).toBe("https://blogger.googleusercontent.com/img/a/AVvX=s1200");
+  });
+  it("takes the largest srcset entry from the body and skips junk images", () => {
+    const html = `<img src="https://s.w.org/images/core/emoji/15/svg/1f600.svg"><img src="/up/foto-355x200.jpg" srcset="/up/foto.jpg 1024w, /up/foto-355x200.jpg 355w">`;
+    // the first <img> is an emoji: skipped, the article photo after it is used
+    expect(pickImage({}, html, base)).toBe("https://example.com/up/foto.jpg");
+    const html2 = `<p>x</p><img src="/up/foto-355x200.jpg" srcset="/up/foto.jpg 1024w, /up/foto-355x200.jpg 355w">`;
+    expect(pickImage({}, html2, base)).toBe("https://example.com/up/foto.jpg");
+  });
+  it("only returns http(s) URLs, upgraded to https", () => {
+    expect(pickImage({}, `<img src="javascript:alert(1)">`, base)).toBeUndefined();
+    expect(pickImage({}, `<img src="http://cdn.example.com/f.jpg">`, base)).toBe("https://cdn.example.com/f.jpg");
+  });
+  it("is filled in by parseFeed", () => {
+    const rss = `<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>x</title><item><title>Nota</title><link>https://example.com/n1</link><pubDate>Thu, 03 Dec 2026 14:00:00 +0000</pubDate><media:content medium="image" width="450" url="https://cdn.example.com/n1.jpg"/><description>Texto</description></item></channel></rss>`;
+    expect(parseFeed(rss, SOURCE)[0]?.image).toBe("https://cdn.example.com/n1.jpg");
   });
 });
 

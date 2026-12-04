@@ -22,6 +22,17 @@ const { chromium } = require(path.join(process.env.HOME, '.claude/skills/vibe-as
     const target = /^https?:/.test(f) ? f : 'file://' + path.resolve(f);
     await page.goto(target, { waitUntil: 'networkidle', timeout: 45000 }).catch((e) => console.log('goto', f, e.message.slice(0, 80)));
     await page.evaluate(() => document.fonts && document.fonts.ready).catch(() => {});
+    if (full) {
+      // Scroll through the page so lazy-loaded images load before a full-page shot.
+      await page.evaluate(async () => {
+        for (let y = 0; y < document.body.scrollHeight; y += Math.round(innerHeight * 0.8)) {
+          window.scrollTo(0, y);
+          await new Promise((r) => setTimeout(r, 120));
+        }
+        window.scrollTo(0, 0);
+      }).catch(() => {});
+      await page.waitForLoadState('networkidle').catch(() => {});
+    }
     await page.waitForTimeout(300);
     const name = path.basename(f).replace(/\.html$/, '') + (suffix ? `-${suffix}` : '') + '.png';
     await page.screenshot({ path: path.join(out, name), fullPage: full });

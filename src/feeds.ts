@@ -20,6 +20,8 @@ export type FeedItem = {
   url: string;
   publishedAt: string; // ISO
   text: string; // plain text, ≤4,000 chars, in memory only
+  /** The article's photo URL on the outlet's own server (we link it, never copy it). */
+  image?: string;
 };
 
 export type FeedResult = {
@@ -122,6 +124,53 @@ function toIso(raw: string): string | null {
   return Number.isFinite(t) ? new Date(t).toISOString() : null;
 }
 
+const JUNK_IMAGE = /gravatar|feedburner|emoji|wp-includes|pixel|spacer|1x1|doubleclick|facebook\.com\/tr|\.svg(\?|$)|\/ads?\//i;
+
+/** Blogger serves tiny thumbnails (/s72-c/ or =s72-c); ask for a 1200 px version instead. */
+export function upscaleImage(url: string): string {
+  if (!/blogger\.googleusercontent\.com|bp\.blogspot\.com/.test(url)) return url;
+  return url.replace(/\/s\d+(-c)?\//, "/s1200/").replace(/=s\d+(-c)?(?=$|[?#-])/, "=s1200");
+}
+
+function attrsOf(v: unknown): Record<string, string>[] {
+  const list = Array.isArray(v) ? v : v ? [v] : [];
+  return list.filter((x): x is Record<string, string> => typeof x === "object" && x !== null);
+}
+
+/** Picks the article photo: media:content → enclosure → media:thumbnail → first <img> in the body. */
+export function pickImage(it: Record<string, any>, bodyHtml: string, baseUrl: string): string | undefined {
+  const candidates: string[] = [];
+  const media = attrsOf(it["media:content"])
+    .filter((m) => !m["@_medium"] || m["@_medium"] === "image")
+    .sort((a, b) => Number(b["@_width"] ?? 0) - Number(a["@_width"] ?? 0));
+  candidates.push(...media.map((m) => m["@_url"] ?? ""));
+  candidates.push(...attrsOf(it.enclosure).filter((e) => /^image\//.test(e["@_type"] ?? "")).map((e) => e["@_url"] ?? ""));
+  candidates.push(...attrsOf(it["media:thumbnail"]).map((m) => m["@_url"] ?? ""));
+  for (const [img] of [...bodyHtml.matchAll(/<img\b[^>]*>/gi)].slice(0, 5)) {
+    const attr = (name: string) => new RegExp(`\\s${name}=["']([^"']+)["']`, "i").exec(img)?.[1];
+    const srcset = attr("srcset") ?? attr("data-srcset");
+    if (srcset) {
+      const best = srcset
+        .split(",")
+        .map((part) => part.trim().split(/\s+/))
+        .map(([u, w]) => ({ u: u ?? "", w: Number.parseInt(w ?? "0", 10) || 0 }))
+        .sort((a, b) => b.w - a.w)[0];
+      if (best?.u) candidates.push(best.u);
+    }
+    candidates.push(attr("data-src") ?? "", attr("src") ?? "");
+  }
+  for (const raw of candidates) {
+    if (!raw || JUNK_IMAGE.test(raw)) continue;
+    try {
+      const u = new URL(decodeEntities(raw), baseUrl);
+      if (u.protocol === "https:" || u.protocol === "http:") return upscaleImage(u.toString().replace(/^http:/, "https:"));
+    } catch {
+      /* try the next candidate */
+    }
+  }
+  return undefined;
+}
+
 export function looksLikeHtml(body: string): boolean {
   const head = body.slice(0, 600).toLowerCase();
   return head.includes("<!doctype html") || head.includes("<html");
@@ -150,6 +199,7 @@ export function parseFeed(xml: string, source: FeedSource): FeedItem[] {
       toIso(textOf(it["dc:date"]));
     const body = textOf(it["content:encoded"]) || textOf(it.content) || textOf(it.description) || textOf(it.summary);
     if (!title || !url || !date) continue;
+    const image = pickImage(it, body, url);
     out.push({
       feedId: source.id,
       outlet: source.name,
@@ -158,6 +208,7 @@ export function parseFeed(xml: string, source: FeedSource): FeedItem[] {
       url,
       publishedAt: date,
       text: htmlToText(body).slice(0, MAX_TEXT),
+      ...(image ? { image } : {}),
     });
   }
   return out;

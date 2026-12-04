@@ -1,7 +1,7 @@
 // HTML templates for the chosen design: round 3 "A · En claro" (sea blue / larimar),
 // design/codex-review/round-3/A-*.html. CSS lives in src/site.css (copied to assets/).
 import type { Category } from "./store.js";
-import type { DayGroupVM, NavVM, PageMeta, RowVM, SourceLinkVM, StoryVM } from "./render.js";
+import type { DayGroupVM, NavVM, PageMeta, PhotoVM, RowVM, SourceLinkVM, StoryVM } from "./render.js";
 import { TIME_ZONE } from "./store.js";
 
 export function esc(s: string): string {
@@ -60,18 +60,35 @@ function sourceCount(articles: number, outlets: number): string {
   return articles > outlets ? `${plural(articles, "fuente", "fuentes")} · ${plural(outlets, "medio", "medios")}` : plural(articles, "fuente", "fuentes");
 }
 
+/** Blogger serves any size: ask for a small file for thumbnails (other outlets have one size). */
+export function sizedImage(url: string, px: number): string {
+  if (!/blogger\.googleusercontent\.com|bp\.blogspot\.com/.test(url)) return url;
+  return url.replace(/\/s\d+(-c)?\//, `/s${px}/`).replace(/=s\d+(-c)?(?=$|[?#-])/, `=s${px}`);
+}
+
+/** Photo from the outlet's own server (never copied), always credited; hidden if it fails to load. */
+function figure(img: PhotoVM, cls: string, w: number, h: number, eager = false): string {
+  const src = sizedImage(img.url, eager ? 1200 : 400);
+  return `<figure class="${cls}"><img src="${esc(src)}" alt="" width="${w}" height="${h}" loading="${eager ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>Foto: ${esc(img.outlet)}</figcaption></figure>`;
+}
+
+// The headline link is stretched over the whole card (CSS ::after), so tapping anywhere on
+// the card opens the summary; source chips and the outlet link sit above it and stay tappable.
 function row(r: RowVM): string {
   const meta = `<div class="row-meta"><span class="category-label">${esc(r.category)}</span><time datetime="${r.publishedAt}">${esc(r.timeLabel)}</time></div>`;
   const sources = `<div class="row-sources"><span class="source-count">${sourceCount(r.sourceCount, r.outletCount)}</span>${chips(r.sources)}</div>`;
-  let body: string;
+  const photo = r.image ? (r.lead ? figure(r.image, "row-figure lead-figure", 1200, 675, true) : figure(r.image, "row-figure", 240, 240)) : "";
+  let text: string;
   if (r.kind === "story") {
-    body = `<div class="row-body"><h3><a class="row-headline" href="${esc(r.href)}">${esc(r.headline)}</a></h3>${r.teaser ? `<p class="teaser">${esc(r.teaser)}</p>` : ""}<a class="disclosure" href="${esc(r.href)}">Leer resumen <b aria-hidden="true">→</b></a></div>`;
+    text = `<h3><a class="row-headline stretched" href="${esc(r.href)}">${esc(r.headline)}</a></h3>${r.teaser ? `<p class="teaser">${esc(r.teaser)}</p>` : ""}<span class="disclosure" aria-hidden="true">Leer resumen <b>→</b></span>`;
   } else if (r.kind === "headline") {
-    body = `<div class="row-body"><h3><a class="row-headline original-title" href="${esc(r.href)}" rel="noopener">${esc(r.headline)}</a></h3><p class="external-note"><span class="small-tag">Titular original</span><a href="${esc(r.href)}" rel="noopener">Leer en ${esc(r.sources[r.sources.length - 1]?.outlet ?? "el medio")}</a></p></div>`;
+    text = `<h3><a class="row-headline original-title stretched" href="${esc(r.href)}" rel="noopener">${esc(r.headline)}</a></h3><p class="external-note"><span class="small-tag">Titular original</span><a href="${esc(r.href)}" rel="noopener">Leer en ${esc(r.sources[r.sources.length - 1]?.outlet ?? "el medio")}</a></p>`;
   } else {
-    body = `<div class="row-body"><h3><a class="row-headline" href="${esc(r.href)}" rel="noopener">${esc(r.headline)}</a></h3></div>`;
+    text = `<h3><a class="row-headline stretched" href="${esc(r.href)}" rel="noopener">${esc(r.headline)}</a></h3>`;
   }
-  return `<article class="story-row${r.kind === "sensitive" ? " sensitive" : ""}" data-topic="${esc(r.category)}">${meta}${body}${sources}</article>`;
+  const body = photo ? `<div class="row-body with-figure"><div class="row-text">${text}</div>${photo}</div>` : `<div class="row-body"><div class="row-text">${text}</div></div>`;
+  const cls = ["story-row", r.kind === "sensitive" ? "sensitive" : "", r.image ? "has-image" : "", r.lead ? "lead" : ""].filter(Boolean).join(" ");
+  return `<article class="${cls}" data-topic="${esc(r.category)}">${meta}${body}${sources}</article>`;
 }
 
 function days(groups: DayGroupVM[]): string {
@@ -117,7 +134,7 @@ export function storyPage(m: PageMeta, s: StoryVM, nav: NavVM): string {
   const related = s.related.length
     ? `<section class="related" aria-labelledby="relacionadas"><div class="section-heading"><h2 id="relacionadas">Más de ${esc(s.category)}</h2></div>${s.related.map(row).join("")}</section>`
     : "";
-  return `${head(m)}<body class="story-page">${masthead(m)}${categoryNav(m, nav, s.category)}<main id="contenido" class="wrap"><a class="back-link" href="${root(m.base)}">Todas las noticias</a><div class="article-layout"><article class="article-main"><div class="article-meta" data-topic="${esc(s.category)}"><a class="category-label" href="${esc(s.categoryHref)}">${esc(s.category)}</a><time datetime="${s.publishedAt}">${esc(s.dateLabel)}</time></div><h1 class="article-title">${esc(s.headline)}</h1><div class="article-sources"><span class="source-count">${sourceCount(s.sources.length, s.outlets.length)}</span>${chips(s.outlets)}</div><div class="article-summary"><p>${esc(s.summary)}</p></div><a class="primary" href="${esc(s.primary.url)}" rel="noopener">Leer la nota completa en ${esc(s.primary.outlet)}</a><p class="disclaimer">${AI_LINE}</p><a class="correction" href="${esc(mailto)}">¿Ves un error? Escríbenos</a><nav class="share" aria-label="Compartir noticia"><span>Compartir</span><a href="${esc(`https://wa.me/?text=${enc(`${s.headline} ${s.canonical}`)}`)}" rel="noopener">WhatsApp</a><a href="${esc(`https://www.facebook.com/sharer/sharer.php?u=${enc(s.canonical)}`)}" rel="noopener">Facebook</a></nav></article><section class="sources-panel" aria-labelledby="fuentes"><div class="section-heading"><h2 id="fuentes">Fuentes</h2><span>${plural(s.sources.length, "nota original", "notas originales")}</span></div><ul class="source-list">${sourceList}</ul></section></div>${related}</main>${footer(m)}</body></html>\n`;
+  return `${head(m)}<body class="story-page">${masthead(m)}${categoryNav(m, nav, s.category)}<main id="contenido" class="wrap"><a class="back-link" href="${root(m.base)}">Todas las noticias</a><div class="article-layout"><article class="article-main"><div class="article-meta" data-topic="${esc(s.category)}"><a class="category-label" href="${esc(s.categoryHref)}">${esc(s.category)}</a><time datetime="${s.publishedAt}">${esc(s.dateLabel)}</time></div><h1 class="article-title">${esc(s.headline)}</h1><div class="article-sources"><span class="source-count">${sourceCount(s.sources.length, s.outlets.length)}</span>${chips(s.outlets)}</div>${s.image ? `<figure class="article-figure"><img src="${esc(s.image.url)}" alt="" width="1200" height="675" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>Foto: <a href="${esc(s.image.articleUrl)}" rel="noopener">${esc(s.image.outlet)}</a></figcaption></figure>` : ""}<div class="article-summary"><p>${esc(s.summary)}</p></div><a class="primary" href="${esc(s.primary.url)}" rel="noopener">Leer la nota completa en ${esc(s.primary.outlet)}</a><p class="disclaimer">${AI_LINE}</p><a class="correction" href="${esc(mailto)}">¿Ves un error? Escríbenos</a><nav class="share" aria-label="Compartir noticia"><span>Compartir</span><a href="${esc(`https://wa.me/?text=${enc(`${s.headline} ${s.canonical}`)}`)}" rel="noopener">WhatsApp</a><a href="${esc(`https://www.facebook.com/sharer/sharer.php?u=${enc(s.canonical)}`)}" rel="noopener">Facebook</a></nav></article><section class="sources-panel" aria-labelledby="fuentes"><div class="section-heading"><h2 id="fuentes">Fuentes</h2><span>${plural(s.sources.length, "nota original", "notas originales")}</span></div><ul class="source-list">${sourceList}</ul></section></div>${related}</main>${footer(m)}</body></html>\n`;
 }
 
 function stateShell(m: PageMeta, nav: NavVM, label: string, content: string, current: "archivo" | "acerca" | null = null): string {

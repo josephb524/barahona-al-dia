@@ -16,6 +16,9 @@ on phones, arriving from links shared in Facebook groups and WhatsApp. Many are 
   is handled by fact checks in code, not by a manual approval queue.
 - **Never copy articles or photos.** Our headline plus 2–4 sentences, sources always listed and
   linked, "Leer la nota completa en …" sends readers to the outlet.
+- **Photos (2026-12-04):** the outlet's own photo, shown from the outlet's server and credited,
+  never stored on ours; never on crime or sensitive stories. The whole story card is one tap to
+  the summary (Jose: people may not know to tap "Leer resumen").
 - **Model:** the same Fireworks model as Jose's apps (DeepSeek V4.1 Flash, thinking off).
 - **Hosting:** GitHub Pages under `josephb524`, like his `*-Privacy` sites. Free.
 - **Contact for corrections and removals:** eltercerelias3@hotmail.com (already public on his

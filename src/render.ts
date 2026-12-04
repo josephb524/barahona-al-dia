@@ -24,7 +24,10 @@ export type RowVM = {
   outletCount: number;
   publishedAt: string;
   timeLabel: string;
+  image?: PhotoVM;
+  lead?: boolean;
 };
+export type PhotoVM = { url: string; outlet: string; articleUrl: string };
 export type DayGroupVM = { dateKey: string; dayMonth: string; weekday: string; rows: RowVM[] };
 export type SourceVM = { outlet: string; title: string; url: string };
 export type StoryVM = {
@@ -39,6 +42,7 @@ export type StoryVM = {
   primary: SourceVM;
   related: RowVM[];
   canonical: string;
+  image?: PhotoVM;
 };
 export type PageMeta = {
   title: string;
@@ -106,20 +110,35 @@ function firstSentence(text: string, max = 200): string {
   return s.length > max ? `${s.slice(0, max - 1).trimEnd()}…` : s;
 }
 
+/** Outlet photos are shown only on non-crime, non-sensitive stories, and never for outlets that opted out. */
+function photoFor(s: Story, noImage: Set<string>): PhotoVM | undefined {
+  if (!s.image || s.sensitive || s.category === "Sucesos" || noImage.has(s.image.outlet)) return undefined;
+  return s.image;
+}
+
 /** withDate: rows shown outside a day group (related stories) need the date, not just the time. */
-function rowFor(p: Prepared, base: string, withDate = false): RowVM {
+function rowFor(p: Prepared, base: string, noImage: Set<string>, withDate = false): RowVM {
   const s = p.story;
   const sources = outletLinks(s);
   const when = withDate ? `${dateYearFmt.format(new Date(s.publishedAt))} · ${timeLabel(s.publishedAt)}` : timeLabel(s.publishedAt);
   const common = { category: s.category, sources, sourceCount: s.sources.length, outletCount: sources.length, publishedAt: s.publishedAt, timeLabel: when };
   if (hasPage(p)) {
-    return { ...common, kind: "story", href: `${base}noticias/${s.slug}.html`, external: false, headline: p.headline, teaser: p.summary };
+    const image = photoFor(s, noImage);
+    return { ...common, kind: "story", href: `${base}noticias/${s.slug}.html`, external: false, headline: p.headline, teaser: p.summary, ...(image ? { image } : {}) };
   }
   const src = newestSource(s);
   if (s.sensitive || !src.title) {
     return { ...common, kind: "sensitive", href: src.url, external: true, headline: `${s.category} en ${s.place}: nota de ${src.outlet}` };
   }
-  return { ...common, kind: "headline", href: src.url, external: true, headline: src.title };
+  const image = photoFor(s, noImage);
+  return { ...common, kind: "headline", href: src.url, external: true, headline: src.title, ...(image ? { image } : {}) };
+}
+
+/** The first row with a photo in a list gets the large "lead" treatment. */
+function withLead(rows: RowVM[]): RowVM[] {
+  const i = rows.findIndex((r) => r.image);
+  if (i >= 0) rows[i] = { ...rows[i]!, lead: true };
+  return rows;
 }
 
 function groupByDay(rows: RowVM[]): DayGroupVM[] {
@@ -148,6 +167,7 @@ const xmlEsc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").rep
 export function renderSite(opts: { stories: Story[]; overrides: Overrides; outDir: string; now: Date; siteUrl: string }): void {
   const { outDir, now, siteUrl } = opts;
   const { visible, removed } = prepare(opts.stories, opts.overrides);
+  const noImage = new Set(opts.overrides.noImageOutlets);
   rmSync(outDir, { recursive: true, force: true });
   mkdirSync(outDir, { recursive: true });
   if (existsSync("static")) cpSync("static", outDir, { recursive: true });
@@ -175,13 +195,13 @@ export function renderSite(opts: { stories: Story[]; overrides: Overrides; outDi
         base: "",
         ogType: "website",
       }),
-      { groups: groupByDay(visible.slice(0, HOME_LIMIT).map((p) => rowFor(p, ""))), nav, active: "Todas", heading: null, showArchive: true },
+      { groups: groupByDay(withLead(visible.slice(0, HOME_LIMIT).map((p) => rowFor(p, "", noImage)))), nav, active: "Todas", heading: null, showArchive: true },
     ),
   );
 
   // Category pages
   for (const c of CATEGORIES) {
-    const rows = visible.filter((p) => p.story.category === c).slice(0, HOME_LIMIT).map((p) => rowFor(p, "../"));
+    const rows = withLead(visible.filter((p) => p.story.category === c).slice(0, HOME_LIMIT).map((p) => rowFor(p, "../", noImage)));
     write(
       outDir,
       `categoria/${categorySlug(c)}.html`,
@@ -200,7 +220,7 @@ export function renderSite(opts: { stories: Story[]; overrides: Overrides; outDi
 
   // Archive
   for (const m of nav.months) {
-    const rows = visible.filter((p) => sdMonth(p.story.publishedAt) === m.key).map((p) => rowFor(p, "../"));
+    const rows = visible.filter((p) => sdMonth(p.story.publishedAt) === m.key).map((p) => rowFor(p, "../", noImage));
     write(
       outDir,
       `archivo/${m.key}.html`,
@@ -237,8 +257,9 @@ export function renderSite(opts: { stories: Story[]; overrides: Overrides; outDi
       related: pages
         .filter((o) => o.story.id !== s.id && o.story.category === s.category)
         .slice(0, 4)
-        .map((o) => rowFor(o, "../", true)),
+        .map((o) => rowFor(o, "../", noImage, true)),
       canonical,
+      ...(photoFor(s, noImage) ? { image: photoFor(s, noImage)! } : {}),
     };
     // Sucesos and sensitive stories never put names in previews that travel alone.
     const description = s.category === "Sucesos" || s.sensitive ? `${s.category} en ${s.place}. Resumen con enlaces a las fuentes.` : firstSentence(p.summary!);

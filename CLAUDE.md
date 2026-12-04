@@ -66,11 +66,24 @@ the block; a single failing feed is only logged, never alerted.
 7. Links are relative everywhere; absolute only in `feed.xml`, `sitemap.xml`, `og:` and
    canonical. `404.html` uses the full base path. Dates are America/Santo_Domingo.
 
+## Photos and the whole-card link (added 2026-12-04, Jose's request)
+- Rows are one big link: the headline's `::after` is stretched over the card (`.stretched`), so a
+  tap anywhere opens the summary page; source chips and "Leer en …" sit above it (z-index 1).
+- Photos are the **outlet's own image, hot-linked from the outlet's server, never copied**, always
+  credited "Foto: <outlet>" (Jose chose this over copying after the copyright trade-off).
+  `pickImage` (feeds.ts): media:content → enclosure → media:thumbnail → first real `<img>`
+  (largest srcset). Blogger URLs are resized by token (`s1200` for the lead/story page, `s400`
+  for thumbnails). `referrerpolicy="no-referrer"`, lazy loading, removed on error.
+- **Never shown on Sucesos or sensitive stories** (detainees, victims, minors), and never for an
+  outlet listed in `overrides.json → noImageOutlets` (use it if an outlet objects).
+- Share previews (`og:image`) always use our own `og.png`, never an outlet photo.
+
 ## Corrections and removals (`data/overrides.json`, people only)
 ```json
 { "remove": [{ "id": "2026-12-04-84b8b7d2", "reason": "pedido de la familia" }],
   "correct": [{ "id": "…", "headline": "…", "summary": "…" }],
-  "block": ["https://outlet.example/article-url"] }
+  "block": ["https://outlet.example/article-url"],
+  "noImageOutlets": ["Diario Libre"] }
 ```
 A removed story keeps its URL as a calm "Nota retirada" page with `noindex`. Removed text
 stays in git history; erasing it needs a force-push, which the machine's guardrails block for

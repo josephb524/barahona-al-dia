@@ -53,6 +53,8 @@ const story = (over: Partial<Story> = {}): Story => ({
   ...over,
 });
 
+const story_ = (over: Partial<Story> = {}): Story => story(over);
+
 describe("mergeAllowed", () => {
   it("needs a shared specific within 48 hours, and two for Sucesos", () => {
     const a = "Incendio afecta 12 viviendas en Villa Central";
@@ -108,6 +110,31 @@ describe("summarize", () => {
   });
 });
 
+describe("renderSite — photos and whole-card links", () => {
+  const photo = (outlet = "CDN") => ({ url: "https://cdn.example.com/foto.jpg", outlet, articleUrl: "https://example.com/s1" });
+  const build = (stories: Story[], noImageOutlets: string[] = []) => {
+    const out = mkdtempSync(join(tmpdir(), "bad-photo-"));
+    renderSite({ stories, overrides: { remove: [], correct: [], block: [], noImageOutlets }, outDir: out, now: new Date("2026-12-04T21:30:00Z"), siteUrl: "https://josephb524.github.io/barahona-al-dia/" });
+    return { home: readFileSync(join(out, "index.html"), "utf8"), story: (slug: string) => readFileSync(join(out, `noticias/${slug}.html`), "utf8") };
+  };
+  it("shows the credited outlet photo, makes the card one link, and leads with the first photo", () => {
+    const { home, story } = build([story_({ image: photo() })]);
+    expect(home).toContain('src="https://cdn.example.com/foto.jpg"');
+    expect(home).toContain("Foto: CDN");
+    expect(home).toContain('referrerpolicy="no-referrer"');
+    expect(home).toMatch(/class="story-row has-image lead"/);
+    expect(home).toContain('class="row-headline stretched"');
+    const page = story("2026-12-04-incendio-en-villa-central");
+    expect(page).toContain('class="article-figure"');
+    expect(page).toContain('og:image" content="https://josephb524.github.io/barahona-al-dia/og.png"'); // previews never use outlet photos
+  });
+  it("never shows photos on Sucesos, sensitive stories or opted-out outlets", () => {
+    expect(build([story_({ image: photo(), category: "Sucesos" })]).home).not.toContain("cdn.example.com/foto.jpg");
+    expect(build([story_({ image: photo(), sensitive: true })]).home).not.toContain("cdn.example.com/foto.jpg");
+    expect(build([story_({ image: photo("CDN") })], ["CDN"]).home).not.toContain("cdn.example.com/foto.jpg");
+  });
+});
+
 describe("renderSite", () => {
   it("escapes hostile feed text, writes a parseable feed and a noindex page for removed stories", () => {
     const out = mkdtempSync(join(tmpdir(), "bad-site-"));
@@ -122,7 +149,7 @@ describe("renderSite", () => {
     const removed = story({ id: "2026-12-03-cccc3333", slug: "2026-12-03-nota-retirada", publishedAt: "2026-12-03T10:00:00.000Z" });
     renderSite({
       stories: [story(), hostile, removed],
-      overrides: { remove: [{ id: removed.id }], correct: [], block: [] },
+      overrides: { remove: [{ id: removed.id }], correct: [], block: [], noImageOutlets: [] },
       outDir: out,
       now: new Date("2026-12-04T21:30:00Z"),
       siteUrl: "https://josephb524.github.io/barahona-al-dia/",

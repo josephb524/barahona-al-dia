@@ -51,6 +51,8 @@ export const StorySchema = z.object({
   headline: z.string().optional(),
   summary: z.string().optional(),
   sources: z.array(StorySourceSchema).min(1),
+  /** The outlet's photo, linked from the outlet's server (never copied); credited when shown. */
+  image: z.object({ url: z.string().url(), outlet: z.string(), articleUrl: z.string().url() }).optional(),
   needsResummary: z.boolean().default(false),
   /** Kinds of the last guard violations (no text), for debugging. */
   lastViolations: z.array(z.string()).default([]),
@@ -75,6 +77,8 @@ export const OverridesSchema = z.object({
   remove: z.array(z.object({ id: z.string(), reason: z.string().optional() })).default([]),
   correct: z.array(z.object({ id: z.string(), headline: z.string().optional(), summary: z.string().optional() })).default([]),
   block: z.array(z.string()).default([]),
+  /** Outlets whose photos must not be shown (e.g. after a request from the outlet). */
+  noImageOutlets: z.array(z.string()).default([]),
 });
 export type Overrides = z.infer<typeof OverridesSchema>;
 
@@ -147,7 +151,7 @@ export function loadData(dir: string): Data {
   return {
     stories,
     state: readJson(join(dir, "state.json"), StateSchema, emptyState),
-    overrides: readJson(join(dir, "overrides.json"), OverridesSchema, () => ({ remove: [], correct: [], block: [] })),
+    overrides: readJson(join(dir, "overrides.json"), OverridesSchema, () => ({ remove: [], correct: [], block: [], noImageOutlets: [] })),
   };
 }
 
