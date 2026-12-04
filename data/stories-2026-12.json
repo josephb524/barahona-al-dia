@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-04-92168ade",
+    "createdAt": "2026-12-04T23:43:17.473Z",
+    "publishedAt": "2026-12-04T23:35:57.000Z",
+    "updatedAt": "2026-12-04T23:43:17.473Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Unos 196 jóvenes culminan entrenamiento y firman carta compromiso para ingresar como Policías Auxiliares",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-unos-196-jovenes-culminan.html",
+        "publishedAt": "2026-12-04T23:35:57.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMNTPMLw2EKgOPK8qDUmG5nYUoGMtnWTmaZ82WSsWjOXpKpRKodUsy3RLM3Y4L3tSl_kPeMOMrukRgTzHPO_oTqjT7SE4llKjilN4WmkJQB-EObssm65EFiUgwfeWGcE3QrPcXjBeKp4mkk1JBxijjIKlWZUZoDH8EC0UbNcFBjavAU4ywc-mMKXBUnS8/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-unos-196-jovenes-culminan.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "196 jóvenes de Barahona firman carta compromiso para ingresar a la Policía Auxiliar",
+    "summary": "Un total de 196 jóvenes de Barahona culminaron su formación y firmaron sus cartas compromiso para ingresar como miembros de la Policía Auxiliar, según informó Diario Digital Barahona. El programa contó con el respaldo de la Gobernación de Barahona y la supervisión del coronel José Hernández, director de la Policía Auxiliar. La gobernadora provincial, Oneida Féliz, destacó la integración de la juventud en tareas preventivas y agradeció el apoyo de la ministra de Interior y Policía, Faride Raful, y del presidente Luis Abinader.",
+    "slug": "2026-12-04-196-jovenes-de-barahona-firman-carta-compromiso-para-ingresar-a-la"
+  },
+  {
     "id": "2026-12-04-84b8b7d2",
     "createdAt": "2026-12-04T23:24:58.372Z",
     "publishedAt": "2026-12-04T20:33:34.000Z",
@@ -22,7 +53,12 @@
     "needsResummary": false,
     "lastViolations": [
       "copy"
-    ]
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2Ii1nAW5EqQ_VWArKI8HVp1shTZ_D8uu_CI9cmYkj6oZ7IMCPF9IiSvyt_spSz_fwK2M6Ksu5RsJK2Z6lfnE8ywATEfTvaPV5So2PYQF89YY1UhPvp9RNvXmzZpkV2kK114ZuTZ2mAmS5vFVkPMIk7QtbyuH9_gas3d_DVP7PPKJno3cX6BuSj9tJdLE/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/hospital-jaime-mota-inaugura-la-unidad.html"
+    }
   },
   {
     "id": "2026-12-04-b1ceb68c",
@@ -48,7 +84,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgB5i2Nri2gmHtvViFj__EMMgDOBFF6P-dDInBQuZQyXpgh1LLI92wnH8IZzH3Ox7OPXQcJcNY0WJQPFN0rDYcVkFZqd3DUfbRt5QxxL2xMyFfpt3CoyxWdgQxhUnyNVnt4DoWC-PgrkPvlUBsm1z-4jtDyExUw8jjIiJYgiKYEvvKfSLtH3l5jOCwSMYk/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/uasd-recinto-barahona-celebra-almuerzo.html"
+    }
   },
   {
     "id": "2026-12-04-777b6e9f",
@@ -74,7 +115,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibIRzZbrXATECOqzT3bvRgTFctP-zZGtFVcKzE3k66lL4wE08VWK4ZNp4qARW10zd3I2s-0gL5xdmACrw-OcQiqmTRea-OsZ1-lWDwBK5H_xfc1oAwylKbeWeT7nm1wAzY977nscm4I6-5ri16jc84J9iv6ELbblFRPp-ZXgUj9pJyf6efO1omLgkaXCM/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/sns-y-srsen-fortalecen-la-formacion-del.html"
+    }
   },
   {
     "id": "2026-12-04-e88a67c2",
@@ -100,7 +146,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPMXFhCOaGhlYI5c_GWX06kckPJYAJttbyKbbcCuHrshuz9y411RVi64st3xpP-up7zK7r-5cVQBum8akXjP-bRRPM5d4vfQdf9lgdnGAVz0Me61bz7pZZxR81r7oxOUtO9PJ-8Y-10j_OndrDjwJd6jtvMwnPwi99J7fqDlrdEsFc9duGgzCuqlKkgQ8/s1200/845216c3-ef32-4da9-89be-8ada548a4cee.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-apresa-presunto.html"
+    }
   },
   {
     "id": "2026-12-04-f5d22c64",
@@ -126,7 +177,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDUQxrFTNMJU-iANXL75BKhwwlaeena4hVg8XC-yznAUc0Uko_dgLSXoDYLJfokE2iTV1f-l_xEeNRG3uhRMRjcyyeILxvAcg3qUQFkHjer_2uAezTFEkvXxj7xWrMPhXrwSPRK8KmkRBEE9voFNyOwkGT5CE41pbB7_DBWFNxQCJXsDdyIpA1WXxyUvE/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-con-un-sencillo-pero-emotivo.html"
+    }
   },
   {
     "id": "2026-12-04-d683be39",
@@ -151,7 +207,12 @@
     "needsResummary": false,
     "lastViolations": [
       "copy"
-    ]
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifknPO5ECy56NQCAo-EcmwlCCr2a33__o7E9-H1FX5P9zAMSgeLHcGC39O2_YPSDxKk5MHZXiwZ84K0gIaMKOid9Bl6GVUtovG1IzMdnDUuDDbsfv9Ja1KtHTmxSk8yb4hKgjmP5BzsZomTAqbwZ67lnHd85tvFB9FZwmG6Aq2LxQI5fm2McUIXCaYJtA/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/srsen-capacita-sobre-manejo-morbilidad.html"
+    }
   },
   {
     "id": "2026-12-03-8d6920c4",
@@ -177,7 +238,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFCdyvIo4vX9JHwrZarmrJj_k3X9XYRSsx_o5OHHbRx6eDIxTZkBBIXGxF_Q_mVQc9EVUIVK51s1a3wpIAUPKs2A9pzmkwAGkxNeenyiZH748LfIcrWJeMO1e8VMeC-awpuBQTGLdKuxZgl8_rxVIOCJKTyjEZVPcOq_5TBOzh0LDJmbg8VYBc6cc__kw/s1200/MG_3824-scaled-e1628789703910-1536x818.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/carmen-virgina-felipe-de-la-rosa-por.html"
+    }
   },
   {
     "id": "2026-12-03-7ff26257",
@@ -203,7 +269,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW9mu2UN_F40IACRkMqECOmAWXo3bCAkbbcz1ABZ7IdWop882D728FcwB12I1rgIyYnaJEW8RbcbDrDNgYPeYoOYTRu97W6mRntYK24M9Tksbv9PPViWEOfKgAPBEGxouWR4oiqbwoZg4FhvPV0No8j7jZ_55qLSGzwPxoOmtqAu64g-UZkMk9pYJY3Rg/s1200/943606458_4433690507039893_169750908058663733_n.jfif",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/oriundo-de-barahona-docente-de-la-uasd.html"
+    }
   },
   {
     "id": "2026-12-03-6cfcd02d",
@@ -229,7 +300,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjk_hm4vUsyZaTuVgI5Yo14PVTr2fE3_k5mKrYNq4-dtrdaRFyJvjmHwj0jXvZbOmdEMuXgA9UcLDW8uQWuyxO7nX92yf4lf29JHze4pGn9vAswNLBFtRIxMhdzyRqf7Ba5RbTrM2E8kbPM3skszHm8Z7Srh5CQ_EEAGrzL6u54wSmj_8HQI9qPSPYxy6s/s1200/f19e8a38-e9b9-4430-9b3e-0c03e03802d4.jfif",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/gobierno-construye-plaza-del-cafe-con.html"
+    }
   },
   {
     "id": "2026-12-03-a2f696f2",
@@ -255,7 +331,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglcbiNyqGB6VZB3xG3hSpBfQGGMM6f0HCvujpmpQKjs-XYPJFyC6jxp5nEwyboUOnRY6ttWbXOxDSuwNQRAIRktSppnxEd0Xi4q2r7ziRt28uguZ6YNs1YaC5U5khmA3QCdoppGDQwRvj09bW5PU4Pm6sI141CZeLkZNdYUR6YhxnL6u3GDFGBwBjWCLA/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/utepda-entrega-agroinsumos-mas-de-mil.html"
+    }
   },
   {
     "id": "2026-12-03-07e441ad",
@@ -281,7 +362,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg33vxz5cb4FsXje3m3vvXabD5GLJz_GyFb318bkfu8mKJEQGQPVTw31o8lIwTIqbG-wu2-Ap2HvCKwDnJeq6WEyAWKXj_R0lxXECuS34vhyphenhyphenCUW433vCeE5OPPTWyoDK0NT7szyhyphenhyphenqzzuPIFwlKt3-Je9DNo4OVpJ6Z0FMUKSEjYdMVMk9d9eX48DR0ryE/s1200/watermarked_img_9869934886024327655.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/gestion-de-edgar-feliz-arbona-el-torito_0719518005.html"
+    }
   },
   {
     "id": "2026-12-03-d73dc477",
@@ -307,7 +393,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTgvp_sfC0pAEoAdJeROGEPfzASFzOM4V4HueS9YGbVP6-uAWODA5qpduBHnydiFFkoDh0MqaY5gYRzek9EkarrnMn9EfhaIIPR1ZzqmGhFgDBZSuNKmRdvJ7t5xPuiI3tp50JvyzquNznZIB5-PXOnk6XxBfbAE7jBtnY6YuBS5YMnxra1LbsHr3FONA/s1200/watermarked_img_8353630738840623874.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-barahona-iluminara-el.html"
+    }
   },
   {
     "id": "2026-12-03-973d160e",
@@ -332,7 +423,12 @@
     "needsResummary": false,
     "lastViolations": [
       "copy"
-    ]
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvZoTAZayvQWgb0MCC8x6jff9m5WTCQPJticwBcHiXIEMNb94B3EcOP29cYuik0WYwny6goL_OYg4h0KJy5BjvDOWjcMzRY-TCiV6la0_b78CqGWkNju1oL8xmXUPfVUjZKVIYF8v0TDMfZhlc-sH3jdqkFE1UB0QNzgGPXtWv8JuwrZpOJGDRG8geqK8/s1200/3LtHRktl_400x400.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/edgar-batista-invita-los-barahoneros.html"
+    }
   },
   {
     "id": "2026-12-03-c72caaeb",
@@ -358,7 +454,12 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Ministerio-de-Cultura-entrega-el-Premio-Nacional-de-Historia.jpeg",
+      "outlet": "El Nuevo Diario",
+      "articleUrl": "https://elnuevodiario.com.do/ministerio-de-cultura-entrega-el-premio-nacional-de-historia-a-obra-sobre-el-ingenio-barahona/"
+    }
   },
   {
     "id": "2026-12-02-2a230a6d",
