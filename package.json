@@ -1,0 +1,23 @@
+{
+  "name": "barahona-al-dia",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Noticias de Barahona, República Dominicana: resúmenes con fuentes, publicados en GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "update": "tsx src/update.ts",
+    "render": "tsx src/update.ts --render-only",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

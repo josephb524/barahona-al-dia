@@ -1,0 +1,47 @@
+You are a senior visual and product designer. This is round 2 of the design for the website "Barahona al Día". Read DESIGN-BRIEF.md and sample-stories.json in this folder.
+
+ROUND 1 WAS REJECTED. The attached images are the round-1 directions:
+- "La Gaceta": an editorial serif masthead, green ink on warm paper. The owner saw it in dark mode, as shown in the phone image.
+- "El Malecón": sea-blue cards with a sidebar.
+
+The owner's feedback, word for word: "it's too dark. I don't like the design at all. I want something more modern and professional."
+
+What this means for round 2:
+- Start over. Do not iterate on either round-1 direction, and do not reuse their palettes, masthead treatment or card styling.
+- Light theme only, bright and clean: a white or near-white canvas, crisp contrast, generous but disciplined whitespace.
+- "Modern and professional" here means:
+  - the clarity, typographic confidence and restraint of a top-tier digital news product or a well-designed civic or financial service, not a hobby blog or a newspaper pastiche;
+  - one confident sans-serif system font stack (for example: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif), with weight and size doing the work;
+  - a precise grid and consistent spacing scale;
+  - one restrained accent colour, used sparingly;
+  - a subtle neutral grey scale;
+  - small, well-made details: hairlines, badges, timestamps, source chips.
+- It must not look like a template, a startup landing page or a generic Bootstrap site. Do not imitate any specific real brand.
+- Phones first: the first screen should show the brand, the category navigation (a single horizontally scrollable row on phones) and the first story, without a tall hero.
+- Story rows are compact and scannable, with sources always visible.
+
+PART 1 — Propose 2 or 3 genuinely different modern, professional directions. For each, give:
+- a name and concept;
+- a palette (hex values; light only);
+- a type scale for phone and desktop;
+- the grid;
+- the components;
+- how each edge case in the brief is handled.
+
+PART 2 — For each direction X (A, B, and C if you made three), write these self-contained HTML mockups in this folder:
+- X-home.html. It must include the masthead, the category navigation, the Hoy / Ayer / date groups, the headline-only row, the generic sensitive row, the ~150-character ALL CAPS headline, the 2-source story, and the empty day.
+- X-story.html. Use the six-source fire story and show related stories.
+- X-states.html. Stack the "retirada" page, the 404 page and an Acerca excerpt.
+
+Every file must:
+- be responsive at 390 px and 1280 px;
+- be light theme only;
+- use only the real content of sample-stories.json, with "now" = 2026-12-04 17:30 in Santo Domingo. Do not invent stories, facts, names or numbers.
+
+PART 3 — NOTES.md: for each direction, the concept, the palette as CSS custom properties, the type scale, component specs, and a prompt for a 1200x630 share image (typographic or illustrated, no photos of people). End with your recommendation and why it best answers "more modern and professional".
+
+RULES
+- Only write inside this folder; do not modify anything in rejected/.
+- No external resources of any kind: no web fonts, scripts, or images by URL. Small inline SVG is fine.
+- All interface copy is in Spanish.
+- Quality bar: convincing paid-product quality. Be specific and opinionated.

@@ -1,0 +1,31 @@
+You are a senior visual and product designer. This is round 3 of the design for "Barahona al Día". Read DESIGN-BRIEF.md and sample-stories.json in this folder, then look at approved-layout/. It holds your round-2 directions as HTML and NOTES.md, and the attached images are their screenshots:
+- "A · En claro": white, indigo accent, tab-style categories, sources in their own column.
+- "B · Pulso local": white, rust accent, two-column card grid.
+
+The owner's feedback on round 2, word for word: "now the app looks without color. but the design is better than before".
+
+What this means for round 3:
+- KEEP the round-2 layouts, structure, typography, spacing and components. The owner approved them as better. This is not a redesign.
+- ADD real colour. Today the pages read as almost monochrome white and grey. Give the site a confident, recognisable colour identity, while staying light, modern and professional:
+  - A coloured masthead or header band is welcome. The brand mark and nav can sit on colour. It must not make the page feel dark: the reading area stays light.
+  - Build a colour system for the nine categories (Sucesos, Política, Gobierno y obras, Economía, Deportes, Educación, Salud, Cultura, Comunidad). Each category gets its own colour, used in its tag, a thin accent bar or dot on the row, and the active state of the category nav. Keep it harmonious and calm, not a rainbow of saturated pills. Sucesos must not be alarm red.
+  - Use tinted surfaces where they help: day headers, the sources block, the AI disclosure, the share area, the footer.
+  - Make the primary button, the links and the source chips feel deliberately designed in colour.
+- Ground the palette in Barahona without kitsch:
+  - the Caribbean sea and larimar, the light sky-blue stone found only there;
+  - the green coffee mountains of Polo and the Sierra de Bahoruco;
+  - warm sunset or coral tones from the coast.
+  Pick one primary brand colour and a small supporting set. Do not imitate any real brand.
+- Light theme only (no prefers-color-scheme dark), WCAG AA contrast for all text, including text on coloured bands and tags.
+
+DELIVERABLES (only write inside this folder; do not modify approved-layout/):
+- A-home.html and A-story.html: "En claro" with colour.
+- B-home.html and B-story.html: "Pulso local" with colour.
+- Each must be self-contained, responsive at 390 px and 1280 px, and use only the real content of sample-stories.json ("now" = 2026-12-04 17:30, Santo Domingo).
+- Keep every element and edge case the round-2 versions had: the headline-only row, the generic sensitive row, the long ALL CAPS headline, the 2-source and 6-source stories, the empty day, the AI disclosure and the share links.
+- NOTES.md: for each direction, the full colour system as CSS custom properties (brand, neutrals, the nine category colours with their tag background and text pairs and their contrast ratios), and where each colour is used. End with your recommendation.
+
+RULES
+- No external resources: no web fonts, scripts, or remote images. Small inline SVG is fine.
+- Spanish interface copy.
+- Quality bar: convincing paid-product quality.

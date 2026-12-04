@@ -1,0 +1,11 @@
+node_modules/
+_site/
+.env
+.env.*
+!.env.example
+**/codex-log.txt
+.DS_Store
+scratch/
+# design screenshots and Codex scratch are regenerable (tools/shoot.cjs)
+design/**/*.png
+design/**/.review/

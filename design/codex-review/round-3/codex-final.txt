@@ -1,0 +1,10 @@
+Created both color directions while preserving the approved layouts:
+
+- **A · En claro:** sea blue and larimar — [Home](</Users/josepimentel/Documents/Personal Projects/Web/barahona-al-dia/design/codex-review/round-3/A-home.html>) · [Story](</Users/josepimentel/Documents/Personal Projects/Web/barahona-al-dia/design/codex-review/round-3/A-story.html>)
+- **B · Pulso local:** mountain green and coral — [Home](</Users/josepimentel/Documents/Personal Projects/Web/barahona-al-dia/design/codex-review/round-3/B-home.html>) · [Story](</Users/josepimentel/Documents/Personal Projects/Web/barahona-al-dia/design/codex-review/round-3/B-story.html>)
+
+[NOTES.md](</Users/josepimentel/Documents/Personal Projects/Web/barahona-al-dia/design/codex-review/round-3/NOTES.md>) includes the complete palettes, category pairs, contrast ratios and recommendation: **A**.
+
+All 95 checked color pairs meet AA. Content and edge cases are preserved; `approved-layout/` is untouched.
+
+Visual verification at 390 and 1280 px remains pending because browser access was blocked.

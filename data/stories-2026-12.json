@@ -1,0 +1,375 @@
+[
+  {
+    "id": "2026-12-04-84b8b7d2",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-04T20:33:34.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Salud",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "HOSPITAL JAIME MOTA inaugura la Unidad de Endoscopía en honor a la Dra. Virgilina Corniel",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/hospital-jaime-mota-inaugura-la-unidad.html",
+        "publishedAt": "2026-12-04T20:33:34.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-04-b1ceb68c",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-04T20:08:10.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "UASD Recinto Barahona celebra Almuerzo Especial Navideño para sus estudiantes.",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/uasd-recinto-barahona-celebra-almuerzo.html",
+        "publishedAt": "2026-12-04T20:08:10.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "UASD Recinto Barahona celebra almuerzo navideño para estudiantes",
+    "summary": "La UASD Recinto Barahona realizó un Almuerzo Especial Navideño dedicado a sus estudiantes, encabezado por la directora general Ana Lucía Beltré y la maestra Ericsonni Matos, encargada de Bienestar Estudiantil. Según el Diario Digital Barahona, la actividad incluyó un espacio de confraternidad y contó con el respaldo de los Comedores Económicos del Gobierno Dominicano.",
+    "slug": "2026-12-04-uasd-recinto-barahona-celebra-almuerzo-navideno-para-estudiantes"
+  },
+  {
+    "id": "2026-12-04-777b6e9f",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-04T13:36:05.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "SNS Y SRSEN fortalecen la formación del personal médico con la inducción de 24 nuevos pasantes",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/sns-y-srsen-fortalecen-la-formacion-del.html",
+        "publishedAt": "2026-12-04T13:36:05.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "SNS y Servicio Regional Enriquillo reciben 24 médicos pasantes tras inducción de tres días",
+    "summary": "El Servicio Regional de Salud Enriquillo recibió a 24 médicos pasantes de nuevo ingreso que completaron una jornada de inducción de tres días, según informó Diario Digital Barahona. La actividad fue encabezada por el director regional Alfonzo Herasme, bajo las directrices del director ejecutivo del SNS, Julio César Landrón. Los pasantes recibieron orientaciones sobre procedimientos institucionales, protocolos de atención y funcionamiento de los establecimientos de salud.",
+    "slug": "2026-12-04-sns-y-servicio-regional-enriquillo-reciben-24-medicos-pasantes-tras"
+  },
+  {
+    "id": "2026-12-04-e88a67c2",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-04T13:28:43.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*POLICIA NACIONAL apresa a presunto responsable de herir de bala a otro durante conflicto social en Barahona y ocupa arma de fuego utilizada.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-apresa-presunto.html",
+        "publishedAt": "2026-12-04T13:28:43.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Apresan a un hombre señalado de herir de bala a otro durante un conflicto social en Barahona",
+    "summary": "La Policía Nacional apresó a un hombre señalado como presunto responsable de herir de bala a otra persona durante un conflicto social en Barahona, según informó el Departamento de Investigaciones Criminales (DICRIM). El detenido fue identificado como Luis José Vargas Cedeño, de 26 años, y la persona herida como Wilfred Féliz, en un incidente registrado el 2 de diciembre de 2026. Los agentes lograron la entrega voluntaria de una pistola Beretta calibre 9 milímetros, presuntamente utilizada en el hecho. El detenido será puesto a disposición del Ministerio Público.",
+    "slug": "2026-12-04-apresan-a-un-hombre-senalado-de-herir-de-bala-a-otro-durante-un"
+  },
+  {
+    "id": "2026-12-04-f5d22c64",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-04T13:23:04.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Con un sencillo, pero emotivo acto, quedó formalmente inaugurada este jueves la Feria del Larimar y Ruta Mipymes 2026 del Ministerio de Industria, Comercio y Mipymes (MICM)",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-con-un-sencillo-pero-emotivo.html",
+        "publishedAt": "2026-12-04T13:23:04.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Inaugurada en Barahona la Feria del Larimar y Ruta Mipymes 2026",
+    "summary": "La Feria del Larimar y Ruta Mipymes 2026 del Ministerio de Industria, Comercio y Mipymes (MICM) quedó inaugurada este jueves en el malecón de Barahona, según Diario Digital Barahona. El evento se extiende hasta el sábado 5 de diciembre, con entrada libre, en la avenida Enriquillo, frente al Hotel Guarocuya. Durante el acto fue reconocida la gobernadora provincial Oneida Féliz Medina. La feria incluye exposiciones, bazares, encuentros de negocios, asesorías y capacitaciones.",
+    "slug": "2026-12-04-inaugurada-en-barahona-la-feria-del-larimar-y-ruta-mipymes-2026"
+  },
+  {
+    "id": "2026-12-04-d683be39",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-04T12:58:06.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Salud",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "SRSEN capacita sobre Manejo Morbilidad y la Prevención y la Discapacidad Vinculada a la Filariasis Enfática",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/srsen-capacita-sobre-manejo-morbilidad.html",
+        "publishedAt": "2026-12-04T12:58:06.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-03-8d6920c4",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-04T02:57:13.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Bahoruco",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "CARMEN VIRGINA FELIPE DE LA ROSA, POR BARAHONA: El Consejo Superior del Ministerio Público escoge a 37 nuevos titulares de diferentes dependencias",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/carmen-virgina-felipe-de-la-rosa-por.html",
+        "publishedAt": "2026-12-04T02:57:13.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "CSMP escoge 37 nuevos titulares de fiscalías y procuradurías; Carmen Virginia Felipe de la Rosa por Barahona",
+    "summary": "El Consejo Superior del Ministerio Público escogió a 37 nuevos titulares de fiscalías, procuradurías regionales y especializadas, y oficinas de Abogado del Estado, según Diario Digital Barahona. Entre los designados figuran Carmen Virginia Felipe de la Rosa (Barahona) y Wandy Ramírez Adames (Barahona). En el concurso interno participaron 195 fiscales y 161 pasaron a la última fase.",
+    "slug": "2026-12-03-csmp-escoge-37-nuevos-titulares-de-fiscalias-y-procuradurias-carmen"
+  },
+  {
+    "id": "2026-12-03-7ff26257",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-04T02:29:22.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ORIUNDO DE BARAHONA: Docente de la UASD es seleccionado en el prestigioso programa Google PhD Fellowship 2026",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/oriundo-de-barahona-docente-de-la-uasd.html",
+        "publishedAt": "2026-12-04T02:29:22.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Docente de la UASD oriundo de Barahona es seleccionado en el programa Google PhD Fellowship 2026",
+    "summary": "El maestro Roberto De León Martínez, docente de la Escuela de Informática de la UASD y oriundo de Barahona, fue seleccionado entre los 138 beneficiarios del programa Google PhD Fellowship 2026, según Diario Digital Barahona. Sus investigaciones se centran en el procesamiento del lenguaje natural y la confiabilidad de los agentes autónomos. El rector Jorge Asjana David felicitó al catedrático por el reconocimiento.",
+    "slug": "2026-12-03-docente-de-la-uasd-oriundo-de-barahona-es-seleccionado-en-el-programa"
+  },
+  {
+    "id": "2026-12-03-6cfcd02d",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-04T02:16:12.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Polo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "GOBIERNO construye Plaza del Café con inversión superior a RD$31 millones en Polo",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/gobierno-construye-plaza-del-cafe-con.html",
+        "publishedAt": "2026-12-04T02:16:12.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Gobierno construye Plaza del Café en Polo con inversión superior a RD$31 millones",
+    "summary": "El Gobierno dominicano construye la Plaza del Café en Polo, Barahona, con una inversión superior a los 31 millones de pesos, según Diario Digital Barahona. La obra incluye un monumento al café, salón de eventos, áreas recreativas y cuatro quioscos comerciales. También se reparó y amplió el Mercado Municipal de Polo. La alcaldesa Danilsa Cuevas destacó el respaldo del Gobierno central para el desarrollo del municipio.",
+    "slug": "2026-12-03-gobierno-construye-plaza-del-cafe-en-polo-con-inversion-superior-a-rd"
+  },
+  {
+    "id": "2026-12-03-a2f696f2",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-03T23:19:04.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Paraíso",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "UTEPDA entrega agroinsumos a más de mil productores agrícolas de Paraíso y otras comunidades de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/utepda-entrega-agroinsumos-mas-de-mil.html",
+        "publishedAt": "2026-12-03T23:19:04.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "UTEPDA entrega agroinsumos a más de mil productores agrícolas en Barahona",
+    "summary": "La Unidad Técnica Ejecutora de Proyectos de Desarrollo Agroforestal (UTEPDA) entregó agroinsumos a más de mil productores agrícolas de comunidades de la parte oriental de la Sierra Bahoruco, en Barahona. Según la fuente, la jornada contempla la distribución de abono granulado y fertilizantes líquidos para 1,095 productores. El director ejecutivo de la entidad, Nídio Encarnación, encabezó la actividad.",
+    "slug": "2026-12-03-utepda-entrega-agroinsumos-a-mas-de-mil-productores-agricolas-en"
+  },
+  {
+    "id": "2026-12-03-07e441ad",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-03T21:33:48.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Cultura",
+    "status": "pending",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "GESTIÓN DE EDGAR FELIZ ARBONA: El Torito, Omega, Sexappeal y Ruth La Cantante encabezan la jornada navideña “Navidad 360” en el malecón de Barahona este domingo 6 de diciembre",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/gestion-de-edgar-feliz-arbona-el-torito_0719518005.html",
+        "publishedAt": "2026-12-03T21:33:48.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-03-d73dc477",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-03T16:06:41.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Comunidad",
+    "status": "pending",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALCALDÍA DE BARAHONA iluminará el Parque Central y celebrará un aguinaldo navideño este lunes",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-barahona-iluminara-el.html",
+        "publishedAt": "2026-12-03T16:06:41.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-03-973d160e",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-03T15:19:55.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Deportes",
+    "status": "pending",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "EDGAR BATISTA invita a los barahoneros a participar en el Octavo Ceremonial del Pabellón de la Fama del Deporte de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/edgar-batista-invita-los-barahoneros.html",
+        "publishedAt": "2026-12-03T15:19:55.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-03-c72caaeb",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-03T13:31:28.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Cultura",
+    "status": "pending",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "El Nuevo Diario",
+        "title": "Ministerio de Cultura entrega el Premio Nacional de Historia a obra sobre el Ingenio Barahona",
+        "url": "https://elnuevodiario.com.do/ministerio-de-cultura-entrega-el-premio-nacional-de-historia-a-obra-sobre-el-ingenio-barahona/",
+        "publishedAt": "2026-12-03T13:31:28.000Z",
+        "feedId": "elnuevodiario",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-02-2a230a6d",
+    "createdAt": "2026-12-04T23:24:58.372Z",
+    "publishedAt": "2026-12-02T17:57:20.000Z",
+    "updatedAt": "2026-12-04T23:24:58.372Z",
+    "category": "Salud",
+    "status": "pending",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Canoa",
+    "sources": [
+      {
+        "outlet": "N Digital",
+        "title": "",
+        "url": "https://n.com.do/2026/12/02/denuncian-presunta-mala-calidad-de-leche-en-centro-educativo-de-barahona/",
+        "publishedAt": "2026-12-02T17:57:20.000Z",
+        "feedId": "ndigital",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  }
+]

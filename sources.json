@@ -1,0 +1,13 @@
+[
+  { "id": "elnuevodiario", "name": "El Nuevo Diario", "homepage": "https://elnuevodiario.com.do/", "url": "https://elnuevodiario.com.do/tag/barahona/feed/", "mode": "tag" },
+  { "id": "noticiassin", "name": "Noticias SIN", "homepage": "https://noticiassin.com/", "url": "https://noticiassin.com/tag/barahona/feed/", "mode": "tag" },
+  { "id": "cdn", "name": "CDN", "homepage": "https://cdn.com.do/", "url": "https://cdn.com.do/temas/barahona/feed/", "mode": "tag" },
+  { "id": "ndigital", "name": "N Digital", "homepage": "https://n.com.do/", "url": "https://n.com.do/tag/barahona/feed/", "mode": "tag" },
+  { "id": "eldinero", "name": "elDinero", "homepage": "https://www.eldinero.com.do/", "url": "https://www.eldinero.com.do/tag/barahona/feed/", "mode": "tag" },
+  { "id": "diariolibre", "name": "Diario Libre", "homepage": "https://www.diariolibre.com/", "url": "https://www.diariolibre.com/rss/actualidad.xml", "mode": "filter" },
+  { "id": "lalupadelsur", "name": "La Lupa del Sur", "homepage": "https://lalupadelsur.com/", "url": "https://lalupadelsur.com/feed/", "mode": "filter" },
+  { "id": "cdn-enriquillo", "name": "CDN", "homepage": "https://cdn.com.do/", "url": "https://cdn.com.do/temas/region-enriquillo/feed/", "mode": "filter" },
+  { "id": "ndigital-enriquillo", "name": "N Digital", "homepage": "https://n.com.do/", "url": "https://n.com.do/tag/region-enriquillo/feed/", "mode": "filter" },
+  { "id": "elnuevodiario-sur", "name": "El Nuevo Diario", "homepage": "https://elnuevodiario.com.do/", "url": "https://elnuevodiario.com.do/tag/region-sur/feed/", "mode": "filter" },
+  { "id": "diariodigitalbarahona", "name": "Diario Digital Barahona", "homepage": "https://diariodigitalbarahona.blogspot.com/", "url": "https://diariodigitalbarahona.blogspot.com/feeds/posts/default?alt=rss", "mode": "local" }
+]

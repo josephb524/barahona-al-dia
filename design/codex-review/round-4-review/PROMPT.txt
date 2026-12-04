@@ -1,0 +1,30 @@
+You are reviewing the production build of the website "Barahona al Día" against its approved design. Do not be polite and do not reward effort. Judge only what you see in the attached screenshots and in the files in build/.
+
+CONTEXT
+- A Spanish-language news site, only about Barahona province, Dominican Republic.
+- Readers are mostly on phones, opening links shared in Facebook groups and WhatsApp; many are over 40.
+- Every 30 minutes it collects stories from Dominican outlets and writes a short neutral summary with AI help, after the facts are checked in code. Every source is listed and linked.
+- The approved design is round 3, direction "A · En claro", with sea blue and larimar: build/approved-mockup-A-home.html and build/approved-mockup-A-story.html.
+- The production pages are build/index.html (home), build/noticias/story-plaza-del-cafe.html (a summarized story), build/noticias/story-sucesos.html (a crime story), build/categoria-salud.html, build/acerca.html and build/404.html. The single stylesheet is build/site.css.
+- The screenshots are the real pages with this week's real content. The phone shots are 390 px wide at 2x, the desktop shots 1280 px. They were taken with the device in dark mode on purpose: the site must stay light.
+
+DELIBERATE PRODUCTION CHANGES (judge whether they are executed well, not whether to make them):
+1. The category tabs are links to static category pages instead of JS filter buttons, so they work without JavaScript and can be shared.
+2. Each summarized row's headline links to its own story page; the row shows a 2-line teaser and a "Leer resumen +" link.
+3. Rows whose summary failed the fact checks show the outlet's original headline, tagged "Titular original", and link straight to the outlet.
+4. The category navigation also appears on story, Acerca and 404 pages.
+5. Day labels ("Hoy", "Ayer") are computed in the browser; the server renders the absolute date.
+
+FACTS NOT UP FOR REVIEW
+The name; Spanish copy; light theme only; no news photos; the sources always visible; the AI disclosure line; the sea-blue/larimar palette and the category colours from the approved design; no external fonts or scripts.
+
+WHAT TO DO
+1. Score the build from 1 to 10, where 5 = credible prototype and 8 = convincing paid-product quality. Score phone and desktop separately.
+2. List every defect, most important first. For each, give:
+   - the page and screenshot it is in;
+   - why it matters to these readers;
+   - the exact fix, as a CSS edit (selector plus properties, against build/site.css) or an HTML edit (the element and the change).
+   Include faithfulness gaps against the approved mockups that make the build worse, not mere differences.
+3. Say whether this is ready to launch ("Start publishing") or what must be fixed first.
+
+Write your answer in Markdown. Do not edit any files.

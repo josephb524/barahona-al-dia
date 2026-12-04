@@ -1,0 +1,12 @@
+Creé dos direcciones nuevas y sus seis maquetas:
+
+| Dirección | Portada | Noticia | Estados |
+|---|---|---|---|
+| **A · En claro** | [Abrir](A-home.html) | [Abrir](A-story.html) | [Abrir](A-states.html) |
+| **B · Pulso local** | [Abrir](B-home.html) | [Abrir](B-story.html) | [Abrir](B-states.html) |
+
+[NOTES.md](NOTES.md) contiene conceptos, paletas, tipografía, retículas, componentes, casos límite y prompts para las imágenes compartidas.
+
+**Recomiendo A:** facilita la lectura rápida y hace más clara la procedencia de cada noticia.
+
+Contenido, enlaces, filtros y contraste comprobados. La revisión visual en navegador quedó pendiente por restricciones del entorno. `rejected/` no se modificó.

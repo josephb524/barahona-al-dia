@@ -1,0 +1,10 @@
+Creé las dos direcciones y los seis mockups autocontenidos, con diseño adaptable y modo oscuro:
+
+| Dirección | Inicio | Noticia | Estados |
+|---|---|---|---|
+| **A · La Gaceta** — editorial, serif y verde | [Abrir](<./A-home.html>) | [Abrir](<./A-story.html>) | [Abrir](<./A-states.html>) |
+| **B · El Malecón** — servicio, sans y azul | [Abrir](<./B-home.html>) | [Abrir](<./B-story.html>) | [Abrir](<./B-states.html>) |
+
+[NOTES.md](<./NOTES.md>) contiene conceptos, paletas, tipografía, componentes, casos límite y prompts de imágenes.
+
+Recomiendo **La Gaceta** por su identidad editorial y lectura tranquila. Verifiqué contenido, enlaces internos, sintaxis y contraste AA. La inspección visual en navegador quedó bloqueada por el entorno.

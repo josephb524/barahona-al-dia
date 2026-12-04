@@ -1,0 +1,105 @@
+# Rebuilds Barahona al Día every 30 minutes: fetch feeds → summarize → commit data/ → deploy Pages.
+# Pages source is "GitHub Actions" (not a branch): pushes made with GITHUB_TOKEN never trigger a
+# branch-based Pages build, so this workflow deploys the built site itself.
+name: Actualizar noticias
+
+on:
+  schedule:
+    - cron: "7,37 * * * *" # every 30 min, off the busy top of the hour
+    - cron: "23 6 * * 1" # weekly keep-alive (GitHub pauses schedules after 60 days without activity)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "design/**", "**.md"]
+
+permissions: {}
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write # commit data/
+      issues: write # health alerts
+      actions: write # weekly keep-alive
+    outputs:
+      health: ${{ steps.update.outputs.health }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # a queued scheduled run must see the previous run's data commit
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - id: update
+        name: Run the pipeline
+        env:
+          FIREWORKS_API_KEY: ${{ secrets.FIREWORKS_API_KEY }}
+        run: npx tsx src/update.ts
+
+      - name: Commit data/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "no data changes"; exit 0; fi
+          git commit -q -m "Actualizar noticias $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            if git pull --rebase -q origin main && git push -q origin HEAD:main; then exit 0; fi
+            sleep $((i * 5))
+          done
+          echo "::error::push failed after 3 tries; not deploying so the site never runs ahead of git"
+          exit 1
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - name: Open or update the health alert
+        if: steps.update.outputs.alert == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEALTH: ${{ steps.update.outputs.health }}
+        run: |
+          body="La actualización automática reporta \`$HEALTH\` en 3 o más ejecuciones seguidas. Registro: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          gh label create pipeline-health --color B60205 --description "Alertas automáticas" --force >/dev/null 2>&1 || true
+          n=$(gh issue list --label pipeline-health --state open --json number --jq '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" --body "$body"; else gh issue create --title "Barahona al Día: la actualización falla ($HEALTH)" --label pipeline-health --body "$body"; fi
+
+      - name: Close the health alert on recovery
+        if: steps.update.outputs.recovered == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --label pipeline-health --state open --json number --jq '.[].number'); do
+            gh issue close "$n" --comment "Recuperado: la actualización volvió a funcionar."
+          done
+
+      - name: Keep the schedule alive
+        if: github.event.schedule == '23 6 * * 1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow enable update.yml || true
+
+  deploy:
+    needs: build
+    if: vars.PUBLISH_LIVE == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

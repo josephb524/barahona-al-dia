@@ -1,0 +1,36 @@
+You are a senior visual and product designer. Read DESIGN-BRIEF.md and sample-stories.json in this folder, then design the website "Barahona al Día".
+
+PART 1 — DIRECTIONS
+Propose 2 or 3 genuinely different design directions, not variations of one idea. For each, decide:
+- a name and a one-paragraph concept;
+- a palette with hex values for light and dark mode;
+- typography (system font stacks only), with sizes and line heights for phone and desktop;
+- the layout grid;
+- the components: masthead, story row, source indicator, category chip, source list, primary button, share links;
+- how it handles every edge case listed in the brief.
+
+PART 2 — BUILD EACH DIRECTION
+For each direction X (A, B, and C if you made three), write these self-contained HTML mockups in this folder:
+- X-home.html. It must include the masthead, the category chips, the Hoy / Ayer / date groups, the headline-only row, the generic sensitive row, the ~150-character ALL CAPS headline, the story with 2 sources, and the empty day (2026-11-30).
+- X-story.html. Use the six-source fire story and show related stories.
+- X-states.html. Stack the "retirada" page, the 404 page and an excerpt of the Acerca page.
+
+Every file must:
+- be responsive and look right at 390 px and at 1280 px wide;
+- support light and dark mode with prefers-color-scheme;
+- use only the real content in sample-stories.json, with "now" = 2026-12-04 17:30 in Santo Domingo. Do not invent stories, facts, names or numbers.
+
+PART 3 — NOTES.md
+For each direction, write:
+- the concept;
+- the palette as CSS custom properties, light and dark;
+- the type scale;
+- the component specs;
+- a prompt for a 1200x630 share image (no photos of people; our own illustration or typographic card).
+End with which direction you think is strongest, and why.
+
+RULES
+- Only write inside this folder.
+- No external resources of any kind: no web fonts, scripts, or images by URL. Small inline SVG is fine.
+- All interface copy is in Spanish.
+- Quality bar: convincing, paid-product quality, not a template. Be specific and opinionated.

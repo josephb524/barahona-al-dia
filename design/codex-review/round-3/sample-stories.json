@@ -1,0 +1,185 @@
+{
+  "_note": "Real Barahona stories from the week of 2026-11-29 to 2026-12-04, as the pipeline will show them. Headlines and summaries in 'summarized' items are our own sample text written from the outlets' published facts; 'sourceTitle' is each outlet's real headline. Links point to outlet homepages because this file only feeds the design mockups.",
+  "now": "2026-12-04T17:30:00-04:00",
+  "stories": [
+    {
+      "status": "summarized",
+      "category": "Salud",
+      "publishedAt": "2026-12-04T16:33:00-04:00",
+      "headline": "Hospital Jaime Mota abre unidad de endoscopía para la Región Enriquillo",
+      "summary": "El Hospital Regional Universitario Jaime Mota puso en funcionamiento una nueva Unidad de Endoscopía, climatizada y con equipos modernos, para atender a pacientes de la Región Enriquillo. La unidad lleva el nombre de la doctora Virgilina Corniel, según Diario Digital Barahona.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "HOSPITAL JAIME MOTA inaugura la Unidad de Endoscopía en honor a la Dra. Virgilina Corniel", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Educación",
+      "publishedAt": "2026-12-04T16:08:00-04:00",
+      "headline": "UASD Barahona celebra un almuerzo navideño con sus estudiantes",
+      "summary": "La UASD Recinto Barahona ofreció un almuerzo especial a sus estudiantes como parte de sus actividades de Navidad. La actividad la encabezó la directora general del recinto, Ana Lucía Beltré.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "UASD Recinto Barahona celebra Almuerzo Especial Navideño para sus estudiantes.", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "headline_only",
+      "category": "Sucesos",
+      "publishedAt": "2026-12-04T09:28:00-04:00",
+      "note": "Headline-only row: no summary page; the row links straight to the outlet and shows the outlet's own headline. This one is also the long-headline case (about 150 characters).",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "POLICIA NACIONAL apresa a presunto responsable de herir de bala a otro durante conflicto social en Barahona y ocupa arma de fuego utilizada.", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Salud",
+      "publishedAt": "2026-12-04T09:36:00-04:00",
+      "headline": "Salud Enriquillo recibe 24 nuevos médicos pasantes",
+      "summary": "El Servicio Regional de Salud Enriquillo hizo la inducción de 24 nuevos médicos pasantes que trabajarán en los centros de salud de la Región VI. La iniciativa busca fortalecer el personal y la calidad de los servicios, según Diario Digital Barahona.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "SNS Y SRSEN fortalecen la formación del personal médico con la inducción de 24 nuevos pasantes", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Economía",
+      "publishedAt": "2026-12-04T09:23:00-04:00",
+      "headline": "Abre la Feria del Larimar y Ruta Mipymes en el malecón de Barahona",
+      "summary": "El Ministerio de Industria, Comercio y Mipymes inauguró la Feria del Larimar y Ruta Mipymes 2026 en la avenida Enriquillo, frente al Hotel Guarocuya. La feria reúne a emprendedores y autoridades y se celebra del jueves 3 al sábado 5 de diciembre.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "BARAHONA: Con un sencillo, pero emotivo acto, quedó formalmente inaugurada este jueves la Feria del Larimar y Ruta Mipymes 2026 del Ministerio de Industria, Comercio y Mipymes (MICM)", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Gobierno y obras",
+      "publishedAt": "2026-12-03T22:16:00-04:00",
+      "headline": "Gobierno construye la Plaza del Café en Polo con más de RD$31 millones",
+      "summary": "El Gobierno construye en Polo la Plaza del Café, una obra con una inversión superior a RD$31 millones. Según Diario Digital Barahona, busca reconocer la tradición cafetalera del municipio e impulsar su desarrollo económico, cultural y turístico.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "GOBIERNO construye Plaza del Café con inversión superior a RD$31 millones en Polo", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Política",
+      "publishedAt": "2026-12-03T22:57:00-04:00",
+      "headline": "Ministerio Público escoge 37 nuevos titulares; Barahona entre las designaciones",
+      "summary": "El Consejo Superior del Ministerio Público escogió a 37 nuevos titulares de fiscalías, procuradurías y oficinas del país cuyos períodos habían vencido. Diario Digital Barahona destacó la designación correspondiente a Barahona, y Diario Libre informó del conjunto de nombramientos.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "CARMEN VIRGINA FELIPE DE LA ROSA, POR BARAHONA: El Consejo Superior del Ministerio Público escoge a 37 nuevos titulares de diferentes dependencias", "url": "https://diariodigitalbarahona.blogspot.com/" },
+        { "outlet": "Diario Libre", "sourceTitle": "Consejo Superior del Ministerio Público designa nuevos fiscales", "url": "https://www.diariolibre.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Economía",
+      "publishedAt": "2026-12-03T19:19:00-04:00",
+      "headline": "Más de mil productores de Paraíso reciben agroinsumos",
+      "summary": "La Unidad Técnica Ejecutora de Proyectos de Desarrollo Agroforestal entregó agroinsumos a más de mil productores de Paraíso y otras comunidades de la Sierra Bahoruco. La jornada incluye la distribución de 2,884 quintales de abono.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "UTEPDA entrega agroinsumos a más de mil productores agrícolas de Paraíso y otras comunidades de Barahona", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Cultura",
+      "publishedAt": "2026-12-03T17:33:00-04:00",
+      "headline": "El Torito y Omega, entre los artistas de Navidad 360 en el malecón",
+      "summary": "El Torito, Omega, Sexappeal y Ruth La Cantante encabezarán “Navidad 360”, una jornada artística y festiva en el malecón de Barahona el domingo 6 de diciembre a partir de las 6:00 de la tarde.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "GESTIÓN DE EDGAR FELIZ ARBONA: El Torito, Omega, Sexappeal y Ruth La Cantante encabezan la jornada navideña “Navidad 360” en el malecón de Barahona este domingo 6 de diciembre", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Comunidad",
+      "publishedAt": "2026-12-03T12:06:00-04:00",
+      "headline": "Barahona encenderá las luces de Navidad del Parque Central el lunes",
+      "summary": "La Alcaldía de Barahona encenderá las luces de Navidad del Parque Central el lunes 7 de diciembre a partir de las 6:00 de la tarde. El acto incluirá un aguinaldo navideño para los asistentes.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "ALCALDÍA DE BARAHONA iluminará el Parque Central y celebrará un aguinaldo navideño este lunes", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Deportes",
+      "publishedAt": "2026-12-03T11:19:00-04:00",
+      "headline": "Barahona prepara el Octavo Ceremonial del Pabellón de la Fama del Deporte",
+      "summary": "Edgar Batista, presidente de honor del Octavo Ceremonial del Pabellón de la Fama del Deporte de Barahona, llamó a la población a participar en el acto, que reconocerá la trayectoria de glorias deportivas de la provincia.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "EDGAR BATISTA invita a los barahoneros a participar en el Octavo Ceremonial del Pabellón de la Fama del Deporte de Barahona", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Cultura",
+      "publishedAt": "2026-12-03T09:31:00-04:00",
+      "headline": "Libro sobre el Ingenio Barahona gana el Premio Nacional de Historia",
+      "summary": "El Ministerio de Cultura entregó el Premio Anual de Historia José Gabriel García 2025 al investigador Carlos Manuel Diloné por su obra sobre el Ingenio Barahona, la fundación del Batey Central y su impacto en el desarrollo de la provincia.",
+      "sources": [
+        { "outlet": "El Nuevo Diario", "sourceTitle": "Ministerio de Cultura entrega el Premio Nacional de Historia a obra sobre el Ingenio Barahona", "url": "https://elnuevodiario.com.do/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Educación",
+      "publishedAt": "2026-12-03T22:29:00-04:00",
+      "headline": "Docente barahonero, elegido para el Google PhD Fellowship 2026",
+      "summary": "Roberto De León Martínez, docente de la UASD oriundo de Barahona, fue elegido para el programa Google PhD Fellowship 2026. Figura entre los 138 investigadores seleccionados en el mundo por sus aportes en inteligencia artificial.",
+      "sources": [
+        { "outlet": "Diario Digital Barahona", "sourceTitle": "ORIUNDO DE BARAHONA: Docente de la UASD es seleccionado en el prestigioso programa Google PhD Fellowship 2026", "url": "https://diariodigitalbarahona.blogspot.com/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Educación",
+      "publishedAt": "2026-12-02T13:57:00-04:00",
+      "sensitive": true,
+      "headline": "Denuncian leche en mal estado en una escuela de Canoa",
+      "summary": "Un video grabado en el Centro Educativo Emeterio Vargas Marte, en Canoa, Vicente Noble, muestra una prueba a la leche que se entrega a los estudiantes. Según la denuncia, el producto estaría en mal estado. N Digital y Diario Libre informaron del caso.",
+      "sources": [
+        { "outlet": "N Digital", "sourceTitle": "Denuncian presunta mala calidad de leche en centro educativo de Barahona", "url": "https://n.com.do/" },
+        { "outlet": "Diario Libre", "sourceTitle": "Alertan sobre leche en mal estado en escuela de Canoa, Barahona", "url": "https://www.diariolibre.com/" }
+      ]
+    },
+    {
+      "status": "sensitive_row",
+      "category": "Sucesos",
+      "publishedAt": "2026-12-01T20:10:00-04:00",
+      "note": "Generic sensitive row (a story involving a minor or a sexual crime that could not be summarized): it never shows the outlet's headline, only this generic line, and links straight to the outlet.",
+      "rowText": "Sucesos en Vicente Noble: nota de N Digital",
+      "sources": [
+        { "outlet": "N Digital", "sourceTitle": null, "url": "https://n.com.do/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Sucesos",
+      "publishedAt": "2026-11-29T13:58:00-04:00",
+      "headline": "Digesett detiene a 12 conductores por exceso de alcohol en el malecón",
+      "summary": "La Digesett detuvo a 12 conductores que superaron el límite de alcohol permitido durante un operativo en el malecón de Barahona la noche del viernes 27 de noviembre. En total fueron verificados 147 conductores, según El Nuevo Diario.",
+      "sources": [
+        { "outlet": "El Nuevo Diario", "sourceTitle": "Digesett detiene a 12 conductores por exceder límite de alcohol en Barahona", "url": "https://elnuevodiario.com.do/" }
+      ]
+    },
+    {
+      "status": "summarized",
+      "category": "Comunidad",
+      "publishedAt": "2026-11-12T10:00:00-04:00",
+      "note": "Story covered by six outlets: use it for the story-page mockup.",
+      "headline": "Incendio en los Barracones de Javi deja decenas de familias sin hogar",
+      "summary": "Un incendio destruyó viviendas de madera y zinc en el sector conocido como Barracones de Javi, en Barahona, el 12 de noviembre. Las cifras varían: Diario Libre reportó más de 20 viviendas destruidas e Infobae, más de 60 casas. Según Diario Libre, los bomberos aún no determinan la causa. El Nuevo Diario informó que el Gobierno entregó kits escolares a niños afectados.",
+      "sources": [
+        { "outlet": "Diario Libre", "sourceTitle": "Incendio destruye más de 20 viviendas en barracones de Barahona y deja a familias a la intemperie", "url": "https://www.diariolibre.com/" },
+        { "outlet": "Listín Diario", "sourceTitle": "Fuego en los Barracones de Javi de Barahona afecta viviendas", "url": "https://listindiario.com/" },
+        { "outlet": "Infobae", "sourceTitle": "“Perdimos todo”: incendio arrasó con más de 60 casas en República Dominicana", "url": "https://www.infobae.com/" },
+        { "outlet": "Listín Diario", "sourceTitle": "Familias damnificadas tras incendio en Barahona temen quedar en otra larga espera por viviendas", "url": "https://listindiario.com/" },
+        { "outlet": "Diario Libre", "sourceTitle": "Bomberos aún no determinan las causas del incendio que destruyó decenas de viviendas en Barahona", "url": "https://www.diariolibre.com/" },
+        { "outlet": "El Nuevo Diario", "sourceTitle": "Gobierno entrega kits escolares a niños afectados por incendio en Barahona", "url": "https://elnuevodiario.com.do/" }
+      ]
+    }
+  ],
+  "emptyDay": { "date": "2026-11-30", "note": "Show how a day with no stories looks inside the date grouping (or decide it is simply skipped, and say so)." }
+}
