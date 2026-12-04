@@ -18,6 +18,13 @@ Product decisions and the reasons behind them: `BRIEF.md`.
   (Playwright from `~/.claude/skills/vibe-aso/renderer/`, nothing to install)
 - `npm ci` needs `legacy-peer-deps` (in `.npmrc`): npm 10.9 crashes on vitest's peer set without it.
 
+## Status (2026-12-04)
+Live at https://josephb524.github.io/barahona-al-dia/ (repo `josephb524/barahona-al-dia`, Pages
+source "GitHub Actions", `PUBLISH_LIVE=true`, secret `FIREWORKS_API_KEY` set by Jose). From
+GitHub's runners 10 of 11 feeds work: **Noticias SIN returns HTTP 403 to GitHub's IPs** (it
+works from a home connection). It stays in `sources.json` and recovers by itself if they lift
+the block; a single failing feed is only logged, never alerted.
+
 ## Layout
 - `sources.json` — feeds, each `tag` (all items are Barahona), `filter` (keyword prefilter
   first) or `local` (the LLM keeps local stories, drops national ones)
