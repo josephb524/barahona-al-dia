@@ -176,3 +176,5 @@ span.disclosure{cursor:pointer}
   .story-row.lead .row-figure img{width:100%;max-width:720px;height:auto}
   .story-row.lead .row-headline{font-size:30px;max-width:30ch}
 }
+/* --- no source column in story lists (2026-12-04) --- */
+@media(min-width:760px){.story-row,.related .story-row{grid-template-columns:112px minmax(0,1fr)}}

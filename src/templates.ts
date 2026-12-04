@@ -76,7 +76,8 @@ function figure(img: PhotoVM, cls: string, w: number, h: number, eager = false):
 // the card opens the summary; source chips and the outlet link sit above it and stay tappable.
 function row(r: RowVM): string {
   const meta = `<div class="row-meta"><span class="category-label">${esc(r.category)}</span><time datetime="${r.publishedAt}">${esc(r.timeLabel)}</time></div>`;
-  const sources = `<div class="row-sources"><span class="source-count">${sourceCount(r.sourceCount, r.outletCount)}</span>${chips(r.sources)}</div>`;
+  // No source column in lists (Jose, 2026-12-04): sources are listed on each story page, and
+  // headline-only rows name the outlet in "Leer en …".
   const photo = r.image ? (r.lead ? figure(r.image, "row-figure lead-figure", 1200, 675, true) : figure(r.image, "row-figure", 240, 240)) : "";
   let text: string;
   if (r.kind === "story") {
@@ -88,7 +89,7 @@ function row(r: RowVM): string {
   }
   const body = photo ? `<div class="row-body with-figure"><div class="row-text">${text}</div>${photo}</div>` : `<div class="row-body"><div class="row-text">${text}</div></div>`;
   const cls = ["story-row", r.kind === "sensitive" ? "sensitive" : "", r.image ? "has-image" : "", r.lead ? "lead" : ""].filter(Boolean).join(" ");
-  return `<article class="${cls}" data-topic="${esc(r.category)}">${meta}${body}${sources}</article>`;
+  return `<article class="${cls}" data-topic="${esc(r.category)}">${meta}${body}</article>`;
 }
 
 function days(groups: DayGroupVM[]): string {
