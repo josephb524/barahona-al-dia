@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-05-d353576c",
+    "createdAt": "2026-12-05T14:09:24.691Z",
+    "publishedAt": "2026-12-05T12:44:47.000Z",
+    "updatedAt": "2026-12-05T14:09:24.691Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "GREGORIO LUPERÓN consigue su primera victoria en el TBS de Barahona al derrotar 95 por 78 al Juan Pablo Duarte",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/gregorio-luperon-consigue-su-primera.html",
+        "publishedAt": "2026-12-05T12:44:47.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyuX3YfjEsItKEkBpORJoCbvGL78ak2Z03QS-3g4UchqLlj90QwQCPPxEyQKL8_cklFzGz_M6jbMNIDNZzVlY1UurT5ZXBBkFgckjuoYmrMi45lBTu6oQOiiiP6o0XVehffKGr38BBFqICvX3Uyitfd2hRyuXF5eEvAwegS2h_eO9EYxF8fhTqBkSAGhY/s1200/IMG_7917.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/gregorio-luperon-consigue-su-primera.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Gregorio Luperón vence 95-78 al Juan Pablo Duarte en el TBS de Barahona",
+    "summary": "El club Gregorio Luperón, del barrio Savica, logró su primera victoria en el Torneo de Baloncesto Superior de Barahona (TBS 2026) al derrotar 95 por 78 al Juan Pablo Duarte, según Diario Digital Barahona. Por Gregorio Luperón, Franklin Batista (Chiva) encabezó la anotación con 26 puntos, seguido por Nomal Peralta con 23, Xaviel Reyes con 19 y José Pinales con 13. Por el Juan Pablo Duarte destacaron Tejada Bolbón y Moñoñón.",
+    "slug": "2026-12-05-gregorio-luperon-vence-95-78-al-juan-pablo-duarte-en-el-tbs-de"
+  },
+  {
+    "id": "2026-12-05-f4d54b04",
+    "createdAt": "2026-12-05T14:09:24.691Z",
+    "publishedAt": "2026-12-05T11:36:39.000Z",
+    "updatedAt": "2026-12-05T14:09:24.691Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Indomet prevé aguaceros en varias provincias | La Lupa",
+        "url": "https://lalupadelsur.com/2026/12/05/indomet-preve-aguaceros-varias-provincias/",
+        "publishedAt": "2026-12-05T11:36:39.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Indomet prevé lluvias dispersas en Barahona y otras provincias",
+    "summary": "El Instituto Dominicano de Meteorología (Indomet) informó que una vaguada en superficie sobre Haití se aleja del país, pero mantiene nublados y lluvias dispersas en el suroeste, incluyendo Barahona y Pedernales, durante las primeras horas de la mañana. Para la tarde, el organismo prevé precipitaciones en varias demarcaciones del norte, el sur y el este, entre ellas La Vega, San Cristóbal, Monte Plata, La Romana y el Gran Santo Domingo, según Indomet.",
+    "slug": "2026-12-05-indomet-preve-lluvias-dispersas-en-barahona-y-otras-provincias"
+  },
+  {
     "id": "2026-12-04-92168ade",
     "slug": "2026-12-04-196-jovenes-de-barahona-firman-carta-compromiso-para-ingresar-a-la",
     "createdAt": "2026-12-04T23:43:17.473Z",
