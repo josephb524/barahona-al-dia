@@ -1,6 +1,33 @@
 [
   {
+    "id": "2026-12-05-c688a2d8",
+    "createdAt": "2026-12-05T21:58:54.270Z",
+    "publishedAt": "2026-12-05T20:30:29.000Z",
+    "updatedAt": "2026-12-05T21:58:54.270Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Dedican Torneo de Baloncesto Superior de Barahona a Edgar Féliz",
+        "url": "https://lalupadelsur.com/2026/12/05/dedican-torneo-de-baloncesto-superior-de-barahona-a-edgar-feliz/",
+        "publishedAt": "2026-12-05T20:30:29.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Dedican Torneo de Baloncesto Superior de Barahona a Edgar Féliz",
+    "summary": "El Torneo de Baloncesto Superior de Barahona, que disputa la Copa Ministerio de la Juventud, fue dedicado a Edgar Augusto Féliz Arbona, director de Dasac, según La Lupa del Sur. La dedicatoria se hizo durante la ceremonia inaugural, celebrada en el Palacio de los Deportes de Villa Central, donde Féliz Arbona fue homenajeado y presidió el Comité Organizador. Al recibir el reconocimiento, agradeció que la edición llevara su nombre y reafirmó su compromiso con el deporte y la juventud de Barahona.",
+    "slug": "2026-12-05-dedican-torneo-de-baloncesto-superior-de-barahona-a-edgar-feliz"
+  },
+  {
     "id": "2026-12-05-d353576c",
+    "slug": "2026-12-05-gregorio-luperon-vence-95-78-al-juan-pablo-duarte-en-el-tbs-de",
     "createdAt": "2026-12-05T14:09:24.691Z",
     "publishedAt": "2026-12-05T12:44:47.000Z",
     "updatedAt": "2026-12-05T14:09:24.691Z",
@@ -9,6 +36,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Gregorio Luperón vence 95-78 al Juan Pablo Duarte en el TBS de Barahona",
+    "summary": "El club Gregorio Luperón, del barrio Savica, logró su primera victoria en el Torneo de Baloncesto Superior de Barahona (TBS 2026) al derrotar 95 por 78 al Juan Pablo Duarte, según Diario Digital Barahona. Por Gregorio Luperón, Franklin Batista (Chiva) encabezó la anotación con 26 puntos, seguido por Nomal Peralta con 23, Xaviel Reyes con 19 y José Pinales con 13. Por el Juan Pablo Duarte destacaron Tejada Bolbón y Moñoñón.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +54,50 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/gregorio-luperon-consigue-su-primera.html"
     },
     "needsResummary": false,
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-05-15c487bb",
+    "createdAt": "2026-12-05T21:58:54.270Z",
+    "publishedAt": "2026-12-05T11:40:00.000Z",
+    "updatedAt": "2026-12-05T21:58:54.270Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Feto encontrado en Barahona cerca del río Birán",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/05/feto-encontrado-en-barahona-cerca-del-rio-biran/3740919",
+        "publishedAt": "2026-12-05T11:40:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      },
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Hallan feto en la desembocadura del río Birán, en el malecón de Barahona",
+        "url": "https://lalupadelsur.com/2026/12/05/hallan-feto-en-la-desembocadura-del-rio-biran-en-el-malecon-de-barahona/",
+        "publishedAt": "2026-12-05T17:58:12.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/05/feto-encontrado-en-barahona-cerca-del-rio-biran-a8788219-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/05/feto-encontrado-en-barahona-cerca-del-rio-biran/3740919"
+    },
+    "needsResummary": false,
     "lastViolations": [],
-    "headline": "Gregorio Luperón vence 95-78 al Juan Pablo Duarte en el TBS de Barahona",
-    "summary": "El club Gregorio Luperón, del barrio Savica, logró su primera victoria en el Torneo de Baloncesto Superior de Barahona (TBS 2026) al derrotar 95 por 78 al Juan Pablo Duarte, según Diario Digital Barahona. Por Gregorio Luperón, Franklin Batista (Chiva) encabezó la anotación con 26 puntos, seguido por Nomal Peralta con 23, Xaviel Reyes con 19 y José Pinales con 13. Por el Juan Pablo Duarte destacaron Tejada Bolbón y Moñoñón.",
-    "slug": "2026-12-05-gregorio-luperon-vence-95-78-al-juan-pablo-duarte-en-el-tbs-de"
+    "headline": "Reportan el hallazgo de un feto en aguas próximas al malecón de Barahona",
+    "summary": "Un feto fue hallado la mañana de este sábado en la desembocadura del río Birán, cerca del malecón de Barahona, según Diario Libre y La Lupa del Sur. Una persona que acudió a bañarse observó el cuerpo y alertó a las autoridades. Acudieron la Policía Nacional, la Defensa Civil y un médico legista, y se revisan cámaras de seguridad. Se desconoce el tiempo de gestación y la identidad de la madre.",
+    "slug": "2026-12-05-reportan-el-hallazgo-de-un-feto-en-aguas-proximas-al-malecon-de"
   },
   {
     "id": "2026-12-05-f4d54b04",
+    "slug": "2026-12-05-indomet-preve-lluvias-dispersas-en-barahona-y-otras-provincias",
     "createdAt": "2026-12-05T14:09:24.691Z",
     "publishedAt": "2026-12-05T11:36:39.000Z",
     "updatedAt": "2026-12-05T14:09:24.691Z",
@@ -40,6 +106,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Indomet prevé lluvias dispersas en Barahona y otras provincias",
+    "summary": "El Instituto Dominicano de Meteorología (Indomet) informó que una vaguada en superficie sobre Haití se aleja del país, pero mantiene nublados y lluvias dispersas en el suroeste, incluyendo Barahona y Pedernales, durante las primeras horas de la mañana. Para la tarde, el organismo prevé precipitaciones en varias demarcaciones del norte, el sur y el este, entre ellas La Vega, San Cristóbal, Monte Plata, La Romana y el Gran Santo Domingo, según Indomet.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -51,10 +119,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Indomet prevé lluvias dispersas en Barahona y otras provincias",
-    "summary": "El Instituto Dominicano de Meteorología (Indomet) informó que una vaguada en superficie sobre Haití se aleja del país, pero mantiene nublados y lluvias dispersas en el suroeste, incluyendo Barahona y Pedernales, durante las primeras horas de la mañana. Para la tarde, el organismo prevé precipitaciones en varias demarcaciones del norte, el sur y el este, entre ellas La Vega, San Cristóbal, Monte Plata, La Romana y el Gran Santo Domingo, según Indomet.",
-    "slug": "2026-12-05-indomet-preve-lluvias-dispersas-en-barahona-y-otras-provincias"
+    "lastViolations": []
   },
   {
     "id": "2026-12-04-92168ade",
