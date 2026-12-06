@@ -1,14 +1,110 @@
 [
   {
+    "id": "2026-12-05-5f8dc586",
+    "createdAt": "2026-12-06T03:07:58.101Z",
+    "publishedAt": "2026-12-05T23:39:42.000Z",
+    "updatedAt": "2026-12-06T03:07:58.101Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "DASAC continúa entrega enseres del hogar a familias de los Barrancones de Javid, en Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/dasac-continua-entrega-enseres-del.html",
+        "publishedAt": "2026-12-05T23:39:42.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUzFEaP66zlqlH7RYFrBv9psfnyJEzQFt-1WlllRlNzZswb0ufRMshjL1Su_IkkV29jpkA7wwfIcn22S12h9esv8GA6SMqegeeRabs9P0QWJvhkbVmFTYLQALXkG5Rxi82m9KlOJLsofeEFKNYaIr6vms1Sa2xlJ6431rj8wlA2M3G89QqhWdozXlB27w/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/dasac-continua-entrega-enseres-del.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "DASAC entrega enseres del hogar a familias afectadas por incendio en Barrancones de Javid",
+    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria entregó enseres del hogar a decenas de familias de escasos recursos en Barrancones de Javid, Barahona, afectadas por un incendio en el sector, según informó la entidad en nota de prensa. La selección de beneficiarios se basó en un levantamiento previo en la zona. La institución indicó que continuará sus intervenciones en la provincia y zonas aledañas.",
+    "slug": "2026-12-05-dasac-entrega-enseres-del-hogar-a-familias-afectadas-por-incendio-en"
+  },
+  {
+    "id": "2026-12-05-e95a81b1",
+    "createdAt": "2026-12-06T03:07:58.101Z",
+    "publishedAt": "2026-12-05T23:15:02.000Z",
+    "updatedAt": "2026-12-06T03:07:58.101Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Director del Indesur Tavito Suberví contribuye con aporte económico al TBS 2026 y dice presente en acto inaugural",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-director-del-indesur-tavito.html",
+        "publishedAt": "2026-12-05T23:15:02.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinCCDPt6cFgpwGpJNT8lmaQO_h88jt3O-9HUCPTf1f3KM4EFhTDT0f7VaJM4DFb15J2N5If8OQMDCwGD_CEUbMDxMvHunsFv2-UBrSM9a8IMm7fNI_p4pODV6eZEElhmTcR3pToDaV9S2O3ooa_WYlLE9q2jgoXnEb4TtOg78SKvlOhNr6PJRWnUbm0Dw/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-director-del-indesur-tavito.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "INDESUR aporta económicamente al Torneo de Baloncesto Superior de Barahona 2026",
+    "summary": "El director ejecutivo del INDESUR, Noel Octavio Suberví Nin (Tavito), participó en el acto inaugural del Torneo de Baloncesto Superior de Barahona y entregó una contribución económica a los equipos participantes, según Diario Digital Barahona. El funcionario dijo que el apoyo busca aliviar las cargas logísticas de los clubes y estimular a los jugadores. Directivos del comité organizador agradecieron el gesto.",
+    "slug": "2026-12-05-indesur-aporta-economicamente-al-torneo-de-baloncesto-superior-de"
+  },
+  {
+    "id": "2026-12-05-0645c641",
+    "createdAt": "2026-12-06T03:07:58.101Z",
+    "publishedAt": "2026-12-05T22:47:35.000Z",
+    "updatedAt": "2026-12-06T03:07:58.101Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALCALDÍA DE BARAHONA y Gobierno Central anuncian el tradicional encendido de luces navideñas con Ramón Orlando y Crazy Design",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-barahona-y-gobierno-central.html",
+        "publishedAt": "2026-12-05T22:47:35.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8c5XZFfrOqW2BQcWghHLCptA0a1lfD3ULKLXzOvgXrwh8PLqiYY1_AQ1icD_5a9CtS1V2ZSJIdmqBEs8pgI9zqhDz1Y17dvX7eKzSzUZD3b5bRsRk8HTA-tZ62SEeXPxLmYGf7KfXtevkK2r_nZ2qRQDcbaeI7W30_LxJ6z1f04oPH-qFNz_hh6hqChE/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-barahona-y-gobierno-central.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Alcaldía de Barahona y Gobierno anuncian encendido de luces navideñas con Ramón Orlando y Crazy Design",
+    "summary": "La Alcaldía Municipal de Barahona, en coordinación con el Gobierno Central y la Propeep, anunció el tradicional \"Encendido de las Luces de Navidad\" para este lunes 7 de diciembre a las 7:00 de la noche en el Parque Central. El evento incluirá presentaciones de Ramón Orlando y Crazy Design, un espectáculo de fuegos artificiales y un Gran Aguinaldo Navideño, según los organizadores.",
+    "slug": "2026-12-05-alcaldia-de-barahona-y-gobierno-anuncian-encendido-de-luces-navidenas"
+  },
+  {
     "id": "2026-12-05-c688a2d8",
+    "slug": "2026-12-05-dedican-torneo-de-baloncesto-superior-de-barahona-a-edgar-feliz",
     "createdAt": "2026-12-05T21:58:54.270Z",
     "publishedAt": "2026-12-05T20:30:29.000Z",
-    "updatedAt": "2026-12-05T21:58:54.270Z",
+    "updatedAt": "2026-12-06T03:07:58.101Z",
     "category": "Deportes",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Villa Central",
+    "headline": "Asobaproba dedica el Torneo de Baloncesto Superior de Barahona 2026 a Edgar Féliz Arbona",
+    "summary": "La Asociación de Baloncesto de la Provincia de Barahona (Asobaproba) dedicó formalmente el Torneo de Baloncesto Superior de Barahona 2026 al director de Dasac, Edgar Augusto Féliz Arbona, según Diario Digital Barahona. La ceremonia inaugural se celebró en el Palacio de los Deportes de Villa Central, donde se disputa la Copa Ministerio de la Juventud, y contó con la presencia del senador Moisés Ayala, los diputados Aquiles Ledesma y José del Carmen Montero, el alcalde Míctor Fernández y la gobernadora Oneida Féliz, entre otras autoridades, según La Lupa del Sur.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -17,13 +113,23 @@
         "publishedAt": "2026-12-05T20:30:29.000Z",
         "feedId": "lalupadelsur",
         "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: En masivo acto inaugural Asobaproba dedica de manera formal TBS 2026 al director de DASAC Edgar Féliz Arbona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-en-masivo-acto-inaugural.html",
+        "publishedAt": "2026-12-05T22:13:44.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
       }
     ],
     "needsResummary": false,
     "lastViolations": [],
-    "headline": "Dedican Torneo de Baloncesto Superior de Barahona a Edgar Féliz",
-    "summary": "El Torneo de Baloncesto Superior de Barahona, que disputa la Copa Ministerio de la Juventud, fue dedicado a Edgar Augusto Féliz Arbona, director de Dasac, según La Lupa del Sur. La dedicatoria se hizo durante la ceremonia inaugural, celebrada en el Palacio de los Deportes de Villa Central, donde Féliz Arbona fue homenajeado y presidió el Comité Organizador. Al recibir el reconocimiento, agradeció que la edición llevara su nombre y reafirmó su compromiso con el deporte y la juventud de Barahona.",
-    "slug": "2026-12-05-dedican-torneo-de-baloncesto-superior-de-barahona-a-edgar-feliz"
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNFdjGQDBIv6Uw-iSTsEMRmbPJ_XEsFBB7EmK1FO5jIXIdhGSCVLP6L8rd3Tja0t0yaR6lB5r_AIVAZlWYS_XADO_UdTItudmA03SPiS3DjAUcPGQACWABF2_NU4Z8gWsOF3TH1LLV9nn4DVO87JxI-AXMYJYCV3oUn7kGvYoRw2qGX3z4DAXIRY4ddYQ/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-en-masivo-acto-inaugural.html"
+    }
   },
   {
     "id": "2026-12-05-d353576c",
@@ -58,6 +164,7 @@
   },
   {
     "id": "2026-12-05-15c487bb",
+    "slug": "2026-12-05-reportan-el-hallazgo-de-un-feto-en-aguas-proximas-al-malecon-de",
     "createdAt": "2026-12-05T21:58:54.270Z",
     "publishedAt": "2026-12-05T11:40:00.000Z",
     "updatedAt": "2026-12-05T21:58:54.270Z",
@@ -66,6 +173,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Reportan el hallazgo de un feto en aguas próximas al malecón de Barahona",
+    "summary": "Un feto fue hallado la mañana de este sábado en la desembocadura del río Birán, cerca del malecón de Barahona, según Diario Libre y La Lupa del Sur. Una persona que acudió a bañarse observó el cuerpo y alertó a las autoridades. Acudieron la Policía Nacional, la Defensa Civil y un médico legista, y se revisan cámaras de seguridad. Se desconoce el tiempo de gestación y la identidad de la madre.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -90,10 +199,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/05/feto-encontrado-en-barahona-cerca-del-rio-biran/3740919"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Reportan el hallazgo de un feto en aguas próximas al malecón de Barahona",
-    "summary": "Un feto fue hallado la mañana de este sábado en la desembocadura del río Birán, cerca del malecón de Barahona, según Diario Libre y La Lupa del Sur. Una persona que acudió a bañarse observó el cuerpo y alertó a las autoridades. Acudieron la Policía Nacional, la Defensa Civil y un médico legista, y se revisan cámaras de seguridad. Se desconoce el tiempo de gestación y la identidad de la madre.",
-    "slug": "2026-12-05-reportan-el-hallazgo-de-un-feto-en-aguas-proximas-al-malecon-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-05-f4d54b04",
