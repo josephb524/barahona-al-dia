@@ -1,6 +1,71 @@
 [
   {
+    "id": "2026-12-06-19f646d5",
+    "createdAt": "2026-12-06T12:28:59.192Z",
+    "publishedAt": "2026-12-06T12:00:40.000Z",
+    "updatedAt": "2026-12-06T12:28:59.192Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "El Nuevo Diario",
+        "title": "Policía ocupa arma de fuego y 72 municiones durante allanamiento en Barahona",
+        "url": "https://elnuevodiario.com.do/policia-ocupa-arma-de-fuego-y-72-municiones-durante-allanamiento-en-barahona/",
+        "publishedAt": "2026-12-06T12:11:50.000Z",
+        "feedId": "elnuevodiario",
+        "mode": "tag"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*PN y MP informan ocupan arma de fuego y municiones durante allanamiento en Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/pn-y-mp-informan-ocupan-arma-de-fuego-y.html",
+        "publishedAt": "2026-12-06T12:00:40.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Armas-y-cartuchos-encontrados-durante-allanamiento-Foto-Comunicaciones-Policia.jpeg",
+      "outlet": "El Nuevo Diario",
+      "articleUrl": "https://elnuevodiario.com.do/policia-ocupa-arma-de-fuego-y-72-municiones-durante-allanamiento-en-barahona/"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-06-b3351c80",
+    "createdAt": "2026-12-06T12:28:59.192Z",
+    "publishedAt": "2026-12-06T10:35:33.000Z",
+    "updatedAt": "2026-12-06T12:28:59.192Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Policía ocupa Mini Uzi y busca a dos individuos en Barahona",
+        "url": "https://lalupadelsur.com/2026/12/06/policia-ocupa-mini-uzi-barahona/",
+        "publishedAt": "2026-12-06T10:35:33.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Ocupan un arma de fuego en un operativo policial en Barahona y buscan a dos hombres",
+    "summary": "La Dirección Regional Sur de la Policía Nacional informó que ocupó un arma de fuego calibre 9 milímetros durante un operativo preventivo en el sector Casandra, en Barahona, según La Lupa del Sur. Dos hombres que llevaban una mochila habrían huido al notar la presencia de agentes del DICRIM y dejaron abandonada la mochila con el arma y ocho cápsulas. La institución indicó que mantiene activas las labores para identificar y localizar a los dos individuos.",
+    "slug": "2026-12-06-ocupan-un-arma-de-fuego-en-un-operativo-policial-en-barahona-y-buscan"
+  },
+  {
     "id": "2026-12-05-5f8dc586",
+    "slug": "2026-12-05-dasac-entrega-enseres-del-hogar-a-familias-afectadas-por-incendio-en",
     "createdAt": "2026-12-06T03:07:58.101Z",
     "publishedAt": "2026-12-05T23:39:42.000Z",
     "updatedAt": "2026-12-06T03:07:58.101Z",
@@ -9,6 +74,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "DASAC entrega enseres del hogar a familias afectadas por incendio en Barrancones de Javid",
+    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria entregó enseres del hogar a decenas de familias de escasos recursos en Barrancones de Javid, Barahona, afectadas por un incendio en el sector, según informó la entidad en nota de prensa. La selección de beneficiarios se basó en un levantamiento previo en la zona. La institución indicó que continuará sus intervenciones en la provincia y zonas aledañas.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +92,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/dasac-continua-entrega-enseres-del.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "DASAC entrega enseres del hogar a familias afectadas por incendio en Barrancones de Javid",
-    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria entregó enseres del hogar a decenas de familias de escasos recursos en Barrancones de Javid, Barahona, afectadas por un incendio en el sector, según informó la entidad en nota de prensa. La selección de beneficiarios se basó en un levantamiento previo en la zona. La institución indicó que continuará sus intervenciones en la provincia y zonas aledañas.",
-    "slug": "2026-12-05-dasac-entrega-enseres-del-hogar-a-familias-afectadas-por-incendio-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-05-e95a81b1",
+    "slug": "2026-12-05-indesur-aporta-economicamente-al-torneo-de-baloncesto-superior-de",
     "createdAt": "2026-12-06T03:07:58.101Z",
     "publishedAt": "2026-12-05T23:15:02.000Z",
     "updatedAt": "2026-12-06T03:07:58.101Z",
@@ -40,6 +105,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "INDESUR aporta económicamente al Torneo de Baloncesto Superior de Barahona 2026",
+    "summary": "El director ejecutivo del INDESUR, Noel Octavio Suberví Nin (Tavito), participó en el acto inaugural del Torneo de Baloncesto Superior de Barahona y entregó una contribución económica a los equipos participantes, según Diario Digital Barahona. El funcionario dijo que el apoyo busca aliviar las cargas logísticas de los clubes y estimular a los jugadores. Directivos del comité organizador agradecieron el gesto.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,13 +123,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-director-del-indesur-tavito.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "INDESUR aporta económicamente al Torneo de Baloncesto Superior de Barahona 2026",
-    "summary": "El director ejecutivo del INDESUR, Noel Octavio Suberví Nin (Tavito), participó en el acto inaugural del Torneo de Baloncesto Superior de Barahona y entregó una contribución económica a los equipos participantes, según Diario Digital Barahona. El funcionario dijo que el apoyo busca aliviar las cargas logísticas de los clubes y estimular a los jugadores. Directivos del comité organizador agradecieron el gesto.",
-    "slug": "2026-12-05-indesur-aporta-economicamente-al-torneo-de-baloncesto-superior-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-05-0645c641",
+    "slug": "2026-12-05-alcaldia-de-barahona-y-gobierno-anuncian-encendido-de-luces-navidenas",
     "createdAt": "2026-12-06T03:07:58.101Z",
     "publishedAt": "2026-12-05T22:47:35.000Z",
     "updatedAt": "2026-12-06T03:07:58.101Z",
@@ -71,6 +136,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Alcaldía de Barahona y Gobierno anuncian encendido de luces navideñas con Ramón Orlando y Crazy Design",
+    "summary": "La Alcaldía Municipal de Barahona, en coordinación con el Gobierno Central y la Propeep, anunció el tradicional \"Encendido de las Luces de Navidad\" para este lunes 7 de diciembre a las 7:00 de la noche en el Parque Central. El evento incluirá presentaciones de Ramón Orlando y Crazy Design, un espectáculo de fuegos artificiales y un Gran Aguinaldo Navideño, según los organizadores.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -87,10 +154,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-barahona-y-gobierno-central.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Alcaldía de Barahona y Gobierno anuncian encendido de luces navideñas con Ramón Orlando y Crazy Design",
-    "summary": "La Alcaldía Municipal de Barahona, en coordinación con el Gobierno Central y la Propeep, anunció el tradicional \"Encendido de las Luces de Navidad\" para este lunes 7 de diciembre a las 7:00 de la noche en el Parque Central. El evento incluirá presentaciones de Ramón Orlando y Crazy Design, un espectáculo de fuegos artificiales y un Gran Aguinaldo Navideño, según los organizadores.",
-    "slug": "2026-12-05-alcaldia-de-barahona-y-gobierno-anuncian-encendido-de-luces-navidenas"
+    "lastViolations": []
   },
   {
     "id": "2026-12-05-c688a2d8",
@@ -123,13 +187,13 @@
         "mode": "local"
       }
     ],
-    "needsResummary": false,
-    "lastViolations": [],
     "image": {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNFdjGQDBIv6Uw-iSTsEMRmbPJ_XEsFBB7EmK1FO5jIXIdhGSCVLP6L8rd3Tja0t0yaR6lB5r_AIVAZlWYS_XADO_UdTItudmA03SPiS3DjAUcPGQACWABF2_NU4Z8gWsOF3TH1LLV9nn4DVO87JxI-AXMYJYCV3oUn7kGvYoRw2qGX3z4DAXIRY4ddYQ/s1200/incollage_save.jpeg",
       "outlet": "Diario Digital Barahona",
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-en-masivo-acto-inaugural.html"
-    }
+    },
+    "needsResummary": false,
+    "lastViolations": []
   },
   {
     "id": "2026-12-05-d353576c",
