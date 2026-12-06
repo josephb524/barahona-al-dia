@@ -1,5 +1,61 @@
 [
   {
+    "id": "2026-12-06-8d343690",
+    "createdAt": "2026-12-06T20:51:40.608Z",
+    "publishedAt": "2026-12-06T13:06:22.000Z",
+    "updatedAt": "2026-12-06T20:51:40.608Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Vicente Noble",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Vicente Noble reclama medidas contra ruido de motocicletas",
+        "url": "https://lalupadelsur.com/2026/12/06/ruido-motocicletas-vicente-noble/",
+        "publishedAt": "2026-12-06T13:06:22.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Residentes de Vicente Noble piden medidas contra ruido de motocicletas",
+    "summary": "Moradores de Vicente Noble reiteraron su preocupación por los ruidos de motocicletas con mofles modificados, que según denuncian afectan el descanso de las familias, reportó La Lupa del Sur. Los comunitarios pidieron la intervención de la Policía Nacional, la DIGESETT y las autoridades provinciales de Barahona, y llamaron de manera particular al director regional Sur de la Policía, general Rigoberto de los Santos Guerrero. También advirtieron sobre calibraciones de motocicletas en calles de circulación vehicular, que consideran un peligro para conductores y peatones.",
+    "slug": "2026-12-06-residentes-de-vicente-noble-piden-medidas-contra-ruido-de-motocicletas"
+  },
+  {
+    "id": "2026-12-06-f9c56dbf",
+    "createdAt": "2026-12-06T20:51:40.608Z",
+    "publishedAt": "2026-12-06T12:39:27.000Z",
+    "updatedAt": "2026-12-06T20:51:40.608Z",
+    "category": "Comunidad",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Director del Indesur Tavito Suberví realiza aporte a parroquia San Vicente de Paul para juguetes y golosinas a niños",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-director-del-indesur-tavito_0221882444.html",
+        "publishedAt": "2026-12-06T12:39:27.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzqTZCLXRfG2ksFtX_k7m6ZJNneWrIyiyXSME5fgKR1hM5169OybNBrF_N-y_oI5Aone0etwjhqxznS5FPwnggzWfGqr0p-y3A0JG3IurGjzP2iRHAzo0uTtRHspR8JbiCerc5IFzPFxrlprGF_IilihRUVJn6jQPid4H-PhIHBAD2AFIB-L15zhOoABI/s1200/IMG_7993.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-director-del-indesur-tavito_0221882444.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
     "id": "2026-12-06-19f646d5",
     "createdAt": "2026-12-06T12:28:59.192Z",
     "publishedAt": "2026-12-06T12:00:40.000Z",
@@ -39,6 +95,7 @@
   },
   {
     "id": "2026-12-06-b3351c80",
+    "slug": "2026-12-06-ocupan-un-arma-de-fuego-en-un-operativo-policial-en-barahona-y-buscan",
     "createdAt": "2026-12-06T12:28:59.192Z",
     "publishedAt": "2026-12-06T10:35:33.000Z",
     "updatedAt": "2026-12-06T12:28:59.192Z",
@@ -47,6 +104,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Ocupan un arma de fuego en un operativo policial en Barahona y buscan a dos hombres",
+    "summary": "La Dirección Regional Sur de la Policía Nacional informó que ocupó un arma de fuego calibre 9 milímetros durante un operativo preventivo en el sector Casandra, en Barahona, según La Lupa del Sur. Dos hombres que llevaban una mochila habrían huido al notar la presencia de agentes del DICRIM y dejaron abandonada la mochila con el arma y ocho cápsulas. La institución indicó que mantiene activas las labores para identificar y localizar a los dos individuos.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -58,10 +117,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Ocupan un arma de fuego en un operativo policial en Barahona y buscan a dos hombres",
-    "summary": "La Dirección Regional Sur de la Policía Nacional informó que ocupó un arma de fuego calibre 9 milímetros durante un operativo preventivo en el sector Casandra, en Barahona, según La Lupa del Sur. Dos hombres que llevaban una mochila habrían huido al notar la presencia de agentes del DICRIM y dejaron abandonada la mochila con el arma y ocho cápsulas. La institución indicó que mantiene activas las labores para identificar y localizar a los dos individuos.",
-    "slug": "2026-12-06-ocupan-un-arma-de-fuego-en-un-operativo-policial-en-barahona-y-buscan"
+    "lastViolations": []
   },
   {
     "id": "2026-12-05-5f8dc586",
