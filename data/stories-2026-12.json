@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-07-e262c4b6",
+    "createdAt": "2026-12-07T11:58:45.304Z",
+    "publishedAt": "2026-12-07T10:12:29.000Z",
+    "updatedAt": "2026-12-07T11:58:45.304Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Bahoruco",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Extracción del larimar: el trabajo detrás de la piedra nacional",
+        "url": "https://lalupadelsur.com/2026/12/07/extraccion-larimar-trabajo-mineros-barahona/",
+        "publishedAt": "2026-12-07T10:12:29.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2026/12/mineroslarimar.jpg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/07/extraccion-larimar-trabajo-mineros-barahona/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "La extracción artesanal del larimar en Bahoruco, sustento de familias y actividad económica",
+    "summary": "El larimar se extrae del único yacimiento conocido, en la loma Las Filipinas, próximo al distrito municipal de Bahoruco, en Barahona, según La Lupa del Sur. El valor de cada pieza depende del color, el peso y la pureza, características que los mineros identifican por experiencia, explicó el minero Israel Arboleda. La piedra fue declarada Piedra Nacional en 2011 mediante la Ley 296 y su extracción representa el sustento de numerosas familias.",
+    "slug": "2026-12-07-la-extraccion-artesanal-del-larimar-en-bahoruco-sustento-de-familias"
+  },
+  {
     "id": "2026-12-06-8d343690",
     "slug": "2026-12-06-residentes-de-vicente-noble-piden-medidas-contra-ruido-de-motocicletas",
     "createdAt": "2026-12-06T20:51:40.608Z",
