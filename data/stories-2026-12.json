@@ -1,6 +1,70 @@
 [
   {
+    "id": "2026-12-07-9ff32a94",
+    "createdAt": "2026-12-07T19:56:48.947Z",
+    "publishedAt": "2026-12-07T19:55:38.000Z",
+    "updatedAt": "2026-12-07T19:56:48.947Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/familia-exige-rd100-millones-por-muerte.html",
+        "publishedAt": "2026-12-07T19:55:38.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCdTFFEIJQfzPGUj8pZmJ5CPeAu9M_cjqe0SV7ueCxBtF-DCWuoQsPN9B6DmQrSJIY8EWVKIFk3DIc5CTq9wNj1qQPY9n2lZcfaLFux-fwxYktccwUk4lLrDyXvF0wFXr7cOht1ruvuN-yiuU_rDDhEQoX583My7q2Nk-2xB1RnOpbxev6Cx-qwggiTf0/s1200/6b1701a2e672a.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/familia-exige-rd100-millones-por-muerte.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy",
+      "sensitive",
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-07-dacbfbb5",
+    "createdAt": "2026-12-07T19:56:48.947Z",
+    "publishedAt": "2026-12-07T13:47:19.000Z",
+    "updatedAt": "2026-12-07T19:56:48.947Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "EDGAR FÉLIZ Y DASAC: Multitudinario concierto “Navidad 360” y “La Brisita Navideña” estremece el malecón de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/edgar-feliz-y-dasac-multitudinario.html",
+        "publishedAt": "2026-12-07T13:47:19.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAThPsF09xmKFZILsvuALcEJQir08iGEIPZS0MCnhlbXWz5bkPexpIe2J3Ke2HC9abaFtzU_PGklzYMP7lCiJflJd3OqeZKnVjXwk9LdL-jvNqE7CdI9WOTpMO7Kipj2rss5O5333m8jPjXYJZYrEJqcMKtqXNN4Fw2lZbc_RyDznVk2H_s2gPZxx2YPA/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/edgar-feliz-y-dasac-multitudinario.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Multitudinario concierto \"Navidad 360\" y \"La Brisita Navideña\" en el malecón de Barahona",
+    "summary": "La DASAC y su director general, Edgar Féliz Arbona, auspiciaron el evento \"Navidad 360\" y \"La Brisita Navideña\" en el malecón de Barahona, según Diario Digital Barahona. La actividad incluyó presentaciones de Omega \"El Fuerte\", El Torito, Sexappeal y Ruth La Cantante, además de rifas de electrodomésticos y ajuares. Asistieron autoridades locales y nacionales, entre ellas la gobernadora provincial Oneida Féliz y el alcalde Míctor Fernández.",
+    "slug": "2026-12-07-multitudinario-concierto-navidad-360-y-la-brisita-navidena-en-el"
+  },
+  {
     "id": "2026-12-07-e262c4b6",
+    "slug": "2026-12-07-la-extraccion-artesanal-del-larimar-en-bahoruco-sustento-de-familias",
     "createdAt": "2026-12-07T11:58:45.304Z",
     "publishedAt": "2026-12-07T10:12:29.000Z",
     "updatedAt": "2026-12-07T11:58:45.304Z",
@@ -9,6 +73,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Bahoruco",
+    "headline": "La extracción artesanal del larimar en Bahoruco, sustento de familias y actividad económica",
+    "summary": "El larimar se extrae del único yacimiento conocido, en la loma Las Filipinas, próximo al distrito municipal de Bahoruco, en Barahona, según La Lupa del Sur. El valor de cada pieza depende del color, el peso y la pureza, características que los mineros identifican por experiencia, explicó el minero Israel Arboleda. La piedra fue declarada Piedra Nacional en 2011 mediante la Ley 296 y su extracción representa el sustento de numerosas familias.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -25,10 +91,7 @@
       "articleUrl": "https://lalupadelsur.com/2026/12/07/extraccion-larimar-trabajo-mineros-barahona/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "La extracción artesanal del larimar en Bahoruco, sustento de familias y actividad económica",
-    "summary": "El larimar se extrae del único yacimiento conocido, en la loma Las Filipinas, próximo al distrito municipal de Bahoruco, en Barahona, según La Lupa del Sur. El valor de cada pieza depende del color, el peso y la pureza, características que los mineros identifican por experiencia, explicó el minero Israel Arboleda. La piedra fue declarada Piedra Nacional en 2011 mediante la Ley 296 y su extracción representa el sustento de numerosas familias.",
-    "slug": "2026-12-07-la-extraccion-artesanal-del-larimar-en-bahoruco-sustento-de-familias"
+    "lastViolations": []
   },
   {
     "id": "2026-12-06-8d343690",
