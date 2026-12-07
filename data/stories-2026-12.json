@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-06-8d343690",
+    "slug": "2026-12-06-residentes-de-vicente-noble-piden-medidas-contra-ruido-de-motocicletas",
     "createdAt": "2026-12-06T20:51:40.608Z",
     "publishedAt": "2026-12-06T13:06:22.000Z",
     "updatedAt": "2026-12-06T20:51:40.608Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Vicente Noble",
+    "headline": "Residentes de Vicente Noble piden medidas contra ruido de motocicletas",
+    "summary": "Moradores de Vicente Noble reiteraron su preocupación por los ruidos de motocicletas con mofles modificados, que según denuncian afectan el descanso de las familias, reportó La Lupa del Sur. Los comunitarios pidieron la intervención de la Policía Nacional, la DIGESETT y las autoridades provinciales de Barahona, y llamaron de manera particular al director regional Sur de la Policía, general Rigoberto de los Santos Guerrero. También advirtieron sobre calibraciones de motocicletas en calles de circulación vehicular, que consideran un peligro para conductores y peatones.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -20,10 +23,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Residentes de Vicente Noble piden medidas contra ruido de motocicletas",
-    "summary": "Moradores de Vicente Noble reiteraron su preocupación por los ruidos de motocicletas con mofles modificados, que según denuncian afectan el descanso de las familias, reportó La Lupa del Sur. Los comunitarios pidieron la intervención de la Policía Nacional, la DIGESETT y las autoridades provinciales de Barahona, y llamaron de manera particular al director regional Sur de la Policía, general Rigoberto de los Santos Guerrero. También advirtieron sobre calibraciones de motocicletas en calles de circulación vehicular, que consideran un peligro para conductores y peatones.",
-    "slug": "2026-12-06-residentes-de-vicente-noble-piden-medidas-contra-ruido-de-motocicletas"
+    "lastViolations": []
   },
   {
     "id": "2026-12-06-f9c56dbf",
