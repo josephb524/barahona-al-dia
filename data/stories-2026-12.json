@@ -1,5 +1,66 @@
 [
   {
+    "id": "2026-12-07-ac6e1f3d",
+    "createdAt": "2026-12-08T01:45:36.526Z",
+    "publishedAt": "2026-12-07T20:38:58.000Z",
+    "updatedAt": "2026-12-08T01:45:36.526Z",
+    "category": "Cultura",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Dan a conocer programa actividades celebraciones Navidad 360 en barrios y sectores del municipio",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-dan-conocer-programa.html",
+        "publishedAt": "2026-12-07T20:38:58.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_xxAplIoQv9ZIo7qY0KHlnua73WwA60W8_UPngdGOGnLCy-nBj9y7HkVRjtCBXbo1WzlMKk9m7t0_ruBSZTeADBP9hHB82z2Bv_wNHidoXFiwMTLoa-fCXaP7lGVPuXNFepfoELU9FoN3wbn2aJZldKmkAZf8TKXbIIPfa5bA7D9IHDOW7n8JWwHo0n0/s1200/brisita.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-dan-conocer-programa.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "name"
+    ]
+  },
+  {
+    "id": "2026-12-07-5fe2bdbc",
+    "createdAt": "2026-12-08T01:45:36.526Z",
+    "publishedAt": "2026-12-07T20:23:29.000Z",
+    "updatedAt": "2026-12-08T01:45:36.526Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Directora Regional de Educación Wanda Farrell Pérez encabeza encuentro con sus cinco directores distritales; socializan planifiación institucional",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/la-directora-regional-wanda-farrell.html",
+        "publishedAt": "2026-12-07T20:23:29.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaoU7YN_WX_XaqNXw3avCGB4xXjoMWCz2mxaGOVEDXGwqSVtbb2udUPDqARK6MZMHYtx9msJCdZG-wBNOBmIq6pEgJtbs5Uz9qVwa1BLOCgFJ0PWrZmKPZZBlQierNcPs932XBqx_ydplSfVVccaQ0s9wZgbeItKy40yhsEJOkF0jvspxy4AA5rWHzj2M/s1200/937525228_29631575889805848_5945008444378773452_n.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/la-directora-regional-wanda-farrell.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Directora Regional de Educación 01 Barahona–Pedernales encabeza encuentro con directores distritales",
+    "summary": "La directora regional Wanda Farrell Pérez encabezó este lunes un encuentro con los directores de los cinco distritos educativos de Barahona–Pedernales, según Diario Digital Barahona. Se abordaron la planificación institucional, la rendición de cuentas, el cierre del año fiscal 2026, el uso de la plataforma SIGME y la supervisión escolar. También se revisó la logística y planificación académica para el regreso a las aulas en enero de 2027.",
+    "slug": "2026-12-07-directora-regional-de-educacion-01-barahona-pedernales-encabeza"
+  },
+  {
     "id": "2026-12-07-9ff32a94",
     "createdAt": "2026-12-07T19:56:48.947Z",
     "publishedAt": "2026-12-07T19:55:38.000Z",
@@ -32,7 +93,48 @@
     ]
   },
   {
+    "id": "2026-12-07-6520927d",
+    "createdAt": "2026-12-08T01:45:36.526Z",
+    "publishedAt": "2026-12-07T17:28:00.000Z",
+    "updatedAt": "2026-12-08T01:45:36.526Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Poder Ejecutivo autoriza extradición de Noé Sterling Villalón",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/07/poder-ejecutivo-autoriza-extradicion-de-noe-sterling-villalon/3742710",
+        "publishedAt": "2026-12-07T17:28:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ABINADER firma la extradición del hijo de un exsenador solicitado por narcotráfico",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/abinader-firma-la-extradicion-del-hijo.html",
+        "publishedAt": "2026-12-07T23:01:24.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/11/30/arrestan-a-excandidato-a-alcalde-de-barahona-solicitado-en-extradicion-79456844-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/07/poder-ejecutivo-autoriza-extradicion-de-noe-sterling-villalon/3742710"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "name",
+      "name",
+      "sensitive"
+    ]
+  },
+  {
     "id": "2026-12-07-dacbfbb5",
+    "slug": "2026-12-07-multitudinario-concierto-navidad-360-y-la-brisita-navidena-en-el",
     "createdAt": "2026-12-07T19:56:48.947Z",
     "publishedAt": "2026-12-07T13:47:19.000Z",
     "updatedAt": "2026-12-07T19:56:48.947Z",
@@ -41,6 +143,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Multitudinario concierto \"Navidad 360\" y \"La Brisita Navideña\" en el malecón de Barahona",
+    "summary": "La DASAC y su director general, Edgar Féliz Arbona, auspiciaron el evento \"Navidad 360\" y \"La Brisita Navideña\" en el malecón de Barahona, según Diario Digital Barahona. La actividad incluyó presentaciones de Omega \"El Fuerte\", El Torito, Sexappeal y Ruth La Cantante, además de rifas de electrodomésticos y ajuares. Asistieron autoridades locales y nacionales, entre ellas la gobernadora provincial Oneida Féliz y el alcalde Míctor Fernández.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -57,10 +161,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/edgar-feliz-y-dasac-multitudinario.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Multitudinario concierto \"Navidad 360\" y \"La Brisita Navideña\" en el malecón de Barahona",
-    "summary": "La DASAC y su director general, Edgar Féliz Arbona, auspiciaron el evento \"Navidad 360\" y \"La Brisita Navideña\" en el malecón de Barahona, según Diario Digital Barahona. La actividad incluyó presentaciones de Omega \"El Fuerte\", El Torito, Sexappeal y Ruth La Cantante, además de rifas de electrodomésticos y ajuares. Asistieron autoridades locales y nacionales, entre ellas la gobernadora provincial Oneida Féliz y el alcalde Míctor Fernández.",
-    "slug": "2026-12-07-multitudinario-concierto-navidad-360-y-la-brisita-navidena-en-el"
+    "lastViolations": []
   },
   {
     "id": "2026-12-07-e262c4b6",
