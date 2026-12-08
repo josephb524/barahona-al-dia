@@ -1,5 +1,92 @@
 [
   {
+    "id": "2026-12-08-54470124",
+    "createdAt": "2026-12-08T13:02:00.551Z",
+    "publishedAt": "2026-12-08T12:26:18.000Z",
+    "updatedAt": "2026-12-08T13:02:00.551Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Individuo vestido de policía irrumpe en vivienda y hiere de tres balazos a un joven en Canta La Rama",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-individuo-vestido-de-policia.html",
+        "publishedAt": "2026-12-08T12:26:18.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeKmkaI88iEvJ_UQuM8pgZsXEM3ckqXDsXWOAvuv140QgwEI0rMvjkNY6GO74_gXgtUmh0DIt8PTFvUJfb8bSsQCY-NpvzpDTAwgzD8TewliS5OoenNkAgh5hfvy5RE2T4caJT4hRHJrbHuI7woj-fIiTLywTBV_PAg6VFBir_gP7_Xk-VfGSJ0mNMeEM/s1200/IMG_8165.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-individuo-vestido-de-policia.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-08-f98c3344",
+    "createdAt": "2026-12-08T13:02:00.551Z",
+    "publishedAt": "2026-12-08T04:00:24.000Z",
+    "updatedAt": "2026-12-08T13:02:00.551Z",
+    "category": "Comunidad",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Las Salinas",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "",
+        "url": "https://lalupadelsur.com/2026/12/08/parque-cerrado-los-saladillos-las-salinas/",
+        "publishedAt": "2026-12-08T04:00:24.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "name",
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-07-e00df349",
+    "createdAt": "2026-12-08T13:02:00.551Z",
+    "publishedAt": "2026-12-08T02:49:44.000Z",
+    "updatedAt": "2026-12-08T13:02:00.551Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "UN EVENTO MUY EXCELSO! Salón de la Fama del Deporte de Barahona exalta a doce glorias en su VIII Ceremonial",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/un-evento-muy-excelso-salon-de-la-fama.html",
+        "publishedAt": "2026-12-08T02:49:44.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjr4nStYtW7UIXyMji_Lct6FYEdFW6EpoEENjFkpiMHWVCn2xHH-OSUlX_37k_aPs9qj6qRVtweD_G8mILQSk1uqaDRRbjLhAqiZmf8B-ONNVvXf26vLufraX0yxNj-PDNM9phOApU-eMKBQ7DIBF2tIYvTAfis4eNn9xvyiXAzwafQdtluDGt7byK5K0/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/un-evento-muy-excelso-salon-de-la-fama.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Salón de la Fama del Deporte de Barahona exalta a doce glorias en su VIII Ceremonial",
+    "summary": "El Salón de la Fama del Deporte de los Barahoneros celebró el pasado domingo su VIII Ceremonial de Exaltación en la UCATEBA, donde inmortalizó a doce figuras de distintas disciplinas, según Diario Digital Barahona. Edgar de Jesús Batista Carrasco, director general de la OGTIC, asumió la presidencia de honor y recibió la Medalla del Mérito, una placa y fue investido como miembro del Comité de Honor del Pabellón. Entre los exaltados figuran Julio Lugo, Pascual Matos y Bienvenido Matos Pérez, este último como promotor.",
+    "slug": "2026-12-07-salon-de-la-fama-del-deporte-de-barahona-exalta-a-doce-glorias-en-su"
+  },
+  {
     "id": "2026-12-07-ac6e1f3d",
     "createdAt": "2026-12-08T01:45:36.526Z",
     "publishedAt": "2026-12-07T20:38:58.000Z",
@@ -31,6 +118,7 @@
   },
   {
     "id": "2026-12-07-5fe2bdbc",
+    "slug": "2026-12-07-directora-regional-de-educacion-01-barahona-pedernales-encabeza",
     "createdAt": "2026-12-08T01:45:36.526Z",
     "publishedAt": "2026-12-07T20:23:29.000Z",
     "updatedAt": "2026-12-08T01:45:36.526Z",
@@ -39,6 +127,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Directora Regional de Educación 01 Barahona–Pedernales encabeza encuentro con directores distritales",
+    "summary": "La directora regional Wanda Farrell Pérez encabezó este lunes un encuentro con los directores de los cinco distritos educativos de Barahona–Pedernales, según Diario Digital Barahona. Se abordaron la planificación institucional, la rendición de cuentas, el cierre del año fiscal 2026, el uso de la plataforma SIGME y la supervisión escolar. También se revisó la logística y planificación académica para el regreso a las aulas en enero de 2027.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -55,10 +145,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/la-directora-regional-wanda-farrell.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Directora Regional de Educación 01 Barahona–Pedernales encabeza encuentro con directores distritales",
-    "summary": "La directora regional Wanda Farrell Pérez encabezó este lunes un encuentro con los directores de los cinco distritos educativos de Barahona–Pedernales, según Diario Digital Barahona. Se abordaron la planificación institucional, la rendición de cuentas, el cierre del año fiscal 2026, el uso de la plataforma SIGME y la supervisión escolar. También se revisó la logística y planificación académica para el regreso a las aulas en enero de 2027.",
-    "slug": "2026-12-07-directora-regional-de-educacion-01-barahona-pedernales-encabeza"
+    "lastViolations": []
   },
   {
     "id": "2026-12-07-9ff32a94",
