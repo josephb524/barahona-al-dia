@@ -1,5 +1,137 @@
 [
   {
+    "id": "2026-12-08-531de547",
+    "createdAt": "2026-12-08T23:59:02.929Z",
+    "publishedAt": "2026-12-08T20:28:58.000Z",
+    "updatedAt": "2026-12-08T23:59:02.929Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "El Nuevo Diario",
+        "title": "IDAC y Ucateba promueven oportunidades de formación aeronáutica en el sur",
+        "url": "https://elnuevodiario.com.do/idac-y-ucateba-promueven-oportunidades-de-formacion-aeronautica-en-el-sur/",
+        "publishedAt": "2026-12-08T20:28:58.000Z",
+        "feedId": "elnuevodiario",
+        "mode": "tag"
+      },
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Aeropuerto de Pedernales abre nuevas perspectivas profesionales para jóvenes del sur en el sector aeronáutico",
+        "url": "https://lalupadelsur.com/2026/12/08/aeropuerto-de-pedernales-abre-nuevas-perspectivas-profesionales-para-jovenes-del-sur-en-el-sector-aeronautico/",
+        "publishedAt": "2026-12-08T20:42:42.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Reverendo-padre-Marco-Antonio-Perez-Perez.jpeg",
+      "outlet": "El Nuevo Diario",
+      "articleUrl": "https://elnuevodiario.com.do/idac-y-ucateba-promueven-oportunidades-de-formacion-aeronautica-en-el-sur/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "IDAC y Ucateba presentan oportunidades de formación aeronáutica a jóvenes del sur",
+    "summary": "El IDAC y la Universidad Católica Tecnológica de Barahona (Ucateba) sostuvieron un encuentro con jóvenes de la región Enriquillo para dar a conocer opciones de formación y empleo en aviación civil, según El Nuevo Diario. El director del IDAC, Igor Rodríguez Durán, señaló que el Aeropuerto Internacional de Cabo Rojo, en Pedernales, demandará personal en control de tránsito aéreo, meteorología, mantenimiento de aeronaves y seguridad operacional. El rector de Ucateba, Marco Antonio Pérez Pérez, recordó un acuerdo firmado el 10 de noviembre entre ambas instituciones y la ASCA para establecer aulas inteligentes y facilitar la inserción laboral de egresados.",
+    "slug": "2026-12-08-idac-y-ucateba-presentan-oportunidades-de-formacion-aeronautica-a"
+  },
+  {
+    "id": "2026-12-08-d1dfa5f1",
+    "createdAt": "2026-12-08T23:59:02.929Z",
+    "publishedAt": "2026-12-08T18:41:15.000Z",
+    "updatedAt": "2026-12-08T23:59:02.929Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Cabral",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "RAFAEL MATOS FELIZ: Nuestras Glorias: Bertilio López Féliz (Rolita)",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-matos-feliz-nuestras-glorias.html",
+        "publishedAt": "2026-12-08T18:41:15.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhiJpUzmFhx3wfQfu6I-9TCwvZLCHKUX2DIW5dlsFh5amv6cMvd6WG-doeY0i6ofV0ULOa695r-L6cMX3ndvSHc9XCT9UHG36fye58_IgVBSKgtdaHe-NegzJxv44WTtVts85S0Rp7yW3lYr_bdPZSQron56v_jm2Qu2loetzVfhlLCnjYAiM1jc2DK65E/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-matos-feliz-nuestras-glorias.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Bertilio López Féliz (Rolita), destacado luchador olímpico y entrenador de Barahona",
+    "summary": "Bertilio López Féliz (Rolita), nacido en Cabral, Barahona, en 1974, se inició en la lucha olímpica a los 9 años bajo la dirección de Luis Mercedes Pérez (Chichá). Fue campeón infantil en varias divisiones y juvenil, y en 1997 fue integrado a la Marina de Guerra como luchador, según Diario Digital Barahona. Como entrenador de la Policía Nacional desde 2004, logró múltiples campeonatos en Juegos Deportivos Militares y Policiales.",
+    "slug": "2026-12-08-bertilio-lopez-feliz-rolita-destacado-luchador-olimpico-y-entrenador"
+  },
+  {
+    "id": "2026-12-08-1f1c5066",
+    "createdAt": "2026-12-08T23:59:02.929Z",
+    "publishedAt": "2026-12-08T18:32:28.000Z",
+    "updatedAt": "2026-12-08T23:59:02.929Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALCALDÍA MUNICIPAL: Barahona da la bienvenida oficial a la Navidad con multitudinario encendido de luces y concierto popular",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-municipal-barahona-da-la.html",
+        "publishedAt": "2026-12-08T18:32:28.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHZ-OUQYnsSEPgnktcJxFulCe_5nKs5_X7M0JqCTdImuLUcPpCRS_ZQr54YOb_vPoTOdOOM6z1GXT_prqOZxNOrQmT8UyhqyhHH3lNqtEvl9ZmSxer45gHo5O4bvTDxtbIzlLylvgA0NSRbt5UdtNecL0Rtc0zXsjMCJKeETZS_894BbYeQR3Kv_3g1iM/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-municipal-barahona-da-la.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Barahona inaugura la temporada navideña con encendido de luces y concierto",
+    "summary": "La Alcaldía de Barahona inauguró la temporada navideña con un encendido de luces y un concierto popular, según Diario Digital Barahona. El acto fue encabezado por el alcalde Míctor Fernández y contó con el respaldo de la Propeep. Asistieron cientos de familias y se presentaron Ramón Orlando y Crazy Design.",
+    "slug": "2026-12-08-barahona-inaugura-la-temporada-navidena-con-encendido-de-luces-y"
+  },
+  {
+    "id": "2026-12-08-554cee75",
+    "createdAt": "2026-12-08T23:59:02.929Z",
+    "publishedAt": "2026-12-08T15:50:00.000Z",
+    "updatedAt": "2026-12-08T23:59:02.929Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Operativo policial Navidad Segura Cerca de la Gente en Barahona",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/08/operativo-policial-navidad-segura-cerca-de-la-gente-en-barahona/3743615",
+        "publishedAt": "2026-12-08T15:50:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/08/operativo-policial-navidad-segura-cerca-de-la-gente-en-barahona-d04ff0f4-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/08/operativo-policial-navidad-segura-cerca-de-la-gente-en-barahona/3743615"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Policía lanza en Barahona operativo \"Navidad Segura Cerca de la Gente\"",
+    "summary": "La Dirección Regional Sur de la Policía Nacional inició este martes en Barahona el operativo \"Navidad Segura Cerca de la Gente\", según Diario Libre. El director regional Sur, general Rigoberto de los Santos Guerrero, informó que el dispositivo contará con personal policial en coordinación con las Fuerzas Armadas y otros organismos. La gobernadora provincial, Oneida Féliz, exhortó a redoblar los esfuerzos preventivos. Tras el acto, los agentes recorrieron las principales arterias comerciales de la ciudad.",
+    "slug": "2026-12-08-policia-lanza-en-barahona-operativo-navidad-segura-cerca-de-la-gente"
+  },
+  {
     "id": "2026-12-08-54470124",
     "createdAt": "2026-12-08T13:02:00.551Z",
     "publishedAt": "2026-12-08T12:26:18.000Z",
@@ -57,6 +189,7 @@
   },
   {
     "id": "2026-12-07-e00df349",
+    "slug": "2026-12-07-salon-de-la-fama-del-deporte-de-barahona-exalta-a-doce-glorias-en-su",
     "createdAt": "2026-12-08T13:02:00.551Z",
     "publishedAt": "2026-12-08T02:49:44.000Z",
     "updatedAt": "2026-12-08T13:02:00.551Z",
@@ -65,6 +198,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Salón de la Fama del Deporte de Barahona exalta a doce glorias en su VIII Ceremonial",
+    "summary": "El Salón de la Fama del Deporte de los Barahoneros celebró el pasado domingo su VIII Ceremonial de Exaltación en la UCATEBA, donde inmortalizó a doce figuras de distintas disciplinas, según Diario Digital Barahona. Edgar de Jesús Batista Carrasco, director general de la OGTIC, asumió la presidencia de honor y recibió la Medalla del Mérito, una placa y fue investido como miembro del Comité de Honor del Pabellón. Entre los exaltados figuran Julio Lugo, Pascual Matos y Bienvenido Matos Pérez, este último como promotor.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -81,10 +216,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/un-evento-muy-excelso-salon-de-la-fama.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Salón de la Fama del Deporte de Barahona exalta a doce glorias en su VIII Ceremonial",
-    "summary": "El Salón de la Fama del Deporte de los Barahoneros celebró el pasado domingo su VIII Ceremonial de Exaltación en la UCATEBA, donde inmortalizó a doce figuras de distintas disciplinas, según Diario Digital Barahona. Edgar de Jesús Batista Carrasco, director general de la OGTIC, asumió la presidencia de honor y recibió la Medalla del Mérito, una placa y fue investido como miembro del Comité de Honor del Pabellón. Entre los exaltados figuran Julio Lugo, Pascual Matos y Bienvenido Matos Pérez, este último como promotor.",
-    "slug": "2026-12-07-salon-de-la-fama-del-deporte-de-barahona-exalta-a-doce-glorias-en-su"
+    "lastViolations": []
   },
   {
     "id": "2026-12-07-ac6e1f3d",
