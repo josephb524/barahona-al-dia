@@ -1,14 +1,43 @@
 [
   {
+    "id": "2026-12-09-847ba31a",
+    "createdAt": "2026-12-09T10:55:18.782Z",
+    "publishedAt": "2026-12-09T10:10:05.000Z",
+    "updatedAt": "2026-12-09T10:55:18.782Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Bahoruco",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Larimar impulsa economía y turismo",
+        "url": "https://lalupadelsur.com/2026/12/09/larimar-barahona-economia-turismo-ruta-minera/",
+        "publishedAt": "2026-12-09T10:10:05.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Escuela Taller del Larimar capacita a 722 personas y amplía formación a Pedernales",
+    "summary": "La Escuela Taller del Larimar, fundada en 2014 en el distrito municipal Bahoruco, formó a 722 personas en el período 2022-2026, según datos del Infotep: 413 hombres y 309 mujeres. En 2026 el centro tuvo 174 matriculados y el Infotep llevó a Pedernales una capacitación en prendas de larimar para 25 participantes. Miguel Ángel Féliz, administrador del centro, señaló la importancia de reconocer la labor de los mineros en la cadena de valor.",
+    "slug": "2026-12-09-escuela-taller-del-larimar-capacita-a-722-personas-y-amplia-formacion"
+  },
+  {
     "id": "2026-12-08-531de547",
+    "slug": "2026-12-08-idac-y-ucateba-presentan-oportunidades-de-formacion-aeronautica-a",
     "createdAt": "2026-12-08T23:59:02.929Z",
     "publishedAt": "2026-12-08T20:28:58.000Z",
-    "updatedAt": "2026-12-08T23:59:02.929Z",
+    "updatedAt": "2026-12-09T10:55:18.782Z",
     "category": "Educación",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "IDAC y Ucateba realizan conversatorio sobre aviación para jóvenes de la región Enriquillo",
+    "summary": "El IDAC y la Universidad Católica Tecnológica de Barahona (Ucateba) realizaron el conversatorio \"La aviación en la región Enriquillo\", dirigido a estudiantes de Barahona, Pedernales, Bahoruco e Independencia, según La Lupa del Sur. El director del IDAC, Igor Rodríguez Durán, indicó que el Aeropuerto Internacional Cabo Rojo, en Pedernales, generará demanda de personal en control de tránsito aéreo, meteorología, mantenimiento aeronáutico y seguridad operacional. El rector de Ucateba, Marco Antonio Pérez Pérez, destacó un convenio suscrito el 10 de noviembre por el IDAC, la ASCA y esa casa de estudios, que contempla aulas inteligentes y prioriza a egresados de Ucateba en contrataciones vinculadas al aeropuerto. La actividad incluyó un panel y la presentación de un simulador de vuelo.",
     "sources": [
       {
         "outlet": "El Nuevo Diario",
@@ -25,6 +54,14 @@
         "publishedAt": "2026-12-08T20:42:42.000Z",
         "feedId": "lalupadelsur",
         "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*IDAC y UCATEBA abren las puertas de la aviación civil al talento joven de la región Enriquillo*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/idac-y-ucateba-abren-las-puertas-de-la.html",
+        "publishedAt": "2026-12-09T03:47:48.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
       }
     ],
     "image": {
@@ -33,13 +70,11 @@
       "articleUrl": "https://elnuevodiario.com.do/idac-y-ucateba-promueven-oportunidades-de-formacion-aeronautica-en-el-sur/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "IDAC y Ucateba presentan oportunidades de formación aeronáutica a jóvenes del sur",
-    "summary": "El IDAC y la Universidad Católica Tecnológica de Barahona (Ucateba) sostuvieron un encuentro con jóvenes de la región Enriquillo para dar a conocer opciones de formación y empleo en aviación civil, según El Nuevo Diario. El director del IDAC, Igor Rodríguez Durán, señaló que el Aeropuerto Internacional de Cabo Rojo, en Pedernales, demandará personal en control de tránsito aéreo, meteorología, mantenimiento de aeronaves y seguridad operacional. El rector de Ucateba, Marco Antonio Pérez Pérez, recordó un acuerdo firmado el 10 de noviembre entre ambas instituciones y la ASCA para establecer aulas inteligentes y facilitar la inserción laboral de egresados.",
-    "slug": "2026-12-08-idac-y-ucateba-presentan-oportunidades-de-formacion-aeronautica-a"
+    "lastViolations": []
   },
   {
     "id": "2026-12-08-d1dfa5f1",
+    "slug": "2026-12-08-bertilio-lopez-feliz-rolita-destacado-luchador-olimpico-y-entrenador",
     "createdAt": "2026-12-08T23:59:02.929Z",
     "publishedAt": "2026-12-08T18:41:15.000Z",
     "updatedAt": "2026-12-08T23:59:02.929Z",
@@ -48,6 +83,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Cabral",
+    "headline": "Bertilio López Féliz (Rolita), destacado luchador olímpico y entrenador de Barahona",
+    "summary": "Bertilio López Féliz (Rolita), nacido en Cabral, Barahona, en 1974, se inició en la lucha olímpica a los 9 años bajo la dirección de Luis Mercedes Pérez (Chichá). Fue campeón infantil en varias divisiones y juvenil, y en 1997 fue integrado a la Marina de Guerra como luchador, según Diario Digital Barahona. Como entrenador de la Policía Nacional desde 2004, logró múltiples campeonatos en Juegos Deportivos Militares y Policiales.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -64,13 +101,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-matos-feliz-nuestras-glorias.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Bertilio López Féliz (Rolita), destacado luchador olímpico y entrenador de Barahona",
-    "summary": "Bertilio López Féliz (Rolita), nacido en Cabral, Barahona, en 1974, se inició en la lucha olímpica a los 9 años bajo la dirección de Luis Mercedes Pérez (Chichá). Fue campeón infantil en varias divisiones y juvenil, y en 1997 fue integrado a la Marina de Guerra como luchador, según Diario Digital Barahona. Como entrenador de la Policía Nacional desde 2004, logró múltiples campeonatos en Juegos Deportivos Militares y Policiales.",
-    "slug": "2026-12-08-bertilio-lopez-feliz-rolita-destacado-luchador-olimpico-y-entrenador"
+    "lastViolations": []
   },
   {
     "id": "2026-12-08-1f1c5066",
+    "slug": "2026-12-08-barahona-inaugura-la-temporada-navidena-con-encendido-de-luces-y",
     "createdAt": "2026-12-08T23:59:02.929Z",
     "publishedAt": "2026-12-08T18:32:28.000Z",
     "updatedAt": "2026-12-08T23:59:02.929Z",
@@ -79,6 +114,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Barahona inaugura la temporada navideña con encendido de luces y concierto",
+    "summary": "La Alcaldía de Barahona inauguró la temporada navideña con un encendido de luces y un concierto popular, según Diario Digital Barahona. El acto fue encabezado por el alcalde Míctor Fernández y contó con el respaldo de la Propeep. Asistieron cientos de familias y se presentaron Ramón Orlando y Crazy Design.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -95,21 +132,21 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-municipal-barahona-da-la.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Barahona inaugura la temporada navideña con encendido de luces y concierto",
-    "summary": "La Alcaldía de Barahona inauguró la temporada navideña con un encendido de luces y un concierto popular, según Diario Digital Barahona. El acto fue encabezado por el alcalde Míctor Fernández y contó con el respaldo de la Propeep. Asistieron cientos de familias y se presentaron Ramón Orlando y Crazy Design.",
-    "slug": "2026-12-08-barahona-inaugura-la-temporada-navidena-con-encendido-de-luces-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-08-554cee75",
+    "slug": "2026-12-08-policia-lanza-en-barahona-operativo-navidad-segura-cerca-de-la-gente",
     "createdAt": "2026-12-08T23:59:02.929Z",
     "publishedAt": "2026-12-08T15:50:00.000Z",
-    "updatedAt": "2026-12-08T23:59:02.929Z",
+    "updatedAt": "2026-12-09T10:55:18.782Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Policía inicia en Barahona operativo \"Navidad Segura Cerca de la Gente\"",
+    "summary": "La Dirección Regional Sur de la Policía Nacional dejó iniciado este martes en Barahona el operativo \"Navidad Segura Cerca de la Gente\", según Diario Libre y Diario Digital Barahona. El general Rigoberto de los Santos Guerrero, director regional Sur, indicó que el dispositivo contará con agentes policiales y de las fuerzas agregadas, distribuidos en las provincias de la región Enriquillo. La gobernadora provincial, Oneida Féliz, pidió reforzar las labores preventivas. Luego del acto, los agentes recorrieron las principales arterias comerciales de la ciudad.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -118,6 +155,14 @@
         "publishedAt": "2026-12-08T15:50:00.000Z",
         "feedId": "diariolibre",
         "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*DIRECCION REGIONAL SUR lanza operativo “Navidad Segura Cercana a la Gente 2026” en Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/direccion-regional-sur-lanza-operativo.html",
+        "publishedAt": "2026-12-09T04:05:55.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
       }
     ],
     "image": {
@@ -126,10 +171,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/08/operativo-policial-navidad-segura-cerca-de-la-gente-en-barahona/3743615"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Policía lanza en Barahona operativo \"Navidad Segura Cerca de la Gente\"",
-    "summary": "La Dirección Regional Sur de la Policía Nacional inició este martes en Barahona el operativo \"Navidad Segura Cerca de la Gente\", según Diario Libre. El director regional Sur, general Rigoberto de los Santos Guerrero, informó que el dispositivo contará con personal policial en coordinación con las Fuerzas Armadas y otros organismos. La gobernadora provincial, Oneida Féliz, exhortó a redoblar los esfuerzos preventivos. Tras el acto, los agentes recorrieron las principales arterias comerciales de la ciudad.",
-    "slug": "2026-12-08-policia-lanza-en-barahona-operativo-navidad-segura-cerca-de-la-gente"
+    "lastViolations": []
   },
   {
     "id": "2026-12-08-54470124",
@@ -222,7 +264,7 @@
     "id": "2026-12-07-ac6e1f3d",
     "createdAt": "2026-12-08T01:45:36.526Z",
     "publishedAt": "2026-12-07T20:38:58.000Z",
-    "updatedAt": "2026-12-08T01:45:36.526Z",
+    "updatedAt": "2026-12-09T10:55:18.782Z",
     "category": "Cultura",
     "status": "guard_failed",
     "attempts": 0,
@@ -234,6 +276,14 @@
         "title": "BARAHONA: Dan a conocer programa actividades celebraciones Navidad 360 en barrios y sectores del municipio",
         "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-dan-conocer-programa.html",
         "publishedAt": "2026-12-07T20:38:58.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "GESTIÓN DE EDGAR FÉLIZ: DASAC pone en marcha el programa “Navidad 360” en Barahona para llevar cenas y alegría a familias vulnerables",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/gestion-de-edgar-feliz-dasac-pone-en.html",
+        "publishedAt": "2026-12-09T04:20:36.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
       }
