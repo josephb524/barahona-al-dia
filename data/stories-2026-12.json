@@ -1,6 +1,46 @@
 [
   {
+    "id": "2026-12-09-80ef3a94",
+    "createdAt": "2026-12-10T01:24:20.937Z",
+    "publishedAt": "2026-12-09T14:37:55.000Z",
+    "updatedAt": "2026-12-10T01:24:20.937Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "El Nuevo Diario",
+        "title": "Gobernación Provincial de Barahona inicia cenas navideñas bajo el lema “Celebramos en Familia”",
+        "url": "https://elnuevodiario.com.do/gobernacion-provincial-de-barahona-inicia-cenas-navidenas-bajo-el-lema-celebramos-en-familia/",
+        "publishedAt": "2026-12-09T19:54:23.000Z",
+        "feedId": "elnuevodiario",
+        "mode": "tag"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "INSTITUCIONES DEL GOBIERNO inician cenas navideñas bajo el lema “Celebramos en Familia”",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/instituciones-del-gobierno-inician.html",
+        "publishedAt": "2026-12-09T14:37:55.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Oneida-Feliz-junto-a-personalidades-durante-cena-navidena-en-Barahona-Foto-Ramon-A-Medina-1.jpeg",
+      "outlet": "El Nuevo Diario",
+      "articleUrl": "https://elnuevodiario.com.do/gobernacion-provincial-de-barahona-inicia-cenas-navidenas-bajo-el-lema-celebramos-en-familia/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Gobernación de Barahona inicia entrega de cenas navideñas bajo el lema \"Celebramos en Familia\"",
+    "summary": "La Gobernación Provincial de Barahona, con el apoyo de la DASAC y en coordinación con el Ayuntamiento, la Oficina Senatorial, los diputados y el Indesur, inició la entrega de cenas navideñas en varios sectores del municipio, según El Nuevo Diario y Diario Digital Barahona. La gobernadora Oneida Feliz encabeza las jornadas del programa \"Navidad 360\". Feliz agradeció el respaldo del presidente Luis Abinader y exhortó a disfrutar las festividades con prudencia y moderación.",
+    "slug": "2026-12-09-gobernacion-de-barahona-inicia-entrega-de-cenas-navidenas-bajo-el"
+  },
+  {
     "id": "2026-12-09-847ba31a",
+    "slug": "2026-12-09-escuela-taller-del-larimar-capacita-a-722-personas-y-amplia-formacion",
     "createdAt": "2026-12-09T10:55:18.782Z",
     "publishedAt": "2026-12-09T10:10:05.000Z",
     "updatedAt": "2026-12-09T10:55:18.782Z",
@@ -9,6 +49,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Bahoruco",
+    "headline": "Escuela Taller del Larimar capacita a 722 personas y amplía formación a Pedernales",
+    "summary": "La Escuela Taller del Larimar, fundada en 2014 en el distrito municipal Bahoruco, formó a 722 personas en el período 2022-2026, según datos del Infotep: 413 hombres y 309 mujeres. En 2026 el centro tuvo 174 matriculados y el Infotep llevó a Pedernales una capacitación en prendas de larimar para 25 participantes. Miguel Ángel Féliz, administrador del centro, señaló la importancia de reconocer la labor de los mineros en la cadena de valor.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -20,17 +62,44 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Escuela Taller del Larimar capacita a 722 personas y amplía formación a Pedernales",
-    "summary": "La Escuela Taller del Larimar, fundada en 2014 en el distrito municipal Bahoruco, formó a 722 personas en el período 2022-2026, según datos del Infotep: 413 hombres y 309 mujeres. En 2026 el centro tuvo 174 matriculados y el Infotep llevó a Pedernales una capacitación en prendas de larimar para 25 participantes. Miguel Ángel Féliz, administrador del centro, señaló la importancia de reconocer la labor de los mineros en la cadena de valor.",
-    "slug": "2026-12-09-escuela-taller-del-larimar-capacita-a-722-personas-y-amplia-formacion"
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-09-de7bea36",
+    "createdAt": "2026-12-10T01:24:20.937Z",
+    "publishedAt": "2026-12-09T10:08:00.000Z",
+    "updatedAt": "2026-12-10T01:24:20.937Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Hombre acusado de balear a joven en Barahona sigue prófugo",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/09/hombre-acusado-de-balear-a-joven-en-barahona-sigue-profugo/3744312",
+        "publishedAt": "2026-12-09T10:08:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/09/hombre-acusado-de-balear-a-joven-en-barahona-sigue-profugo-458bb3ec-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/09/hombre-acusado-de-balear-a-joven-en-barahona-sigue-profugo/3744312"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
   },
   {
     "id": "2026-12-08-531de547",
     "slug": "2026-12-08-idac-y-ucateba-presentan-oportunidades-de-formacion-aeronautica-a",
     "createdAt": "2026-12-08T23:59:02.929Z",
     "publishedAt": "2026-12-08T20:28:58.000Z",
-    "updatedAt": "2026-12-09T10:55:18.782Z",
+    "updatedAt": "2026-12-10T01:24:20.937Z",
     "category": "Educación",
     "status": "summarized",
     "attempts": 0,
@@ -62,6 +131,14 @@
         "publishedAt": "2026-12-09T03:47:48.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
+      },
+      {
+        "outlet": "Diario Libre",
+        "title": "Aeropuerto de Cabo Rojo abre oportunidades para jóvenes del sur",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/09/aeropuerto-de-cabo-rojo-abre-oportunidades-para-jovenes-del-sur/3744606",
+        "publishedAt": "2026-12-09T14:35:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
       }
     ],
     "image": {
