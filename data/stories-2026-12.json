@@ -1,6 +1,201 @@
 [
   {
+    "id": "2026-12-10-903ad903",
+    "createdAt": "2026-12-10T15:56:14.255Z",
+    "publishedAt": "2026-12-10T15:51:45.000Z",
+    "updatedAt": "2026-12-10T15:56:14.255Z",
+    "category": "Política",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Palo Alto",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "FUERZA DEL PUEBLO agasaja con cena de navidad a comunicadores y periodistas de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/fuerza-del-pueblo-agasaja-con-cena-de.html",
+        "publishedAt": "2026-12-10T15:51:45.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimBoBqpHyx0IsCVLnLxeCYwh55kBYWR2mxTXLhEJrPRcaAFrFFcoyWZMcP6BQl6mpApt0JlxGTWCWlt5kVskTrLk0c66g33Xg9ugG17jxp7MOZbYTq49bX2wt1f0ccFO-wILYDwBxHbm9J-_Kjg_nRClDAmmZlLNCZEsTxhfT-kt2FLVxdTBq0wvH3hVI/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/fuerza-del-pueblo-agasaja-con-cena-de.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Fuerza del Pueblo agasaja con cena navideña a comunicadores de Barahona",
+    "summary": "La Fuerza del Pueblo celebró el encuentro \"Una Navidad para Encontrarnos\" con periodistas, comunicadores y hacedores de opinión pública de la provincia, según Diario Digital Barahona. El evento incluyó una cena en el Restaurant Parador Palo Alto, en el cruce de Palo Alto, carretera Barahona-Azua. Estuvo encabezado por Quilvio Ramón Medina M., presidente provincial; Rafael Mendoza, presidente municipal; Noris Medina; Orlando González; y Benny Rodriguez, coordinador de los comunicadores de la FP.",
+    "slug": "2026-12-10-fuerza-del-pueblo-agasaja-con-cena-navidena-a-comunicadores-de"
+  },
+  {
+    "id": "2026-12-10-3a9139ae",
+    "createdAt": "2026-12-10T15:56:14.255Z",
+    "publishedAt": "2026-12-10T15:08:15.000Z",
+    "updatedAt": "2026-12-10T15:56:14.255Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "INICIAN trabajos de iluminación en la Villa Olímpica de Barahona con respaldo del Ministerio de Deportes",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/inician-trabajos-de-iluminacion-en-la.html",
+        "publishedAt": "2026-12-10T15:08:15.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhA0UTSOLWRxCzpdR7kgloX7MzOYn0BX9cmMrcq7-2olqQNPJ7ELLHmx39Z_7f52SbaUwJzWRFaEljGSWNQ8-bxDktEG17b_iH1rVKurxV3_IkrQaNRwpXlICn1BSIJ1ObEFQJQUrtU1SzI4Dm2kndjFHtDcxBYPBoCyLDPgQ7uHf5iNppLRWqhOCRXFLk/s1200/935887540_10166614974509258_2579294981721762405_n.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/inician-trabajos-de-iluminacion-en-la.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Inician trabajos de iluminación en la Villa Olímpica de Barahona",
+    "summary": "La Dirección Provincial de Deportes inició los trabajos de iluminación en el entorno de la Villa Olímpica de Barahona, ejecutados a través del Ministerio de Deportes y Recreación (Miderec), según informó Diario Digital Barahona. El director provincial de Deportes, Christian Jairo Núñez, indicó que la obra busca mejorar la visibilidad y reforzar la seguridad para atletas, familias y visitantes. Núñez agradeció al regidor Ricardo Dominici (Iki) por facilitar un camión canasto para la instalación de las luminarias.",
+    "slug": "2026-12-10-inician-trabajos-de-iluminacion-en-la-villa-olimpica-de-barahona"
+  },
+  {
+    "id": "2026-12-10-081e5a5a",
+    "createdAt": "2026-12-10T15:56:14.255Z",
+    "publishedAt": "2026-12-10T14:28:10.000Z",
+    "updatedAt": "2026-12-10T15:56:14.255Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "La Guázara",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "MÁS DE 750 estudiantes de secundaria protagonizan jornada de compromiso ambiental en La Guázara",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/mas-de-750-estudiantes-de-secundaria.html",
+        "publishedAt": "2026-12-10T14:28:10.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXGJJSHJ3iQ63KyY-FCISaeCSJAIjkzYv5zg_nQLooRuWGWIp6wRBeHUvPJO8kAk8N6RADL-HSLtOrtMkjsRRVly399NS3I8_RYTJSL3bMwrnEVRvEKVmYaK9SVrK-64qokEHQgh8-hwESx6Iz_rQs1fMCfDsmAh5rN1RScf-MCZzsCaxdZ3nQkaYAguA/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/mas-de-750-estudiantes-de-secundaria.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Más de 750 estudiantes de secundaria participan en jornada ambiental en La Guázara",
+    "summary": "Más de 750 estudiantes del Nivel Secundario de diversos centros educativos participaron en una jornada de compromiso ambiental y siembra de árboles en La Guázara, según Diario Digital Barahona. La actividad contó con el respaldo de la Dirección Regional 01 de Educación Barahona-Pedernales, Medio Ambiente, la Gobernación Provincial y otras instituciones. La directora regional de Educación, Wanda Farrell, destacó la importancia de integrar a la juventud en proyectos que trasciendan el aula.",
+    "slug": "2026-12-10-mas-de-750-estudiantes-de-secundaria-participan-en-jornada-ambiental"
+  },
+  {
+    "id": "2026-12-10-0e751ebb",
+    "createdAt": "2026-12-10T15:56:14.255Z",
+    "publishedAt": "2026-12-10T14:10:38.000Z",
+    "updatedAt": "2026-12-10T15:56:14.255Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "CON RESPALDO DE DASAC: Alcaldía, Gobernación y otras instituciones llevan Navidad 360 a los sectores Peublo Nuevo e Imbert de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/con-respaldo-de-dasac-alcaldia.html",
+        "publishedAt": "2026-12-10T14:10:38.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjo6SZv8ytCxPbneU2pgnIdjdPyvR9rbvw8HYfXSwCJtXgWFtc3JGSIUTz1MPMpQ9rxWOdm2CoVjcRw6A1MAYQLMprDj6r5MF2zML_L8esofevSSSxoNtQPytss9ONLy23SFcJaElxjRozgc8YTzviJU5irlOHDSnwWO-cmf_15qZ4uSAAztugAi-Y8RUE/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/con-respaldo-de-dasac-alcaldia.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Navidad 360 lleva jornada familiar a Pueblo Nuevo e Imbert en Barahona",
+    "summary": "El programa gubernamental \"Navidad 360\" realizó el miércoles 9 de diciembre una jornada de integración familiar en los sectores Pueblo Nuevo e Imbert, de Barahona, según Diario Digital Barahona. La actividad, enmarcada en \"Gobierno en los Barrios\", tuvo como escenario principal la cancha de Pueblo Nuevo y contó con el respaldo de la DASAC, la Alcaldía Municipal y la Gobernación Provincial, entre otras entidades. Voceros de las instituciones destacaron la participación de los comunitarios.",
+    "slug": "2026-12-10-navidad-360-lleva-jornada-familiar-a-pueblo-nuevo-e-imbert-en-barahona"
+  },
+  {
+    "id": "2026-12-10-59d80e0c",
+    "createdAt": "2026-12-10T15:56:14.255Z",
+    "publishedAt": "2026-12-10T12:29:59.000Z",
+    "updatedAt": "2026-12-10T15:56:14.255Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Jaquimeyes",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "MA Flow muere en enfrentamiento policial en Jaquimeyes",
+        "url": "https://lalupadelsur.com/2026/12/10/ma-flow-muere-enfrentamiento-policial-jaquimeyes/",
+        "publishedAt": "2026-12-10T12:39:24.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "POLICÍA NACIONAL informa abate a hombre tras supuestamente enfrentar a miembros del DICRIM durante ejecución de orden judicial en Barahona; ocupan arma de fuego ilegal",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-abate-hombre.html",
+        "publishedAt": "2026-12-10T12:29:59.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLvVZK-m6hTngwm-WKnUEyuKuJ3DXScKAitYFqOZ4krBKrOWUT6HWFniXZeNcNSLruWzvPODKq33nrqghPojOdmKZhtBXwFwF2UiWnMey3jddmLZwiTxRbKU-eP8rRrK8sGIjBGP3plH471LTelY-QOHRRp8cgOQ1q2P9FndVr57o5n_k9YMMPRfZxuZA/s1200/926532108_4470825229834547_8129164169548112944_n.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-abate-hombre.html"
+    },
+    "headline": "Muere hombre tras enfrentamiento con agentes del DICRIM en Jaquimeyes",
+    "summary": "Arístides Arismendy Batista Féliz, alias «MA Flow», de 36 años, falleció en el Hospital Regional Universitario Jaime Mota tras resultar herido en un enfrentamiento con agentes del DICRIM en Jaquimeyes, según la Policía Nacional. El operativo buscaba ejecutar una orden judicial en su contra por su presunta vinculación con un tiroteo que dejó dos heridos. En la intervención fue ocupada una pistola y fue detenido Maikel Domingo Pineda, quien resultó ileso. La Policía indicó que Batista Féliz tenía cinco registros policiales.",
+    "slug": "2026-12-10-muere-hombre-tras-enfrentamiento-con-agentes-del-dicrim-en-jaquimeyes"
+  },
+  {
+    "id": "2026-12-10-5ea10d8a",
+    "createdAt": "2026-12-10T15:56:14.255Z",
+    "publishedAt": "2026-12-10T09:41:05.000Z",
+    "updatedAt": "2026-12-10T15:56:14.255Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Bahoruco",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Larimar de Barahona: riqueza, identidad y desafíos",
+        "url": "https://lalupadelsur.com/2026/12/10/larimar-barahona-riqueza-identidad-desafios/",
+        "publishedAt": "2026-12-10T09:41:05.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2026/12/ejempla.jpeg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/10/larimar-barahona-riqueza-identidad-desafios/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Larimar de Barahona: cooperativa agrupa a unos 350 mineros y enfrenta limitaciones económicas",
+    "summary": "El presidente de la Cooperativa de Larimar de Bahoruco informó que la entidad reúne aproximadamente a 350 miembros y destina parte de sus recursos a socorrer a los socios ante problemas de salud y otras dificultades. No obstante, indicó que la organización no cuenta con un capital acumulado de importancia. La gobernadora de Barahona, Oneida Catalina Féliz Medina, afirmó que el larimar es parte de la identidad provincial y que la Gobernación apoya la capacitación de artesanos y la comercialización de la piedra.",
+    "slug": "2026-12-10-larimar-de-barahona-cooperativa-agrupa-a-unos-350-mineros-y-enfrenta"
+  },
+  {
     "id": "2026-12-09-80ef3a94",
+    "slug": "2026-12-09-gobernacion-de-barahona-inicia-entrega-de-cenas-navidenas-bajo-el",
     "createdAt": "2026-12-10T01:24:20.937Z",
     "publishedAt": "2026-12-09T14:37:55.000Z",
     "updatedAt": "2026-12-10T01:24:20.937Z",
@@ -9,6 +204,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Gobernación de Barahona inicia entrega de cenas navideñas bajo el lema \"Celebramos en Familia\"",
+    "summary": "La Gobernación Provincial de Barahona, con el apoyo de la DASAC y en coordinación con el Ayuntamiento, la Oficina Senatorial, los diputados y el Indesur, inició la entrega de cenas navideñas en varios sectores del municipio, según El Nuevo Diario y Diario Digital Barahona. La gobernadora Oneida Feliz encabeza las jornadas del programa \"Navidad 360\". Feliz agradeció el respaldo del presidente Luis Abinader y exhortó a disfrutar las festividades con prudencia y moderación.",
     "sources": [
       {
         "outlet": "El Nuevo Diario",
@@ -33,10 +230,7 @@
       "articleUrl": "https://elnuevodiario.com.do/gobernacion-provincial-de-barahona-inicia-cenas-navidenas-bajo-el-lema-celebramos-en-familia/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Gobernación de Barahona inicia entrega de cenas navideñas bajo el lema \"Celebramos en Familia\"",
-    "summary": "La Gobernación Provincial de Barahona, con el apoyo de la DASAC y en coordinación con el Ayuntamiento, la Oficina Senatorial, los diputados y el Indesur, inició la entrega de cenas navideñas en varios sectores del municipio, según El Nuevo Diario y Diario Digital Barahona. La gobernadora Oneida Feliz encabeza las jornadas del programa \"Navidad 360\". Feliz agradeció el respaldo del presidente Luis Abinader y exhortó a disfrutar las festividades con prudencia y moderación.",
-    "slug": "2026-12-09-gobernacion-de-barahona-inicia-entrega-de-cenas-navidenas-bajo-el"
+    "lastViolations": []
   },
   {
     "id": "2026-12-09-847ba31a",
