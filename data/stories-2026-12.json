@@ -1,6 +1,224 @@
 [
   {
+    "id": "2026-12-10-9871ded8",
+    "createdAt": "2026-12-11T07:59:34.772Z",
+    "publishedAt": "2026-12-11T03:53:22.000Z",
+    "updatedAt": "2026-12-11T07:59:34.772Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "AUTORIZADAS POR EDGAR FELIZ ARBONA: DASAC entrega sillas de ruedas al Hospital Jaime Mota para agilizar el traslado de pacientes en Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/autorizadas-por-edgar-feliz-arbona.html",
+        "publishedAt": "2026-12-11T03:53:22.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTejACQ_DiFb6mfAtIS8ZQa871uGx35a0QNteQ16tB_h_5JOvkSr6u3KEFME8Z2hwwT3Ls21GtaoXjDuHKlAE9EW_EfHV-cRjqyZ8RFfP2ZlxQXWMX1Bwz21kkxoOm9Kl268Lhnd8WnlqCytokZZww7QrcOq7-QCa0s2vcKtXFMWTxpfvM0-t6j1h8gvQ/s1200/5a14dfc8-d5ac-49b7-bb27-3e44edce9827%20(1).jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/autorizadas-por-edgar-feliz-arbona.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "DASAC entrega sillas de ruedas al Hospital Regional Universitario Jaime Mota",
+    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) donó un lote de sillas de ruedas al Hospital Regional Universitario Jaime Mota, según Diario Digital Barahona. La entrega fue gestionada por la directora del hospital, Jenny Olivero, y el administrador Darlin Cuevas, quienes solicitaron el apoyo. Las unidades serán distribuidas en Emergencia, Imágenes, Internamiento, Medicina Interna, Pediatría y el área Posquirúrgica.",
+    "slug": "2026-12-10-dasac-entrega-sillas-de-ruedas-al-hospital-regional-universitario"
+  },
+  {
+    "id": "2026-12-10-a5464b24",
+    "createdAt": "2026-12-11T07:59:34.772Z",
+    "publishedAt": "2026-12-11T02:30:00.000Z",
+    "updatedAt": "2026-12-11T07:59:34.772Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "DOS EVENTOS QUE NOS UNEN: Premios de Oro y la Exaltación a la Inmortalidad Deportiva de Barahona.",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/dos-eventos-que-nos-unen-premios-de-oro.html",
+        "publishedAt": "2026-12-11T02:30:00.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZz6mKKne5yCwYCrs65op8r938Iok_QksyxXYjBkV_QjEI2zBWi00hxDD6m4_WuqpH8AXFBRKVFBLYTxflaZ6SO5W3E3PtXMMfXX5dJpQtb-6WSHMT0cDPfqExINuWlbvCRCLbGS-8mR1epagEXbmk_xgRMUzU6x0TE2iqsQDqpMC293Gml3PnPvkypew/s1200/IMG-20261122-WA0137.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/dos-eventos-que-nos-unen-premios-de-oro.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Barahona celebra los Premios de Oro y la Exaltación a la Inmortalidad Deportiva",
+    "summary": "Según Diario Digital Barahona, Barahona fue escenario de los Premios de Oro y el VIII Ceremonial de Exaltación a la Inmortalidad Deportiva del Pabellón de la Fama del Deporte de Barahona. El medio señala que ambos eventos buscan reconocer a personas e instituciones y proyectar el deporte como memoria y orgullo para la juventud.",
+    "slug": "2026-12-10-barahona-celebra-los-premios-de-oro-y-la-exaltacion-a-la-inmortalidad"
+  },
+  {
+    "id": "2026-12-10-dc59e1eb",
+    "createdAt": "2026-12-11T07:59:34.772Z",
+    "publishedAt": "2026-12-10T22:47:37.000Z",
+    "updatedAt": "2026-12-11T07:59:34.772Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "INDESUR aporta tableros, aros y balones a comunidad estudiantil Colegio Apocalipsis",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-aporta-tableros-aros-y-balones.html",
+        "publishedAt": "2026-12-10T22:47:37.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzu5gkY1MzevSL_b1cLSAduB7B0laQrWtGaaW20C5GregYG01GYsNrJXqLvfChOxTYkswABMC48Nb81mgILdfDhTpOd-Eytw_13GA1WOvBCWG9cB2QoL4_l3nevsFtZtqdrhDQFaAc7GYwDTQIygxiuKqMOYyq8OfHmh7vmSHxpjGdJIAxINSfnvczp0A/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-aporta-tableros-aros-y-balones.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "INDESUR entrega tableros, aros y balones al Colegio Apocalipsis en Barahona",
+    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) entregó utilería deportiva a la comunidad estudiantil del Colegio Apocalipsis, en Barahona, según Diario Digital Barahona. El donativo consistió en dos tableros reglamentarios, sus aros y un lote de balones de baloncesto. El director ejecutivo de INDESUR, Noel Octavio Suberví Nin, destacó la importancia de dotar a los centros educativos de herramientas para la recreación sana.",
+    "slug": "2026-12-10-indesur-entrega-tableros-aros-y-balones-al-colegio-apocalipsis-en"
+  },
+  {
+    "id": "2026-12-10-505c16bf",
+    "createdAt": "2026-12-11T07:59:34.772Z",
+    "publishedAt": "2026-12-10T18:11:13.000Z",
+    "updatedAt": "2026-12-11T07:59:34.772Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Vicente Noble",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "SIGUEN LAS FIESTAS POPULARES! Allendy y Shadow Blow estarán en tarima en malecón de Barahona el lunes 21 de diciembre a las 7:00 de la noche",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/siguen-las-fiestas-populares-allendy-y.html",
+        "publishedAt": "2026-12-10T18:11:13.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYYlDKl67oBMJZmqRG7S5yh3P7XhgC4rF3VvoSaUSdGhXIPAMkuP9rOXNwB1erBZfGwipguskNy-aqeWdjrao0vUUtNjiPl2gwv8IdifxlWLZ8XJKYXF0bUAQgk2lPdGFBrnQKTbI2LSgHZe8AF4BHXQC_f_qO6WvMv5SNcCcX6e5xalFLEhDw_KVUUDg/s1200/ALCALDIA.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/siguen-las-fiestas-populares-allendy-y.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Allendy y Shadow Blow encabezarán las Fiestas Navideñas 2026 en el Malecón de Barahona",
+    "summary": "Allendy y Shadow Blow actuarán en el Malecón de Barahona el lunes 21 de diciembre, desde las 7:00 p. m., según el afiche promocional del espectáculo. La actividad forma parte de las \"Fiestas Navideñas 2026\", respaldada por la Presidencia de la República Dominicana, la FEDOMU y la Liga Municipal Dominicana, en coordinación con el ayuntamiento local y con producción de WZS Events.",
+    "slug": "2026-12-10-allendy-y-shadow-blow-encabezaran-las-fiestas-navidenas-2026-en-el"
+  },
+  {
+    "id": "2026-12-10-f034dab3",
+    "createdAt": "2026-12-11T07:59:34.772Z",
+    "publishedAt": "2026-12-10T17:38:06.000Z",
+    "updatedAt": "2026-12-11T07:59:34.772Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "5TA. BRIGADA DE INFANTERÍA DEL EJÉRCITO realizará este jueves Marcha de Endurecimiento en Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/5ta-brigada-de-infanteria-del-ejercito.html",
+        "publishedAt": "2026-12-10T17:38:06.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiS61nRT6PXftGQbH5N92g_X74riqElCjOmC-L2kBsBPmGwNm5pd_zCvtOzbzJNPgXyClk9VVk_qy8NFUNVBSJOAeuDTuk8YoGwqeVHEf14gKDPdyzJ2NS5ZF8VNG3f26TciMEPVoSRVL0fcFm51MtFt9rjVe9ifbuvcsUx2yCJPNeCA1GHOopr1E1PqCs/s1200/ejercito.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/5ta-brigada-de-infanteria-del-ejercito.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "5ta. Brigada de Infantería realizará marcha de endurecimiento en Barahona",
+    "summary": "La 5ta. Brigada de Infantería del Ejército de República Dominicana informó que este jueves 10 de diciembre de 2026, desde las 04:30 de la madrugada, realizará una Marcha de Endurecimiento (Vivaque) en todo el municipio de Barahona. Según el comunicado oficial, la actividad corresponde al programa de entrenamiento continuo de la institución castrense. La unidad pidió a la población mantener la calma ante el desplazamiento de tropas y equipos, y aclaró que se trata de una práctica habitual de instrucción.",
+    "slug": "2026-12-10-5ta-brigada-de-infanteria-realizara-marcha-de-endurecimiento-en"
+  },
+  {
+    "id": "2026-12-10-c9305189",
+    "createdAt": "2026-12-11T07:59:34.772Z",
+    "publishedAt": "2026-12-10T17:18:36.000Z",
+    "updatedAt": "2026-12-11T07:59:34.772Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "REGIONAL 01 DE EDUCACIÓN resalta innovación estudiantil durante la Feria STEAM 2026 en Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/regional-01-de-educacion-resalta.html",
+        "publishedAt": "2026-12-10T17:18:36.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRBoCeEi4iC2sfjAcfN_PMXPzxkxVD911fWBMgg7VqGXZ2CFzkeRGGLAtRF1hy6KU-h70QthBs05ok3xUzfFgvf7tEbokXqciWMwgTwlgwSm2j8Jm2evoNnRvvrZml8lBA-duCJhe5zNfkR9QNEE4BMo3HcfdbV_qVf1E-a0wkio244UmOoeSqC5hRgLc/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/regional-01-de-educacion-resalta.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Feria STEAM 2026 reúne siete proyectos estudiantiles en su etapa regional en Barahona",
+    "summary": "La Regional 01 de Educación Barahona-Pedernales realizó la etapa regional de la Feria STEAM 2026 el 8 de diciembre en el Obispado de Barahona, según Diario Digital Barahona. Un jurado evaluó siete propuestas estudiantiles para escoger a los ganadores por categoría. La actividad fue coordinada por la técnico docente Nayadet Fernández, y la directora Wanda Farrell Pérez felicitó a los centros, docentes y estudiantes participantes.",
+    "slug": "2026-12-10-feria-steam-2026-reune-siete-proyectos-estudiantiles-en-su-etapa"
+  },
+  {
+    "id": "2026-12-10-58190804",
+    "createdAt": "2026-12-11T07:59:34.772Z",
+    "publishedAt": "2026-12-10T16:25:40.000Z",
+    "updatedAt": "2026-12-11T07:59:34.772Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "INAUGURAN EN BARAHONA el establecimiento BUTTERFLY, una nueva propuesta en detalles y regalos personalizados",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/inauguran-en-barahona-el.html",
+        "publishedAt": "2026-12-10T16:25:40.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZTR9h_T9oeDUQ0DXBj8Mdq9GL0cXu_DkckGyCnjWBntEabRMqKKlLoyovEvOCxltF-Pgq26BfdpZ8eJ8Pi-94zPvo5eBbBQHIEkal8014nIvHaFcZrmpE0kncfKMUll44S3JTGklBCe1ShxSfYUFSerp-UqQ6QamLGYONwtPciNJ3FpqckYK_H337Ikc/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/inauguran-en-barahona-el.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Inauguran en Barahona el establecimiento Butterfly, de detalles y regalos personalizados",
+    "summary": "El establecimiento Butterfly abrió sus puertas en Barahona, liderado por Rosanny Méndez, según Diario Digital Barahona. Ofrece detalles personalizados, arreglos de globos, regalos y accesorios para celebraciones como nacimientos, bautismos, cumpleaños y graduaciones. Está ubicado en la calle Amador Pons, esquina Trinitaria, y atiende todos los días.",
+    "slug": "2026-12-10-inauguran-en-barahona-el-establecimiento-butterfly-de-detalles-y"
+  },
+  {
     "id": "2026-12-10-903ad903",
+    "slug": "2026-12-10-fuerza-del-pueblo-agasaja-con-cena-navidena-a-comunicadores-de",
     "createdAt": "2026-12-10T15:56:14.255Z",
     "publishedAt": "2026-12-10T15:51:45.000Z",
     "updatedAt": "2026-12-10T15:56:14.255Z",
@@ -9,6 +227,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Palo Alto",
+    "headline": "Fuerza del Pueblo agasaja con cena navideña a comunicadores de Barahona",
+    "summary": "La Fuerza del Pueblo celebró el encuentro \"Una Navidad para Encontrarnos\" con periodistas, comunicadores y hacedores de opinión pública de la provincia, según Diario Digital Barahona. El evento incluyó una cena en el Restaurant Parador Palo Alto, en el cruce de Palo Alto, carretera Barahona-Azua. Estuvo encabezado por Quilvio Ramón Medina M., presidente provincial; Rafael Mendoza, presidente municipal; Noris Medina; Orlando González; y Benny Rodriguez, coordinador de los comunicadores de la FP.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +245,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/fuerza-del-pueblo-agasaja-con-cena-de.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Fuerza del Pueblo agasaja con cena navideña a comunicadores de Barahona",
-    "summary": "La Fuerza del Pueblo celebró el encuentro \"Una Navidad para Encontrarnos\" con periodistas, comunicadores y hacedores de opinión pública de la provincia, según Diario Digital Barahona. El evento incluyó una cena en el Restaurant Parador Palo Alto, en el cruce de Palo Alto, carretera Barahona-Azua. Estuvo encabezado por Quilvio Ramón Medina M., presidente provincial; Rafael Mendoza, presidente municipal; Noris Medina; Orlando González; y Benny Rodriguez, coordinador de los comunicadores de la FP.",
-    "slug": "2026-12-10-fuerza-del-pueblo-agasaja-con-cena-navidena-a-comunicadores-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-3a9139ae",
+    "slug": "2026-12-10-inician-trabajos-de-iluminacion-en-la-villa-olimpica-de-barahona",
     "createdAt": "2026-12-10T15:56:14.255Z",
     "publishedAt": "2026-12-10T15:08:15.000Z",
     "updatedAt": "2026-12-10T15:56:14.255Z",
@@ -40,6 +258,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Villa Central",
+    "headline": "Inician trabajos de iluminación en la Villa Olímpica de Barahona",
+    "summary": "La Dirección Provincial de Deportes inició los trabajos de iluminación en el entorno de la Villa Olímpica de Barahona, ejecutados a través del Ministerio de Deportes y Recreación (Miderec), según informó Diario Digital Barahona. El director provincial de Deportes, Christian Jairo Núñez, indicó que la obra busca mejorar la visibilidad y reforzar la seguridad para atletas, familias y visitantes. Núñez agradeció al regidor Ricardo Dominici (Iki) por facilitar un camión canasto para la instalación de las luminarias.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,13 +276,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/inician-trabajos-de-iluminacion-en-la.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Inician trabajos de iluminación en la Villa Olímpica de Barahona",
-    "summary": "La Dirección Provincial de Deportes inició los trabajos de iluminación en el entorno de la Villa Olímpica de Barahona, ejecutados a través del Ministerio de Deportes y Recreación (Miderec), según informó Diario Digital Barahona. El director provincial de Deportes, Christian Jairo Núñez, indicó que la obra busca mejorar la visibilidad y reforzar la seguridad para atletas, familias y visitantes. Núñez agradeció al regidor Ricardo Dominici (Iki) por facilitar un camión canasto para la instalación de las luminarias.",
-    "slug": "2026-12-10-inician-trabajos-de-iluminacion-en-la-villa-olimpica-de-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-081e5a5a",
+    "slug": "2026-12-10-mas-de-750-estudiantes-de-secundaria-participan-en-jornada-ambiental",
     "createdAt": "2026-12-10T15:56:14.255Z",
     "publishedAt": "2026-12-10T14:28:10.000Z",
     "updatedAt": "2026-12-10T15:56:14.255Z",
@@ -71,6 +289,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "La Guázara",
+    "headline": "Más de 750 estudiantes de secundaria participan en jornada ambiental en La Guázara",
+    "summary": "Más de 750 estudiantes del Nivel Secundario de diversos centros educativos participaron en una jornada de compromiso ambiental y siembra de árboles en La Guázara, según Diario Digital Barahona. La actividad contó con el respaldo de la Dirección Regional 01 de Educación Barahona-Pedernales, Medio Ambiente, la Gobernación Provincial y otras instituciones. La directora regional de Educación, Wanda Farrell, destacó la importancia de integrar a la juventud en proyectos que trasciendan el aula.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -87,13 +307,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/mas-de-750-estudiantes-de-secundaria.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Más de 750 estudiantes de secundaria participan en jornada ambiental en La Guázara",
-    "summary": "Más de 750 estudiantes del Nivel Secundario de diversos centros educativos participaron en una jornada de compromiso ambiental y siembra de árboles en La Guázara, según Diario Digital Barahona. La actividad contó con el respaldo de la Dirección Regional 01 de Educación Barahona-Pedernales, Medio Ambiente, la Gobernación Provincial y otras instituciones. La directora regional de Educación, Wanda Farrell, destacó la importancia de integrar a la juventud en proyectos que trasciendan el aula.",
-    "slug": "2026-12-10-mas-de-750-estudiantes-de-secundaria-participan-en-jornada-ambiental"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-0e751ebb",
+    "slug": "2026-12-10-navidad-360-lleva-jornada-familiar-a-pueblo-nuevo-e-imbert-en-barahona",
     "createdAt": "2026-12-10T15:56:14.255Z",
     "publishedAt": "2026-12-10T14:10:38.000Z",
     "updatedAt": "2026-12-10T15:56:14.255Z",
@@ -102,6 +320,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Navidad 360 lleva jornada familiar a Pueblo Nuevo e Imbert en Barahona",
+    "summary": "El programa gubernamental \"Navidad 360\" realizó el miércoles 9 de diciembre una jornada de integración familiar en los sectores Pueblo Nuevo e Imbert, de Barahona, según Diario Digital Barahona. La actividad, enmarcada en \"Gobierno en los Barrios\", tuvo como escenario principal la cancha de Pueblo Nuevo y contó con el respaldo de la DASAC, la Alcaldía Municipal y la Gobernación Provincial, entre otras entidades. Voceros de las instituciones destacaron la participación de los comunitarios.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -118,25 +338,25 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/con-respaldo-de-dasac-alcaldia.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Navidad 360 lleva jornada familiar a Pueblo Nuevo e Imbert en Barahona",
-    "summary": "El programa gubernamental \"Navidad 360\" realizó el miércoles 9 de diciembre una jornada de integración familiar en los sectores Pueblo Nuevo e Imbert, de Barahona, según Diario Digital Barahona. La actividad, enmarcada en \"Gobierno en los Barrios\", tuvo como escenario principal la cancha de Pueblo Nuevo y contó con el respaldo de la DASAC, la Alcaldía Municipal y la Gobernación Provincial, entre otras entidades. Voceros de las instituciones destacaron la participación de los comunitarios.",
-    "slug": "2026-12-10-navidad-360-lleva-jornada-familiar-a-pueblo-nuevo-e-imbert-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-59d80e0c",
+    "slug": "2026-12-10-muere-hombre-tras-enfrentamiento-con-agentes-del-dicrim-en-jaquimeyes",
     "createdAt": "2026-12-10T15:56:14.255Z",
     "publishedAt": "2026-12-10T12:29:59.000Z",
-    "updatedAt": "2026-12-10T15:56:14.255Z",
+    "updatedAt": "2026-12-11T07:59:34.772Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
-    "sensitive": false,
+    "sensitive": true,
     "place": "Jaquimeyes",
+    "headline": "Muere hombre tras enfrentamiento con agentes del DICRIM en Jaquimeyes",
+    "summary": "Arístides Arismendy Batista Féliz, alias «MA Flow», de 36 años, falleció en el Hospital Regional Universitario Jaime Mota tras resultar herido en un enfrentamiento con agentes del DICRIM en Jaquimeyes, según la Policía Nacional. El operativo buscaba ejecutar una orden judicial en su contra por su presunta vinculación con un tiroteo que dejó dos heridos. En la intervención fue ocupada una pistola y fue detenido Maikel Domingo Pineda, quien resultó ileso. La Policía indicó que Batista Féliz tenía cinco registros policiales.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
-        "title": "MA Flow muere en enfrentamiento policial en Jaquimeyes",
+        "title": "",
         "url": "https://lalupadelsur.com/2026/12/10/ma-flow-muere-enfrentamiento-policial-jaquimeyes/",
         "publishedAt": "2026-12-10T12:39:24.000Z",
         "feedId": "lalupadelsur",
@@ -144,26 +364,40 @@
       },
       {
         "outlet": "Diario Digital Barahona",
-        "title": "POLICÍA NACIONAL informa abate a hombre tras supuestamente enfrentar a miembros del DICRIM durante ejecución de orden judicial en Barahona; ocupan arma de fuego ilegal",
+        "title": "",
         "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-abate-hombre.html",
         "publishedAt": "2026-12-10T12:29:59.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
+      },
+      {
+        "outlet": "Diario Libre",
+        "title": "",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/10/piden-esclarecer-muerte-de-hombre-en-supuesto-intercambio-de-disparos/3746186",
+        "publishedAt": "2026-12-10T20:55:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      },
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "",
+        "url": "https://lalupadelsur.com/2026/12/10/muerte-ma-flow-jaquimeyes-operativo-policial/",
+        "publishedAt": "2026-12-10T23:40:50.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
       }
     ],
-    "needsResummary": false,
-    "lastViolations": [],
     "image": {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLvVZK-m6hTngwm-WKnUEyuKuJ3DXScKAitYFqOZ4krBKrOWUT6HWFniXZeNcNSLruWzvPODKq33nrqghPojOdmKZhtBXwFwF2UiWnMey3jddmLZwiTxRbKU-eP8rRrK8sGIjBGP3plH471LTelY-QOHRRp8cgOQ1q2P9FndVr57o5n_k9YMMPRfZxuZA/s1200/926532108_4470825229834547_8129164169548112944_n.jpg",
       "outlet": "Diario Digital Barahona",
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-abate-hombre.html"
     },
-    "headline": "Muere hombre tras enfrentamiento con agentes del DICRIM en Jaquimeyes",
-    "summary": "Arístides Arismendy Batista Féliz, alias «MA Flow», de 36 años, falleció en el Hospital Regional Universitario Jaime Mota tras resultar herido en un enfrentamiento con agentes del DICRIM en Jaquimeyes, según la Policía Nacional. El operativo buscaba ejecutar una orden judicial en su contra por su presunta vinculación con un tiroteo que dejó dos heridos. En la intervención fue ocupada una pistola y fue detenido Maikel Domingo Pineda, quien resultó ileso. La Policía indicó que Batista Féliz tenía cinco registros policiales.",
-    "slug": "2026-12-10-muere-hombre-tras-enfrentamiento-con-agentes-del-dicrim-en-jaquimeyes"
+    "needsResummary": false,
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-5ea10d8a",
+    "slug": "2026-12-10-larimar-de-barahona-cooperativa-agrupa-a-unos-350-mineros-y-enfrenta",
     "createdAt": "2026-12-10T15:56:14.255Z",
     "publishedAt": "2026-12-10T09:41:05.000Z",
     "updatedAt": "2026-12-10T15:56:14.255Z",
@@ -172,6 +406,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Bahoruco",
+    "headline": "Larimar de Barahona: cooperativa agrupa a unos 350 mineros y enfrenta limitaciones económicas",
+    "summary": "El presidente de la Cooperativa de Larimar de Bahoruco informó que la entidad reúne aproximadamente a 350 miembros y destina parte de sus recursos a socorrer a los socios ante problemas de salud y otras dificultades. No obstante, indicó que la organización no cuenta con un capital acumulado de importancia. La gobernadora de Barahona, Oneida Catalina Féliz Medina, afirmó que el larimar es parte de la identidad provincial y que la Gobernación apoya la capacitación de artesanos y la comercialización de la piedra.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -188,10 +424,7 @@
       "articleUrl": "https://lalupadelsur.com/2026/12/10/larimar-barahona-riqueza-identidad-desafios/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Larimar de Barahona: cooperativa agrupa a unos 350 mineros y enfrenta limitaciones económicas",
-    "summary": "El presidente de la Cooperativa de Larimar de Bahoruco informó que la entidad reúne aproximadamente a 350 miembros y destina parte de sus recursos a socorrer a los socios ante problemas de salud y otras dificultades. No obstante, indicó que la organización no cuenta con un capital acumulado de importancia. La gobernadora de Barahona, Oneida Catalina Féliz Medina, afirmó que el larimar es parte de la identidad provincial y que la Gobernación apoya la capacitación de artesanos y la comercialización de la piedra.",
-    "slug": "2026-12-10-larimar-de-barahona-cooperativa-agrupa-a-unos-350-mineros-y-enfrenta"
+    "lastViolations": []
   },
   {
     "id": "2026-12-09-80ef3a94",
