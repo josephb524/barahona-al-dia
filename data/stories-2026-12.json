@@ -1,5 +1,92 @@
 [
   {
+    "id": "2026-12-12-cdf51f13",
+    "createdAt": "2026-12-12T16:00:22.218Z",
+    "publishedAt": "2026-12-12T15:31:24.000Z",
+    "updatedAt": "2026-12-12T16:00:22.218Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Se entrega hombre buscado por despojos pertenencias",
+        "url": "https://lalupadelsur.com/2026/12/12/se-entrega-hombre-buscado-por-presuntos-despojos-de-pertenencias-captados-en-camaras-en-barahona/",
+        "publishedAt": "2026-12-12T15:31:24.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-12-3e7bfb13",
+    "createdAt": "2026-12-12T16:00:22.218Z",
+    "publishedAt": "2026-12-12T15:00:53.000Z",
+    "updatedAt": "2026-12-12T16:00:22.218Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Fundación",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Fundación Alba Vásquez reconoce a personalidades, instituciones y familias por sus aportes a la sociedad",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-fundacion-alba-vasquez.html",
+        "publishedAt": "2026-12-12T15:00:53.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3FI4zAZuHOLW2ZzHQLrEgcjjYKViaxx4x08P2TRrKFrwJqjTM6VHv-zOyscbDDazlpWku5IgYi8vSwyRH85IcHzfibGO3q3C8bJxB55mxhbkLgjEao6RWMMmryBU7IOGK1kQOEx2HPjZzISF4B5CJ6Dt1iw8Ik74iZjGNDee3nzdWlEYnuKYWeB2lsKU/s1200/samuel%20watermarked_img_2951965913666885874%20(1).webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-fundacion-alba-vasquez.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Fundación Alba Vásquez reconoce a personalidades, instituciones y familias en Barahona",
+    "summary": "La Fundación Alba Vásquez reconoció a personalidades, instituciones comerciales y familias de Barahona por sus aportes al desarrollo social, comunitario, cultural, empresarial y deportivo, según Diario Digital Barahona. La ceremonia se celebró en la UASD Recinto Barahona. Entre los homenajeados figuraron el doctor Marcos Antonio Soto Aguasvivas, Farmacia Méndez, la familia Olivero Figuereo, Francisco Jáquez Florián y Bienvenido Manuel Matos Pérez.",
+    "slug": "2026-12-12-fundacion-alba-vasquez-reconoce-a-personalidades-instituciones-y"
+  },
+  {
+    "id": "2026-12-12-655a5071",
+    "createdAt": "2026-12-12T16:00:22.218Z",
+    "publishedAt": "2026-12-12T13:05:59.000Z",
+    "updatedAt": "2026-12-12T16:00:22.218Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Policía busca tres hombres en Barahona por disparos",
+        "url": "https://lalupadelsur.com/2026/12/12/policia-busca-tres-hombres-barahona/",
+        "publishedAt": "2026-12-12T13:05:59.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2026/12/carrorojo.jpeg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/12/policia-busca-tres-hombres-barahona/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Policía busca a tres hombres por disparos en Barahona",
+    "summary": "La Policía Nacional activó la búsqueda de tres hombres señalados de realizar disparos desde un vehículo en marcha en el sector Los Solares de Milton, en Barahona, según La Lupa del Sur. Los individuos viajaban en un automóvil Toyota rojo y dispararon contra agentes que los perseguían, luego abandonaron el vehículo cerca del mercado público. La Policía investiga el origen del automóvil y no ha informado si hubo heridos ni qué provocó los disparos.",
+    "slug": "2026-12-12-policia-busca-a-tres-hombres-por-disparos-en-barahona"
+  },
+  {
     "id": "2026-12-11-4d0999ec",
     "createdAt": "2026-12-12T01:22:35.427Z",
     "publishedAt": "2026-12-11T20:15:12.000Z",
@@ -26,6 +113,7 @@
   },
   {
     "id": "2026-12-11-a49d4eda",
+    "slug": "2026-12-11-profesor-de-la-uasd-barahona-obtiene-beca-doctoral-google-phd",
     "createdAt": "2026-12-12T01:22:35.427Z",
     "publishedAt": "2026-12-11T14:00:27.000Z",
     "updatedAt": "2026-12-12T01:22:35.427Z",
@@ -34,6 +122,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Profesor de la UASD Barahona obtiene beca doctoral Google PhD Fellowship 2026",
+    "summary": "Roberto De León Martínez, docente de la UASD Recinto Barahona, obtuvo la beca doctoral Google PhD Fellowship 2026, según La Lupa del Sur. Su investigación se centra en el procesamiento del lenguaje natural y la confiabilidad de los agentes autónomos de inteligencia artificial. La Dirección General del recinto destacó el logro, que proyecta a Barahona en el ámbito científico internacional.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -45,13 +135,11 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Profesor de la UASD Barahona obtiene beca doctoral Google PhD Fellowship 2026",
-    "summary": "Roberto De León Martínez, docente de la UASD Recinto Barahona, obtuvo la beca doctoral Google PhD Fellowship 2026, según La Lupa del Sur. Su investigación se centra en el procesamiento del lenguaje natural y la confiabilidad de los agentes autónomos de inteligencia artificial. La Dirección General del recinto destacó el logro, que proyecta a Barahona en el ámbito científico internacional.",
-    "slug": "2026-12-11-profesor-de-la-uasd-barahona-obtiene-beca-doctoral-google-phd"
+    "lastViolations": []
   },
   {
     "id": "2026-12-11-25d45413",
+    "slug": "2026-12-11-estudiantes-del-politecnico-salesiano-cristo-rey-avanzan-a-la-feria",
     "createdAt": "2026-12-12T01:22:35.427Z",
     "publishedAt": "2026-12-11T13:39:00.000Z",
     "updatedAt": "2026-12-12T01:22:35.427Z",
@@ -60,6 +148,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Estudiantes del Politécnico Salesiano Cristo Rey avanzan a la Feria Nacional STEAM",
+    "summary": "Estudiantes del Politécnico Salesiano Cristo Rey se clasificaron como representantes de la Regional 01 del Minerd para la Feria Nacional STEAM, según Diario Digital Barahona. El equipo, orientado por el docente Darwin Mateo, presentó una casa inteligente automatizada con tecnología Arduino y materiales reciclados. Superó las etapas distrital y regional, con sede en Barahona, y competirá en la instancia nacional.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -76,10 +166,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-estudiantes-del-politecnico.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Estudiantes del Politécnico Salesiano Cristo Rey avanzan a la Feria Nacional STEAM",
-    "summary": "Estudiantes del Politécnico Salesiano Cristo Rey se clasificaron como representantes de la Regional 01 del Minerd para la Feria Nacional STEAM, según Diario Digital Barahona. El equipo, orientado por el docente Darwin Mateo, presentó una casa inteligente automatizada con tecnología Arduino y materiales reciclados. Superó las etapas distrital y regional, con sede en Barahona, y competirá en la instancia nacional.",
-    "slug": "2026-12-11-estudiantes-del-politecnico-salesiano-cristo-rey-avanzan-a-la-feria"
+    "lastViolations": []
   },
   {
     "id": "2026-12-11-468f74b3",
@@ -113,6 +200,7 @@
   },
   {
     "id": "2026-12-11-86e017a4",
+    "slug": "2026-12-11-villa-central-celebra-fiesta-navidena-2026-con-el-mayor-clasico-y-el",
     "createdAt": "2026-12-12T01:22:35.427Z",
     "publishedAt": "2026-12-11T12:31:38.000Z",
     "updatedAt": "2026-12-12T01:22:35.427Z",
@@ -121,6 +209,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Villa Central",
+    "headline": "Villa Central celebra fiesta navideña 2026 con El Mayor Clásico y El Gringo de la Bachata",
+    "summary": "La fiesta navideña de Villa Central se realizará este jueves 17 de diciembre de 2026 a las 7:00 de la noche en La Esquina del Play, según Diario Digital Barahona. El evento contará con las presentaciones de El Mayor Clásico y El Gringo de la Bachata, bajo la coordinación del alcalde Hamilton Nin Connor. La actividad es patrocinada por la Alcaldía, la Junta del Distrito Municipal, la Presidencia de la República Dominicana, la Liga Municipal Dominicana y la Federación Dominicana de Municipios.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -137,13 +227,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/fiesta-navidena-2026-villa-central.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Villa Central celebra fiesta navideña 2026 con El Mayor Clásico y El Gringo de la Bachata",
-    "summary": "La fiesta navideña de Villa Central se realizará este jueves 17 de diciembre de 2026 a las 7:00 de la noche en La Esquina del Play, según Diario Digital Barahona. El evento contará con las presentaciones de El Mayor Clásico y El Gringo de la Bachata, bajo la coordinación del alcalde Hamilton Nin Connor. La actividad es patrocinada por la Alcaldía, la Junta del Distrito Municipal, la Presidencia de la República Dominicana, la Liga Municipal Dominicana y la Federación Dominicana de Municipios.",
-    "slug": "2026-12-11-villa-central-celebra-fiesta-navidena-2026-con-el-mayor-clasico-y-el"
+    "lastViolations": []
   },
   {
     "id": "2026-12-11-7f2ec629",
+    "slug": "2026-12-11-ocupan-tres-armas-ilegales-y-arrestan-a-un-hombre-en-allanamiento-en",
     "createdAt": "2026-12-12T01:22:35.427Z",
     "publishedAt": "2026-12-11T08:59:00.000Z",
     "updatedAt": "2026-12-12T01:22:35.427Z",
@@ -152,6 +240,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Ocupan tres armas ilegales y arrestan a un hombre en allanamiento en Enriquillo",
+    "summary": "La Policía Nacional y el Ministerio Público ejecutaron una orden judicial de allanamiento en una vivienda del sector El Higüero, en Enriquillo, Barahona, donde ocuparon tres armas de fuego sin documentación legal, municiones y otros objetos, según Diario Libre. En el operativo fue detenido Carlos Alberto Cuevas Suárez, de 52 años, quien sigue bajo investigación. Las autoridades no han precisado la procedencia de las armas ni si han sido usadas en hechos delictivos.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -176,10 +266,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/11/arrestan-a-hombre-tras-ocupar-armas-de-fuego-en-barahona/3746576"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Ocupan tres armas ilegales y arrestan a un hombre en allanamiento en Enriquillo",
-    "summary": "La Policía Nacional y el Ministerio Público ejecutaron una orden judicial de allanamiento en una vivienda del sector El Higüero, en Enriquillo, Barahona, donde ocuparon tres armas de fuego sin documentación legal, municiones y otros objetos, según Diario Libre. En el operativo fue detenido Carlos Alberto Cuevas Suárez, de 52 años, quien sigue bajo investigación. Las autoridades no han precisado la procedencia de las armas ni si han sido usadas en hechos delictivos.",
-    "slug": "2026-12-11-ocupan-tres-armas-ilegales-y-arrestan-a-un-hombre-en-allanamiento-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-9871ded8",
