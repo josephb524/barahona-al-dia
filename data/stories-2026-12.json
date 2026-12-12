@@ -1,14 +1,199 @@
 [
   {
+    "id": "2026-12-11-4d0999ec",
+    "createdAt": "2026-12-12T01:22:35.427Z",
+    "publishedAt": "2026-12-11T20:15:12.000Z",
+    "updatedAt": "2026-12-12T01:22:35.427Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Detienen a José Luis Muñoz Suero en Barahona",
+        "url": "https://lalupadelsur.com/2026/12/11/jose-luis-munoz-suero-detenido-barahona/",
+        "publishedAt": "2026-12-11T20:15:12.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-11-a49d4eda",
+    "createdAt": "2026-12-12T01:22:35.427Z",
+    "publishedAt": "2026-12-11T14:00:27.000Z",
+    "updatedAt": "2026-12-12T01:22:35.427Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Profesor de la UASD Barahona obtiene prestigiosa beca doctoral de Google por sus aportes a la Inteligencia Artificial",
+        "url": "https://lalupadelsur.com/2026/12/11/profesor-uasd-barahona-beca-doctoral-google-inteligencia-artificial/",
+        "publishedAt": "2026-12-11T14:00:27.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Profesor de la UASD Barahona obtiene beca doctoral Google PhD Fellowship 2026",
+    "summary": "Roberto De León Martínez, docente de la UASD Recinto Barahona, obtuvo la beca doctoral Google PhD Fellowship 2026, según La Lupa del Sur. Su investigación se centra en el procesamiento del lenguaje natural y la confiabilidad de los agentes autónomos de inteligencia artificial. La Dirección General del recinto destacó el logro, que proyecta a Barahona en el ámbito científico internacional.",
+    "slug": "2026-12-11-profesor-de-la-uasd-barahona-obtiene-beca-doctoral-google-phd"
+  },
+  {
+    "id": "2026-12-11-25d45413",
+    "createdAt": "2026-12-12T01:22:35.427Z",
+    "publishedAt": "2026-12-11T13:39:00.000Z",
+    "updatedAt": "2026-12-12T01:22:35.427Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Estudiantes del Politécnico Salesiano Cristo Rey avanzan a la Feria Nacional STEAM tras conquistar la Regional 01",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-estudiantes-del-politecnico.html",
+        "publishedAt": "2026-12-11T13:39:00.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_ho7pRDHtb8K2YF5ESGXI1oMS_I0y-nyNNnsuLO0xaKrJrD9LxvZLTtYSz6u2oPTm5WHYhEst18Xtzc5OwTyYef4MJ7PTkX4Sr6jj4ViyKEVDyOQ55OpXDo-_OH_Xjra8p-dUELrwmRxCJa8wSUZOfuNLKCu71DnaRdqPsZuJVUokgeiFr2HD-7r3SEE/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-estudiantes-del-politecnico.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Estudiantes del Politécnico Salesiano Cristo Rey avanzan a la Feria Nacional STEAM",
+    "summary": "Estudiantes del Politécnico Salesiano Cristo Rey se clasificaron como representantes de la Regional 01 del Minerd para la Feria Nacional STEAM, según Diario Digital Barahona. El equipo, orientado por el docente Darwin Mateo, presentó una casa inteligente automatizada con tecnología Arduino y materiales reciclados. Superó las etapas distrital y regional, con sede en Barahona, y competirá en la instancia nacional.",
+    "slug": "2026-12-11-estudiantes-del-politecnico-salesiano-cristo-rey-avanzan-a-la-feria"
+  },
+  {
+    "id": "2026-12-11-468f74b3",
+    "createdAt": "2026-12-12T01:22:35.427Z",
+    "publishedAt": "2026-12-11T12:46:43.000Z",
+    "updatedAt": "2026-12-12T01:22:35.427Z",
+    "category": "Gobierno y obras",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALCALDÍA DE BARAHONA avanza reconstrucción de aceras y contenes en el sector La Playa",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-barahona-avanza.html",
+        "publishedAt": "2026-12-11T12:46:43.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYgvaHTFS2_OYulPdFCnUmDCLhWUeq3AWS2bOY00q2q9SppWNfzUlR-d7pAUIx8JPvuAQkAUMjRNxnwOIql9aZEo_PSGLKd7FVYtVW1Ve__MdOCapkXqXYHvBJljAQCD5d_VG6SL6oiBHYRO7oLoFSZ-p6wqS_Y8EcJoAUXc7NSntfyLei-lAaXC62Nwc/s1200/928408043_4472186916365045_1636737776466737084_n.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-barahona-avanza.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-11-86e017a4",
+    "createdAt": "2026-12-12T01:22:35.427Z",
+    "publishedAt": "2026-12-11T12:31:38.000Z",
+    "updatedAt": "2026-12-12T01:22:35.427Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "FIESTA NAVIDEÑA 2026 VILLA CENTRAL: Jueves 17, presentaciones en tarima de El Mayor Clásico y El Gringo de la Bachata; Alcaldía, LMD, Fedomu y Presidencia de la RD patrocinan",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/fiesta-navidena-2026-villa-central.html",
+        "publishedAt": "2026-12-11T12:31:38.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4J1JdsBMcjuG4dRKBnMlup48ssQ_Oesrfwodrv7Rl53iLuFSnLnvOl1FdwpkAFocAuArGk5wHYWPKtR83-GyrCNiuZP0xyzxdMOVyn_QKU1ICVmMD2oiKJu3B8-DujjilGvT3pCQ08FwwPhkpm8mUUHJiGzk-visstIG38quGrYsUbZenJ83tU1CtqhI/s1200/934074131_1125871263837895_4671213672765106631_n.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/fiesta-navidena-2026-villa-central.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Villa Central celebra fiesta navideña 2026 con El Mayor Clásico y El Gringo de la Bachata",
+    "summary": "La fiesta navideña de Villa Central se realizará este jueves 17 de diciembre de 2026 a las 7:00 de la noche en La Esquina del Play, según Diario Digital Barahona. El evento contará con las presentaciones de El Mayor Clásico y El Gringo de la Bachata, bajo la coordinación del alcalde Hamilton Nin Connor. La actividad es patrocinada por la Alcaldía, la Junta del Distrito Municipal, la Presidencia de la República Dominicana, la Liga Municipal Dominicana y la Federación Dominicana de Municipios.",
+    "slug": "2026-12-11-villa-central-celebra-fiesta-navidena-2026-con-el-mayor-clasico-y-el"
+  },
+  {
+    "id": "2026-12-11-7f2ec629",
+    "createdAt": "2026-12-12T01:22:35.427Z",
+    "publishedAt": "2026-12-11T08:59:00.000Z",
+    "updatedAt": "2026-12-12T01:22:35.427Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Arrestan a hombre tras ocupar armas de fuego en Barahona",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/11/arrestan-a-hombre-tras-ocupar-armas-de-fuego-en-barahona/3746576",
+        "publishedAt": "2026-12-11T08:59:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*PN y MP ocupan tres armas de fuego ilegales durante allanamiento en Enriquillo, Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/pn-y-mp-ocupan-tres-armas-de-fuego.html",
+        "publishedAt": "2026-12-11T11:23:33.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/11/whatsapp-image-2026-12-11-at-83009-am-0b5baf94-focus-0.18-min0.3-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/11/arrestan-a-hombre-tras-ocupar-armas-de-fuego-en-barahona/3746576"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Ocupan tres armas ilegales y arrestan a un hombre en allanamiento en Enriquillo",
+    "summary": "La Policía Nacional y el Ministerio Público ejecutaron una orden judicial de allanamiento en una vivienda del sector El Higüero, en Enriquillo, Barahona, donde ocuparon tres armas de fuego sin documentación legal, municiones y otros objetos, según Diario Libre. En el operativo fue detenido Carlos Alberto Cuevas Suárez, de 52 años, quien sigue bajo investigación. Las autoridades no han precisado la procedencia de las armas ni si han sido usadas en hechos delictivos.",
+    "slug": "2026-12-11-ocupan-tres-armas-ilegales-y-arrestan-a-un-hombre-en-allanamiento-en"
+  },
+  {
     "id": "2026-12-10-9871ded8",
+    "slug": "2026-12-10-dasac-entrega-sillas-de-ruedas-al-hospital-regional-universitario",
     "createdAt": "2026-12-11T07:59:34.772Z",
     "publishedAt": "2026-12-11T03:53:22.000Z",
-    "updatedAt": "2026-12-11T07:59:34.772Z",
+    "updatedAt": "2026-12-12T01:22:35.427Z",
     "category": "Salud",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "DASAC dona sillas de ruedas al Hospital Jaime Mota para traslado de pacientes",
+    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) entregó sillas de ruedas al Hospital Regional Universitario Jaime Mota, según Diario Digital Barahona y La Lupa del Sur. La donación la hizo el director general de la DASAC, Edgar Augusto Féliz Arbona, a solicitud de la directora del centro, Jenny Olivero, y el administrador Darlin Cuevas. Los equipos se repartirán en Emergencia, Imágenes, Internamiento, Medicina Interna, Pediatría y el área Posquirúrgica.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -17,6 +202,14 @@
         "publishedAt": "2026-12-11T03:53:22.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
+      },
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Hospital Jaime Mota recibe sillas de ruedas para mejorar la movilidad de pacientes en Barahona",
+        "url": "https://lalupadelsur.com/2026/12/11/hospital-jaime-mota-recibe-sillas-de-ruedas-para-mejorar-la-movilidad-de-pacientes-en-barahona/",
+        "publishedAt": "2026-12-11T10:00:06.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
       }
     ],
     "image": {
@@ -25,13 +218,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/autorizadas-por-edgar-feliz-arbona.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "DASAC entrega sillas de ruedas al Hospital Regional Universitario Jaime Mota",
-    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) donó un lote de sillas de ruedas al Hospital Regional Universitario Jaime Mota, según Diario Digital Barahona. La entrega fue gestionada por la directora del hospital, Jenny Olivero, y el administrador Darlin Cuevas, quienes solicitaron el apoyo. Las unidades serán distribuidas en Emergencia, Imágenes, Internamiento, Medicina Interna, Pediatría y el área Posquirúrgica.",
-    "slug": "2026-12-10-dasac-entrega-sillas-de-ruedas-al-hospital-regional-universitario"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-a5464b24",
+    "slug": "2026-12-10-barahona-celebra-los-premios-de-oro-y-la-exaltacion-a-la-inmortalidad",
     "createdAt": "2026-12-11T07:59:34.772Z",
     "publishedAt": "2026-12-11T02:30:00.000Z",
     "updatedAt": "2026-12-11T07:59:34.772Z",
@@ -40,6 +231,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Barahona celebra los Premios de Oro y la Exaltación a la Inmortalidad Deportiva",
+    "summary": "Según Diario Digital Barahona, Barahona fue escenario de los Premios de Oro y el VIII Ceremonial de Exaltación a la Inmortalidad Deportiva del Pabellón de la Fama del Deporte de Barahona. El medio señala que ambos eventos buscan reconocer a personas e instituciones y proyectar el deporte como memoria y orgullo para la juventud.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,13 +249,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/dos-eventos-que-nos-unen-premios-de-oro.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Barahona celebra los Premios de Oro y la Exaltación a la Inmortalidad Deportiva",
-    "summary": "Según Diario Digital Barahona, Barahona fue escenario de los Premios de Oro y el VIII Ceremonial de Exaltación a la Inmortalidad Deportiva del Pabellón de la Fama del Deporte de Barahona. El medio señala que ambos eventos buscan reconocer a personas e instituciones y proyectar el deporte como memoria y orgullo para la juventud.",
-    "slug": "2026-12-10-barahona-celebra-los-premios-de-oro-y-la-exaltacion-a-la-inmortalidad"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-dc59e1eb",
+    "slug": "2026-12-10-indesur-entrega-tableros-aros-y-balones-al-colegio-apocalipsis-en",
     "createdAt": "2026-12-11T07:59:34.772Z",
     "publishedAt": "2026-12-10T22:47:37.000Z",
     "updatedAt": "2026-12-11T07:59:34.772Z",
@@ -71,6 +262,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "INDESUR entrega tableros, aros y balones al Colegio Apocalipsis en Barahona",
+    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) entregó utilería deportiva a la comunidad estudiantil del Colegio Apocalipsis, en Barahona, según Diario Digital Barahona. El donativo consistió en dos tableros reglamentarios, sus aros y un lote de balones de baloncesto. El director ejecutivo de INDESUR, Noel Octavio Suberví Nin, destacó la importancia de dotar a los centros educativos de herramientas para la recreación sana.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -87,13 +280,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-aporta-tableros-aros-y-balones.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "INDESUR entrega tableros, aros y balones al Colegio Apocalipsis en Barahona",
-    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) entregó utilería deportiva a la comunidad estudiantil del Colegio Apocalipsis, en Barahona, según Diario Digital Barahona. El donativo consistió en dos tableros reglamentarios, sus aros y un lote de balones de baloncesto. El director ejecutivo de INDESUR, Noel Octavio Suberví Nin, destacó la importancia de dotar a los centros educativos de herramientas para la recreación sana.",
-    "slug": "2026-12-10-indesur-entrega-tableros-aros-y-balones-al-colegio-apocalipsis-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-505c16bf",
+    "slug": "2026-12-10-allendy-y-shadow-blow-encabezaran-las-fiestas-navidenas-2026-en-el",
     "createdAt": "2026-12-11T07:59:34.772Z",
     "publishedAt": "2026-12-10T18:11:13.000Z",
     "updatedAt": "2026-12-11T07:59:34.772Z",
@@ -102,6 +293,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Vicente Noble",
+    "headline": "Allendy y Shadow Blow encabezarán las Fiestas Navideñas 2026 en el Malecón de Barahona",
+    "summary": "Allendy y Shadow Blow actuarán en el Malecón de Barahona el lunes 21 de diciembre, desde las 7:00 p. m., según el afiche promocional del espectáculo. La actividad forma parte de las \"Fiestas Navideñas 2026\", respaldada por la Presidencia de la República Dominicana, la FEDOMU y la Liga Municipal Dominicana, en coordinación con el ayuntamiento local y con producción de WZS Events.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -118,13 +311,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/siguen-las-fiestas-populares-allendy-y.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Allendy y Shadow Blow encabezarán las Fiestas Navideñas 2026 en el Malecón de Barahona",
-    "summary": "Allendy y Shadow Blow actuarán en el Malecón de Barahona el lunes 21 de diciembre, desde las 7:00 p. m., según el afiche promocional del espectáculo. La actividad forma parte de las \"Fiestas Navideñas 2026\", respaldada por la Presidencia de la República Dominicana, la FEDOMU y la Liga Municipal Dominicana, en coordinación con el ayuntamiento local y con producción de WZS Events.",
-    "slug": "2026-12-10-allendy-y-shadow-blow-encabezaran-las-fiestas-navidenas-2026-en-el"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-f034dab3",
+    "slug": "2026-12-10-5ta-brigada-de-infanteria-realizara-marcha-de-endurecimiento-en",
     "createdAt": "2026-12-11T07:59:34.772Z",
     "publishedAt": "2026-12-10T17:38:06.000Z",
     "updatedAt": "2026-12-11T07:59:34.772Z",
@@ -133,6 +324,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "5ta. Brigada de Infantería realizará marcha de endurecimiento en Barahona",
+    "summary": "La 5ta. Brigada de Infantería del Ejército de República Dominicana informó que este jueves 10 de diciembre de 2026, desde las 04:30 de la madrugada, realizará una Marcha de Endurecimiento (Vivaque) en todo el municipio de Barahona. Según el comunicado oficial, la actividad corresponde al programa de entrenamiento continuo de la institución castrense. La unidad pidió a la población mantener la calma ante el desplazamiento de tropas y equipos, y aclaró que se trata de una práctica habitual de instrucción.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -149,13 +342,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/5ta-brigada-de-infanteria-del-ejercito.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "5ta. Brigada de Infantería realizará marcha de endurecimiento en Barahona",
-    "summary": "La 5ta. Brigada de Infantería del Ejército de República Dominicana informó que este jueves 10 de diciembre de 2026, desde las 04:30 de la madrugada, realizará una Marcha de Endurecimiento (Vivaque) en todo el municipio de Barahona. Según el comunicado oficial, la actividad corresponde al programa de entrenamiento continuo de la institución castrense. La unidad pidió a la población mantener la calma ante el desplazamiento de tropas y equipos, y aclaró que se trata de una práctica habitual de instrucción.",
-    "slug": "2026-12-10-5ta-brigada-de-infanteria-realizara-marcha-de-endurecimiento-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-c9305189",
+    "slug": "2026-12-10-feria-steam-2026-reune-siete-proyectos-estudiantiles-en-su-etapa",
     "createdAt": "2026-12-11T07:59:34.772Z",
     "publishedAt": "2026-12-10T17:18:36.000Z",
     "updatedAt": "2026-12-11T07:59:34.772Z",
@@ -164,6 +355,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Feria STEAM 2026 reúne siete proyectos estudiantiles en su etapa regional en Barahona",
+    "summary": "La Regional 01 de Educación Barahona-Pedernales realizó la etapa regional de la Feria STEAM 2026 el 8 de diciembre en el Obispado de Barahona, según Diario Digital Barahona. Un jurado evaluó siete propuestas estudiantiles para escoger a los ganadores por categoría. La actividad fue coordinada por la técnico docente Nayadet Fernández, y la directora Wanda Farrell Pérez felicitó a los centros, docentes y estudiantes participantes.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -180,13 +373,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/regional-01-de-educacion-resalta.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Feria STEAM 2026 reúne siete proyectos estudiantiles en su etapa regional en Barahona",
-    "summary": "La Regional 01 de Educación Barahona-Pedernales realizó la etapa regional de la Feria STEAM 2026 el 8 de diciembre en el Obispado de Barahona, según Diario Digital Barahona. Un jurado evaluó siete propuestas estudiantiles para escoger a los ganadores por categoría. La actividad fue coordinada por la técnico docente Nayadet Fernández, y la directora Wanda Farrell Pérez felicitó a los centros, docentes y estudiantes participantes.",
-    "slug": "2026-12-10-feria-steam-2026-reune-siete-proyectos-estudiantiles-en-su-etapa"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-58190804",
+    "slug": "2026-12-10-inauguran-en-barahona-el-establecimiento-butterfly-de-detalles-y",
     "createdAt": "2026-12-11T07:59:34.772Z",
     "publishedAt": "2026-12-10T16:25:40.000Z",
     "updatedAt": "2026-12-11T07:59:34.772Z",
@@ -195,6 +386,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Inauguran en Barahona el establecimiento Butterfly, de detalles y regalos personalizados",
+    "summary": "El establecimiento Butterfly abrió sus puertas en Barahona, liderado por Rosanny Méndez, según Diario Digital Barahona. Ofrece detalles personalizados, arreglos de globos, regalos y accesorios para celebraciones como nacimientos, bautismos, cumpleaños y graduaciones. Está ubicado en la calle Amador Pons, esquina Trinitaria, y atiende todos los días.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -211,10 +404,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/inauguran-en-barahona-el.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Inauguran en Barahona el establecimiento Butterfly, de detalles y regalos personalizados",
-    "summary": "El establecimiento Butterfly abrió sus puertas en Barahona, liderado por Rosanny Méndez, según Diario Digital Barahona. Ofrece detalles personalizados, arreglos de globos, regalos y accesorios para celebraciones como nacimientos, bautismos, cumpleaños y graduaciones. Está ubicado en la calle Amador Pons, esquina Trinitaria, y atiende todos los días.",
-    "slug": "2026-12-10-inauguran-en-barahona-el-establecimiento-butterfly-de-detalles-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-10-903ad903",
