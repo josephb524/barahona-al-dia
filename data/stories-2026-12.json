@@ -1,5 +1,92 @@
 [
   {
+    "id": "2026-12-12-519bace4",
+    "createdAt": "2026-12-13T06:20:23.146Z",
+    "publishedAt": "2026-12-13T00:42:53.000Z",
+    "updatedAt": "2026-12-13T06:20:23.146Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*POLICIA informa identifica y activa la búsqueda de cuatro individuos que habrían disparado más de 15 veces contra agentes policiales durante operativo preventivo en Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-informa-identifica-y-activa-la.html",
+        "publishedAt": "2026-12-13T00:42:53.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaxT_ONaG10gzJy3RGZlPMo6LiD1hjkBOMxvPGtgPqG9hQ6cDEmfK2BBHEzWBH2ZO2sVieITy4PKYoqUjLOgjVtitWIgi5z2EGV1cbS_qTGXVd0itvLaEW9dYs9QryzICTe_UHKasSub_RswRhr1CX1HAwXrZZ8HiFBG-duNqxHSXaRcAOhBALTdHcdIg/s1200/38b5212c-0e05-4b17-aa0c-467c30045f90.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-informa-identifica-y-activa-la.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Policía busca a cuatro señalados de disparar contra agentes en Villa Central",
+    "summary": "La Policía Nacional informó que busca a cuatro individuos identificados con alias tras un intercambio de disparos con agentes durante una persecución en Los Solares de Milton, en Villa Central, Barahona. Según el informe preliminar, los sospechosos abandonaron un vehículo Toyota rojo y escaparon; los agentes ocuparon el automóvil y recolectaron siete casquillos. La institución indicó que los individuos figuran en sus archivos con registros vinculados a hechos delictivos.",
+    "slug": "2026-12-12-policia-busca-a-cuatro-senalados-de-disparar-contra-agentes-en-villa"
+  },
+  {
+    "id": "2026-12-12-c46533da",
+    "createdAt": "2026-12-13T06:20:23.146Z",
+    "publishedAt": "2026-12-12T20:37:26.000Z",
+    "updatedAt": "2026-12-13T06:20:23.146Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Polo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALCALDESA DANILSA CUEVASentrega utilería deportiva al club \"Los Jinetes de Polo\" previo al inicio de torneo de baloncesto",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldesa-danilsa-cuevasentrega.html",
+        "publishedAt": "2026-12-12T20:37:26.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg967G5g1QDRhLZ5b0P28DffoLwsud2dmLZHdoyFtoY8qeEgwokdD8u2nUkQemnAf56zo1RUSmTOMU5v8K0IjCBpi43FX6OySZFIdm1vuLAoR8yEtplprVzLTCVae830kKvf5-pCKgaBJuWzoT3MUex4QDqT_kaWbiq5Fu8Z7WAV0noOWvGTk1m4HGxwrY/s1200/1944995.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldesa-danilsa-cuevasentrega.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Danilsa Cuevas entrega utilería al club Los Jinetes de Polo antes de torneo de baloncesto",
+    "summary": "La alcaldesa del municipio de Polo, Danilsa Cuevas, entregó utilería deportiva a los directivos del club \"Los Jinetes de Polo\" antes del inicio de un torneo de baloncesto organizado por esa entidad, según Diario Digital Barahona. El donativo incluyó bolas de baloncesto, mallas, pizarras tácticas y uniformes. Cuevas dijo que patrocina el torneo para respaldar el talento de los deportistas. Los directivos agradecieron el respaldo de la Alcaldía.",
+    "slug": "2026-12-12-danilsa-cuevas-entrega-utileria-al-club-los-jinetes-de-polo-antes-de"
+  },
+  {
+    "id": "2026-12-12-7bae16d7",
+    "createdAt": "2026-12-13T06:20:23.146Z",
+    "publishedAt": "2026-12-12T19:05:19.000Z",
+    "updatedAt": "2026-12-13T06:20:23.146Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Noticias SIN",
+        "title": "Se entrega hombre captado despojando a varias personas de sus pertenencias en Barahona tras asedio policial",
+        "url": "https://noticiassin.com/pais/nacional/2026/12/12/se-entrega-hombre-buscado-por-despojos-en-barahona-tras-presion-policial-2187917/",
+        "publishedAt": "2026-12-12T19:05:19.000Z",
+        "feedId": "noticiassin",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
     "id": "2026-12-12-cdf51f13",
     "createdAt": "2026-12-12T16:00:22.218Z",
     "publishedAt": "2026-12-12T15:31:24.000Z",
@@ -26,6 +113,7 @@
   },
   {
     "id": "2026-12-12-3e7bfb13",
+    "slug": "2026-12-12-fundacion-alba-vasquez-reconoce-a-personalidades-instituciones-y",
     "createdAt": "2026-12-12T16:00:22.218Z",
     "publishedAt": "2026-12-12T15:00:53.000Z",
     "updatedAt": "2026-12-12T16:00:22.218Z",
@@ -34,6 +122,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Fundación",
+    "headline": "Fundación Alba Vásquez reconoce a personalidades, instituciones y familias en Barahona",
+    "summary": "La Fundación Alba Vásquez reconoció a personalidades, instituciones comerciales y familias de Barahona por sus aportes al desarrollo social, comunitario, cultural, empresarial y deportivo, según Diario Digital Barahona. La ceremonia se celebró en la UASD Recinto Barahona. Entre los homenajeados figuraron el doctor Marcos Antonio Soto Aguasvivas, Farmacia Méndez, la familia Olivero Figuereo, Francisco Jáquez Florián y Bienvenido Manuel Matos Pérez.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -50,21 +140,21 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-fundacion-alba-vasquez.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Fundación Alba Vásquez reconoce a personalidades, instituciones y familias en Barahona",
-    "summary": "La Fundación Alba Vásquez reconoció a personalidades, instituciones comerciales y familias de Barahona por sus aportes al desarrollo social, comunitario, cultural, empresarial y deportivo, según Diario Digital Barahona. La ceremonia se celebró en la UASD Recinto Barahona. Entre los homenajeados figuraron el doctor Marcos Antonio Soto Aguasvivas, Farmacia Méndez, la familia Olivero Figuereo, Francisco Jáquez Florián y Bienvenido Manuel Matos Pérez.",
-    "slug": "2026-12-12-fundacion-alba-vasquez-reconoce-a-personalidades-instituciones-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-12-655a5071",
+    "slug": "2026-12-12-policia-busca-a-tres-hombres-por-disparos-en-barahona",
     "createdAt": "2026-12-12T16:00:22.218Z",
     "publishedAt": "2026-12-12T13:05:59.000Z",
-    "updatedAt": "2026-12-12T16:00:22.218Z",
+    "updatedAt": "2026-12-13T06:20:23.146Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Policía busca sospechosos por persecución y disparos en Barahona",
+    "summary": "La Policía Nacional mantiene la búsqueda de los responsables de una persecución que terminó en un intercambio de disparos en Barahona. La Lupa del Sur informa de tres hombres señalados de disparar desde un Toyota rojo en Los Solares de Milton, mientras Diario Libre reporta cuatro sospechosos y más de 15 disparos la noche del viernes en Villa Central. La Policía no ha informado de heridos ni qué provocó los disparos.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -72,6 +162,14 @@
         "url": "https://lalupadelsur.com/2026/12/12/policia-busca-tres-hombres-barahona/",
         "publishedAt": "2026-12-12T13:05:59.000Z",
         "feedId": "lalupadelsur",
+        "mode": "filter"
+      },
+      {
+        "outlet": "Diario Libre",
+        "title": "Persecución policial en Barahona termina en intercambio de disparos",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/12/persecucion-policial-en-barahona-termina-en-intercambio-de-disparos/3747794",
+        "publishedAt": "2026-12-12T17:46:00.000Z",
+        "feedId": "diariolibre",
         "mode": "filter"
       }
     ],
@@ -81,10 +179,7 @@
       "articleUrl": "https://lalupadelsur.com/2026/12/12/policia-busca-tres-hombres-barahona/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Policía busca a tres hombres por disparos en Barahona",
-    "summary": "La Policía Nacional activó la búsqueda de tres hombres señalados de realizar disparos desde un vehículo en marcha en el sector Los Solares de Milton, en Barahona, según La Lupa del Sur. Los individuos viajaban en un automóvil Toyota rojo y dispararon contra agentes que los perseguían, luego abandonaron el vehículo cerca del mercado público. La Policía investiga el origen del automóvil y no ha informado si hubo heridos ni qué provocó los disparos.",
-    "slug": "2026-12-12-policia-busca-a-tres-hombres-por-disparos-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-11-4d0999ec",
