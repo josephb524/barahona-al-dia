@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-13-6cea6e5e",
+    "slug": "2026-12-13-ocupan-mas-de-660-galones-de-liquido-en-fabrica-clandestina-de",
     "createdAt": "2026-12-13T22:08:27.603Z",
     "publishedAt": "2026-12-13T19:04:34.000Z",
     "updatedAt": "2026-12-13T22:08:27.603Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Cabral",
+    "headline": "Ocupan más de 660 galones de líquido en fábrica clandestina de alcohol en Cabral",
+    "summary": "La Policía Nacional informó que ocupó 12 tanques con un líquido amarillento en fermentación y destruyó más de 660 galones durante un operativo en una fábrica clandestina en la sección El Llano, en Cabral. Según La Lupa del Sur, también se ocuparon otros 13 galones del producto. Una persona fue detenida para fines de investigación, mientras las autoridades buscan a quienes estarían detrás de la fabricación.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -20,10 +23,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Ocupan más de 660 galones de líquido en fábrica clandestina de alcohol en Cabral",
-    "summary": "La Policía Nacional informó que ocupó 12 tanques con un líquido amarillento en fermentación y destruyó más de 660 galones durante un operativo en una fábrica clandestina en la sección El Llano, en Cabral. Según La Lupa del Sur, también se ocuparon otros 13 galones del producto. Una persona fue detenida para fines de investigación, mientras las autoridades buscan a quienes estarían detrás de la fabricación.",
-    "slug": "2026-12-13-ocupan-mas-de-660-galones-de-liquido-en-fabrica-clandestina-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-13-a0d4a6b8",
@@ -52,6 +52,7 @@
   },
   {
     "id": "2026-12-13-9a68ec6f",
+    "slug": "2026-12-13-senasa-y-medio-ambiente-realizan-reforestacion-en-el-cayo-de-barahona",
     "createdAt": "2026-12-13T22:08:27.603Z",
     "publishedAt": "2026-12-13T14:28:47.000Z",
     "updatedAt": "2026-12-13T22:08:27.603Z",
@@ -60,6 +61,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Villa Central",
+    "headline": "SeNaSa y Medio Ambiente realizan reforestación en El Cayo de Barahona",
+    "summary": "El Seguro Nacional de Salud (SeNaSa), junto a la Dirección Regional del Ministerio de Medio Ambiente, realizó este sábado 12 una jornada de reforestación en el entorno costero de El Cayo, en Barahona. Según la fuente, se sembraron decenas de plántulas de uva de playa y guayacán, especies seleccionadas por su resistencia a la salinidad. La actividad contó con el respaldo de la Policía Nacional, la Defensa Civil y jóvenes de Villa Central.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -76,13 +79,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/senasa-y-medio-ambiente-ejecutan.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "SeNaSa y Medio Ambiente realizan reforestación en El Cayo de Barahona",
-    "summary": "El Seguro Nacional de Salud (SeNaSa), junto a la Dirección Regional del Ministerio de Medio Ambiente, realizó este sábado 12 una jornada de reforestación en el entorno costero de El Cayo, en Barahona. Según la fuente, se sembraron decenas de plántulas de uva de playa y guayacán, especies seleccionadas por su resistencia a la salinidad. La actividad contó con el respaldo de la Policía Nacional, la Defensa Civil y jóvenes de Villa Central.",
-    "slug": "2026-12-13-senasa-y-medio-ambiente-realizan-reforestacion-en-el-cayo-de-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-13-ea6052ee",
+    "slug": "2026-12-13-dasac-gobernacion-y-alcaldia-llevan-jornada-navidad-360-al-barrio-el",
     "createdAt": "2026-12-13T22:08:27.603Z",
     "publishedAt": "2026-12-13T13:56:52.000Z",
     "updatedAt": "2026-12-13T22:08:27.603Z",
@@ -91,6 +92,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "DASAC, Gobernación y Alcaldía llevan jornada \"Navidad 360\" al barrio El Alfa en Barahona",
+    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC), junto a la Gobernación Provincial y la Alcaldía Municipal, realizaron una jornada del programa \"Navidad 360\" en la cancha del barrio El Alfa, en Barahona. Decenas de familias compartieron una cena navideña, rifas y actividades recreativas, según Diario Digital Barahona. La actividad fue encabezada por la gobernadora provincial, Oneida Féliz Medina, y el alcalde Míctor Fernández. Los organizadores informaron que los operativos continuarán en otros sectores de la provincia.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -107,13 +110,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/instituciones-gubernamentales-llevan.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "DASAC, Gobernación y Alcaldía llevan jornada \"Navidad 360\" al barrio El Alfa en Barahona",
-    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC), junto a la Gobernación Provincial y la Alcaldía Municipal, realizaron una jornada del programa \"Navidad 360\" en la cancha del barrio El Alfa, en Barahona. Decenas de familias compartieron una cena navideña, rifas y actividades recreativas, según Diario Digital Barahona. La actividad fue encabezada por la gobernadora provincial, Oneida Féliz Medina, y el alcalde Míctor Fernández. Los organizadores informaron que los operativos continuarán en otros sectores de la provincia.",
-    "slug": "2026-12-13-dasac-gobernacion-y-alcaldia-llevan-jornada-navidad-360-al-barrio-el"
+    "lastViolations": []
   },
   {
     "id": "2026-12-13-d7099040",
+    "slug": "2026-12-13-prm-de-vicente-noble-cierra-actividades-de-fin-de-ano-y-define-pautas",
     "createdAt": "2026-12-13T22:08:27.603Z",
     "publishedAt": "2026-12-13T13:26:26.000Z",
     "updatedAt": "2026-12-13T22:08:27.603Z",
@@ -122,6 +123,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Vicente Noble",
+    "headline": "PRM de Vicente Noble cierra actividades de fin de año y define pautas para después de Navidad",
+    "summary": "El Partido Revolucionario Moderno (PRM) de Vicente Noble, Barahona, realizó un encuentro para concluir sus actividades políticas del año en su comando municipal, según Diario Digital Barahona. La actividad fue coordinada por el presidente municipal Napoleón Florian, conocido como Enrique Diosa, y contó con la presencia de líderes barriales y simpatizantes. En el encuentro se reforzaron lazos de unidad y se establecieron las pautas de trabajo para después de las celebraciones navideñas.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -138,13 +141,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/prm-de-vicente-noble-cierra-sus.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "PRM de Vicente Noble cierra actividades de fin de año y define pautas para después de Navidad",
-    "summary": "El Partido Revolucionario Moderno (PRM) de Vicente Noble, Barahona, realizó un encuentro para concluir sus actividades políticas del año en su comando municipal, según Diario Digital Barahona. La actividad fue coordinada por el presidente municipal Napoleón Florian, conocido como Enrique Diosa, y contó con la presencia de líderes barriales y simpatizantes. En el encuentro se reforzaron lazos de unidad y se establecieron las pautas de trabajo para después de las celebraciones navideñas.",
-    "slug": "2026-12-13-prm-de-vicente-noble-cierra-actividades-de-fin-de-ano-y-define-pautas"
+    "lastViolations": []
   },
   {
     "id": "2026-12-13-b308ed9b",
+    "slug": "2026-12-13-alcaldia-de-villa-central-y-dasac-entregan-cenas-navidenas-en-varios",
     "createdAt": "2026-12-13T22:08:27.603Z",
     "publishedAt": "2026-12-13T13:07:48.000Z",
     "updatedAt": "2026-12-13T22:08:27.603Z",
@@ -153,6 +154,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Villa Central",
+    "headline": "Alcaldía de Villa Central y DASAC entregan cenas navideñas en varios sectores",
+    "summary": "La Alcaldía de Villa Central, en coordinación con la DASAC, desarrolla un operativo de entrega de cenas navideñas en barrios y sectores de ese municipio, como parte del programa Navidad 360. Según el cabildo, las jornadas ya impactaron a cientos de residentes en Nuevo Amparo, Valle Encantado y el barrio Balaguer. Las autoridades municipales informaron que los operativos continuarán en los próximos días hasta cubrir todos los sectores.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -169,13 +172,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/con-respaldo-de-dasac-alcaldia-de-villa.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Alcaldía de Villa Central y DASAC entregan cenas navideñas en varios sectores",
-    "summary": "La Alcaldía de Villa Central, en coordinación con la DASAC, desarrolla un operativo de entrega de cenas navideñas en barrios y sectores de ese municipio, como parte del programa Navidad 360. Según el cabildo, las jornadas ya impactaron a cientos de residentes en Nuevo Amparo, Valle Encantado y el barrio Balaguer. Las autoridades municipales informaron que los operativos continuarán en los próximos días hasta cubrir todos los sectores.",
-    "slug": "2026-12-13-alcaldia-de-villa-central-y-dasac-entregan-cenas-navidenas-en-varios"
+    "lastViolations": []
   },
   {
     "id": "2026-12-13-7ec7bbe5",
+    "slug": "2026-12-13-prm-en-barahona-coordina-actividades-previas-a-la-visita-de-luis",
     "createdAt": "2026-12-13T22:08:27.603Z",
     "publishedAt": "2026-12-13T12:39:48.000Z",
     "updatedAt": "2026-12-13T22:08:27.603Z",
@@ -184,6 +185,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "PRM en Barahona coordina actividades previas a la visita de Luis Abinader",
+    "summary": "El Partido Revolucionario Moderno (PRM) en Barahona realizó una reunión de coordinación previa a la llegada del presidente Luis Abinader a la provincia, según Diario Digital Barahona. La actividad fue encabezada por el presidente provincial Edgar Augusto Féliz Arbona, el secretario general Míctor Emilio Fernández, diputados y la gobernadora provincial Oneyda Féliz. Para este miércoles 16 de diciembre, Abinader tiene previsto inaugurar el CAIPI de Camboya y el ITLA, y participar en un almuerzo navideño.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -200,13 +203,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/prm-en-barahona-realiza-reunion-de.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "PRM en Barahona coordina actividades previas a la visita de Luis Abinader",
-    "summary": "El Partido Revolucionario Moderno (PRM) en Barahona realizó una reunión de coordinación previa a la llegada del presidente Luis Abinader a la provincia, según Diario Digital Barahona. La actividad fue encabezada por el presidente provincial Edgar Augusto Féliz Arbona, el secretario general Míctor Emilio Fernández, diputados y la gobernadora provincial Oneyda Féliz. Para este miércoles 16 de diciembre, Abinader tiene previsto inaugurar el CAIPI de Camboya y el ITLA, y participar en un almuerzo navideño.",
-    "slug": "2026-12-13-prm-en-barahona-coordina-actividades-previas-a-la-visita-de-luis"
+    "lastViolations": []
   },
   {
     "id": "2026-12-13-6bbc27f0",
+    "slug": "2026-12-13-director-del-centro-cultural-maria-montez-enfrentara-medida-de",
     "createdAt": "2026-12-13T22:08:27.603Z",
     "publishedAt": "2026-12-13T08:09:45.000Z",
     "updatedAt": "2026-12-13T22:08:27.603Z",
@@ -215,6 +216,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Director del Centro Cultural María Montéz enfrentará medida de coerción este lunes",
+    "summary": "Las autoridades judiciales conocerán este lunes una medida de coerción contra José Luis Muñoz Suero (Pichipi), director del Centro Cultural María Montéz, según La Lupa del Sur. Fue arrestado el pasado viernes en las instalaciones del centro, en Barahona, tras una querella por presunto acoso laboral, y permanece bajo custodia policial. La audiencia está pautada para las 9:00 de la mañana, de acuerdo con personas cercanas al funcionario del Ministerio de Cultura.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -226,10 +229,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Director del Centro Cultural María Montéz enfrentará medida de coerción este lunes",
-    "summary": "Las autoridades judiciales conocerán este lunes una medida de coerción contra José Luis Muñoz Suero (Pichipi), director del Centro Cultural María Montéz, según La Lupa del Sur. Fue arrestado el pasado viernes en las instalaciones del centro, en Barahona, tras una querella por presunto acoso laboral, y permanece bajo custodia policial. La audiencia está pautada para las 9:00 de la mañana, de acuerdo con personas cercanas al funcionario del Ministerio de Cultura.",
-    "slug": "2026-12-13-director-del-centro-cultural-maria-montez-enfrentara-medida-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-12-519bace4",
