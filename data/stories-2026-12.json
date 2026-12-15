@@ -1,29 +1,262 @@
 [
   {
-    "id": "2026-12-13-6cea6e5e",
-    "slug": "2026-12-13-ocupan-mas-de-660-galones-de-liquido-en-fabrica-clandestina-de",
-    "createdAt": "2026-12-13T22:08:27.603Z",
-    "publishedAt": "2026-12-13T19:04:34.000Z",
-    "updatedAt": "2026-12-13T22:08:27.603Z",
+    "id": "2026-12-14-1a64239c",
+    "createdAt": "2026-12-15T02:14:05.939Z",
+    "publishedAt": "2026-12-15T02:01:41.000Z",
+    "updatedAt": "2026-12-15T02:14:05.939Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Polo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALCALDESA DANILSA CUEVAS convoca a caficultores de Polo a jornada de entrega de certificados de título",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldesa-danilsa-cuevas-convoca.html",
+        "publishedAt": "2026-12-15T02:01:41.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAlmtW4HeOemhRQszdEktqqBrYNpbFZE3amlr4qARPJx_-8EVdcZqtPRob2cZUEgwonRjj5Lo5gpOtKWTuGpl-kM4OrShBT5VXh9Sg49JTxhQxVYwV3JpiWLsxxN5slzoqV8DzoXfEwmGpIagGAFnhs-kxqSA-8azens-NWWmGZTUixs2f1zs9Xsx8QAU/s1200/1950636.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldesa-danilsa-cuevas-convoca.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Alcaldesa Danilsa Cuevas convoca a caficultores de Polo a entrega de certificados de título",
+    "summary": "La alcaldesa de Polo, Danilsa Cuevas, convocó a los caficultores y productores agrícolas locales a una jornada de entrega de certificados de título este jueves en el Club 18 de Diciembre. La iniciativa se ejecuta junto a la UTECT, dependencia del Ministerio de la Presidencia, y otorga seguridad jurídica gratuita a los productores, según Diario Digital Barahona.",
+    "slug": "2026-12-14-alcaldesa-danilsa-cuevas-convoca-a-caficultores-de-polo-a-entrega-de"
+  },
+  {
+    "id": "2026-12-14-6cbcc798",
+    "createdAt": "2026-12-15T02:14:05.939Z",
+    "publishedAt": "2026-12-15T01:49:57.000Z",
+    "updatedAt": "2026-12-15T02:14:05.939Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*POLICIA NACIONAL informa apresa a dos personas en flagrante delito por porte ilegal de arma de fuego en Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-apresa-dos.html",
+        "publishedAt": "2026-12-15T01:49:57.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyEfJ1AK2nRqWZRqJ2lEaIglyw0nxp2Rp73qGNNLT7hnWQ13bu5meIS-8OqW9JQCGKLeYyc57DThU1xHbW-lml2HWd-_IqSxe2Sor6qwpU4GP2txHXoJej0fzWAJrUBPEo8mJJbLzR86pOqzU9_gmwcZmslbcsL8K2d4udKjw-SM5q6C34FhKJqjbq7Ng/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-apresa-dos.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Policía apresa a dos personas por porte ilegal de arma en Barahona",
+    "summary": "Agentes de la Policía Nacional apresaron en flagrante delito a dos personas durante operativos preventivos en Barahona, según el informe policial. A los detenidos se les ocupó una pistola Springfield calibre 9 milímetros sin documentación legal, localizada en el cajón de una pasola Honda Lead. Ambos serán puestos a disposición del Ministerio Público.",
+    "slug": "2026-12-14-policia-apresa-a-dos-personas-por-porte-ilegal-de-arma-en-barahona"
+  },
+  {
+    "id": "2026-12-14-913251d8",
+    "createdAt": "2026-12-15T02:14:05.939Z",
+    "publishedAt": "2026-12-14T21:10:22.000Z",
+    "updatedAt": "2026-12-15T02:14:05.939Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Realizan encuentro interinstitucional para socializar acciones de prevención frente al dengue y proyecciones epidemiológicas para 2027",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-realizan-encuentro.html",
+        "publishedAt": "2026-12-14T21:10:22.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmj2Ft2rKjQUYI1pBRq-lvSib0LNq6_S0mO5ISA54E-GzR0ISyPnvJKcz1jfRWxXhF3DGGM1MiJKL03AQpb8We6REwRu3d02NxPdG3n0FBywu-ILFYUJY1Mdz4oswdwUN4r2YLHbAUB97LXI1hAwq4tztfeXfdu43AhG7wZhZ6TFNX4aPHzXJPzqLzMrY/s1200/regional.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-realizan-encuentro.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Salud coordina acciones contra el dengue y analiza proyecciones para 2027 en Barahona",
+    "summary": "Autoridades del sector salud de la región Enriquillo sostuvieron un encuentro interinstitucional para socializar acciones de prevención frente al dengue y analizar proyecciones epidemiológicas para 2027, según Diario Digital Barahona. El director del SRSEN, doctor Alfonzo Herasme, llamó a mantener la colaboración entre las instancias del sistema sanitario. Los participantes evaluaron los protocolos nacionales y el sistema de referencia y contrarreferencia de pacientes.",
+    "slug": "2026-12-14-salud-coordina-acciones-contra-el-dengue-y-analiza-proyecciones-para"
+  },
+  {
+    "id": "2026-12-14-8f5aa41b",
+    "createdAt": "2026-12-15T02:14:05.939Z",
+    "publishedAt": "2026-12-14T13:57:30.000Z",
+    "updatedAt": "2026-12-15T02:14:05.939Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "HENRY GUILLÉN FÉLIZ: Gerencia vial a pie de obra en el Sur a través de Obras Públicas",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/henry-guillen-feliz-gerencia-vial-pie.html",
+        "publishedAt": "2026-12-14T13:57:30.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwG3fBCEvMqVRdIQJC33zQJkUvcKYSrM6sed9g-hXl3pJmE4hPLz-isNelQIHavAO8sEtdc1RXwmjsjRm22U6LFywR0VTifjaXlQdT7JbRxuEpDaZoxzNPiLItgJPWkhUjzqwYblV4THrmjF8f1gcG0lDGn_2d2rvRQB72VE_ruT564osSR7luD0kZzWI/s1200/IMG_8510.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/henry-guillen-feliz-gerencia-vial-pie.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Director regional del MOPC en Barahona supervisa obras viales en la región Enriquillo",
+    "summary": "Henry Guillén Féliz, director regional del Ministerio de Obras Públicas y Comunicaciones (MOPC) con asiento en Barahona, acompaña personalmente los operativos de construcción y mantenimiento de carreteras, calles, aceras, contenes y puentes en las cuatro provincias de la región Enriquillo, según Diario Digital Barahona. Fue designado por el ministro Eduardo Estrella. El medio señala que también participa en actividades del Gobierno Central en la provincia Barahona.",
+    "slug": "2026-12-14-director-regional-del-mopc-en-barahona-supervisa-obras-viales-en-la"
+  },
+  {
+    "id": "2026-12-14-9937a68e",
+    "createdAt": "2026-12-15T02:14:05.939Z",
+    "publishedAt": "2026-12-14T12:37:49.000Z",
+    "updatedAt": "2026-12-15T02:14:05.939Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "EN NAVIDAD Y SIEMPRE! Rancho Costero Bar y Grill abre sus puertas en el malecón de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/en-navidad-y-siempre-rancho-costero-bar.html",
+        "publishedAt": "2026-12-14T12:37:49.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgM7wWJsj7xxmsmApiPAuxK3OYk_g0PAi6yUYHdosymmv4TWWBzMvTUZ5nLaQ6rY8aJCJdfNI2QIaV3wamu09UxjvpKI6IWUtbdk7BTsUeniWegpk7tkDkG_gAxIYKFxTl-2Ql4mkUXjBeqhpVoWvI1krD7NBS9HIze80CImJNM1vb-ZFx5rxatnxGimJE/s1200/938902199_2372609310250361_6032168450902919009_n.jfif",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/en-navidad-y-siempre-rancho-costero-bar.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Rancho Costero Bar y Grill abre en el malecón de Barahona",
+    "summary": "El establecimiento Rancho Costero Bar y Grill inauguró sus operaciones en el malecón de Barahona, según Diario Digital Barahona. Su propietario, Teider A. Pérez, informó que el espacio ofrece gastronomía, bebidas y música para bailar. El negocio está ubicado en la avenida Enriquillo, cerca de la salida hacia la zona costera.",
+    "slug": "2026-12-14-rancho-costero-bar-y-grill-abre-en-el-malecon-de-barahona"
+  },
+  {
+    "id": "2026-12-14-fd645e3a",
+    "createdAt": "2026-12-15T02:14:05.939Z",
+    "publishedAt": "2026-12-14T12:00:27.000Z",
+    "updatedAt": "2026-12-15T02:14:05.939Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Cabral",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Muere capitán retirado en accidente de tránsito en Barahona",
+        "url": "https://lalupadelsur.com/2026/12/14/capitan-retirado-muere-accidente-barahona/",
+        "publishedAt": "2026-12-14T12:00:27.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "UN MUERTO en un accidente de tránsito en la carretera Cabral-La Lista, Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/un-muerto-en-un-accidente-de-transito.html",
+        "publishedAt": "2026-12-14T13:15:20.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-Y9w3_qFxUyAG8ECsEZsWxpG-kPdtOVlIhgwqmShadMFoh3TSaobrt86ChV3MThLW1ZzCLjStWEgvl1_y1jdfV1t7SBDH_FTf0fDqymxkR-dapBcr9p7XDBIhGflBOuqm39qUUy41ojT4yuMZICq815owvBbFotImWX7tXrU_0s4ymlooi0xn08LTOpw/s1200/accidentefallecido-750x375-1.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/un-muerto-en-un-accidente-de-transito.html"
+    },
+    "headline": "Muere capitán retirado en choque en tramo carretero de Barahona",
+    "summary": "Un capitán retirado de la Policía Nacional murió en un accidente de tránsito ocurrido anoche en el tramo carretero Cabral-La Lista, en Barahona, según la DIGESETT. El exoficial viajaba como pasajero en una camioneta Toyota blanca que chocó con otro automóvil de la misma marca y color. El conductor del otro vehículo abandonó la escena y dejó el automóvil en el lugar, por lo que las autoridades no lo han identificado e investigan el hecho.",
+    "slug": "2026-12-14-muere-capitan-retirado-en-choque-en-tramo-carretero-de-barahona"
+  },
+  {
+    "id": "2026-12-14-7acab20d",
+    "createdAt": "2026-12-15T02:14:05.939Z",
+    "publishedAt": "2026-12-14T10:45:00.000Z",
+    "updatedAt": "2026-12-15T02:14:05.939Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Indomet prevé lluvias en Barahona y Pedernales",
+        "url": "https://lalupadelsur.com/2026/12/14/indomet-lluvias-barahona-pedernales-oleaje-anormal/",
+        "publishedAt": "2026-12-14T10:45:00.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Indomet pronostica lluvias en Barahona y Pedernales por viento del este",
+    "summary": "El Instituto Dominicano de Meteorología (Indomet) informó que se esperan precipitaciones pasajeras, de débiles a localmente moderadas, en Barahona, Pedernales y zonas cercanas a la costa Atlántica durante la mañana, según La Lupa del Sur. Para la tarde y la noche, el organismo prevé condiciones similares en La Altagracia, El Seibo, Hato Mayor, Monte Plata y Samaná. Indomet también advirtió sobre olas anormales en todo el perímetro costero y recomendó a los operadores de embarcaciones frágiles y pequeñas permanecer en puerto.",
+    "slug": "2026-12-14-indomet-pronostica-lluvias-en-barahona-y-pedernales-por-viento-del"
+  },
+  {
+    "id": "2026-12-13-6cea6e5e",
+    "slug": "2026-12-13-ocupan-mas-de-660-galones-de-liquido-en-fabrica-clandestina-de",
+    "createdAt": "2026-12-13T22:08:27.603Z",
+    "publishedAt": "2026-12-13T19:04:34.000Z",
+    "updatedAt": "2026-12-15T02:14:05.939Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": true,
     "place": "Cabral",
     "headline": "Ocupan más de 660 galones de líquido en fábrica clandestina de alcohol en Cabral",
     "summary": "La Policía Nacional informó que ocupó 12 tanques con un líquido amarillento en fermentación y destruyó más de 660 galones durante un operativo en una fábrica clandestina en la sección El Llano, en Cabral. Según La Lupa del Sur, también se ocuparon otros 13 galones del producto. Una persona fue detenida para fines de investigación, mientras las autoridades buscan a quienes estarían detrás de la fabricación.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
-        "title": "Desmantelan fábrica clandestina de ron adulterado en Cabral",
+        "title": "",
         "url": "https://lalupadelsur.com/2026/12/13/desmantelan-fabrica-clandestina-de-ron-adulterado-en-cabral-destruyen-mas-de-660-galones/",
         "publishedAt": "2026-12-13T19:04:34.000Z",
         "feedId": "lalupadelsur",
         "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-desmantela-fabrica.html",
+        "publishedAt": "2026-12-14T02:26:31.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
       }
     ],
     "needsResummary": false,
-    "lastViolations": []
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgo0l61uNZsf79ukfpdXtW40ofUtySOv3O8EpDtQiGS85tELJIeBqn8t3IkioDkVr0dYxDGpWcFN-odjz8c2Hdu17fInhkxDjiTyr5It0MlZvtMkEQSVKy6-Th-W8nWbag5Kkawo7dig9-TX1dq2qrvO1vKyOPNJT59xlv09AD8ksUz4QFXp-WTWBtWQ1k/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-desmantela-fabrica.html"
+    }
   },
   {
     "id": "2026-12-13-a0d4a6b8",
