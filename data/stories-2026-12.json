@@ -1,6 +1,38 @@
 [
   {
+    "id": "2026-12-14-ce95d35c",
+    "createdAt": "2026-12-15T07:54:48.801Z",
+    "publishedAt": "2026-12-15T02:58:42.000Z",
+    "updatedAt": "2026-12-15T07:54:48.801Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "",
+        "url": "https://lalupadelsur.com/2026/12/14/miguel-angel-feliz-hackeo-whatsapp-barahona/",
+        "publishedAt": "2026-12-15T02:58:42.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2026/12/whatsapp.jpeg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/14/miguel-angel-feliz-hackeo-whatsapp-barahona/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Denuncian hackeo de cuenta de mensajería y suplantación de identidad en Barahona",
+    "summary": "El presidente municipal de la Asociación Dominicana de Profesores en el municipio Barahona denunció que desconocidos intervinieron su cuenta de mensajería y usaron su identidad para pedir dinero, según La Lupa del Sur. Los responsables imitaron su voz con inteligencia artificial y una persona depositó RD$17,500. El dirigente anunció que acudirá a la Policía Nacional para presentar la denuncia.",
+    "slug": "2026-12-14-denuncian-hackeo-de-cuenta-de-mensajeria-y-suplantacion-de-identidad"
+  },
+  {
     "id": "2026-12-14-1a64239c",
+    "slug": "2026-12-14-alcaldesa-danilsa-cuevas-convoca-a-caficultores-de-polo-a-entrega-de",
     "createdAt": "2026-12-15T02:14:05.939Z",
     "publishedAt": "2026-12-15T02:01:41.000Z",
     "updatedAt": "2026-12-15T02:14:05.939Z",
@@ -9,6 +41,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Polo",
+    "headline": "Alcaldesa Danilsa Cuevas convoca a caficultores de Polo a entrega de certificados de título",
+    "summary": "La alcaldesa de Polo, Danilsa Cuevas, convocó a los caficultores y productores agrícolas locales a una jornada de entrega de certificados de título este jueves en el Club 18 de Diciembre. La iniciativa se ejecuta junto a la UTECT, dependencia del Ministerio de la Presidencia, y otorga seguridad jurídica gratuita a los productores, según Diario Digital Barahona.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +59,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldesa-danilsa-cuevas-convoca.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Alcaldesa Danilsa Cuevas convoca a caficultores de Polo a entrega de certificados de título",
-    "summary": "La alcaldesa de Polo, Danilsa Cuevas, convocó a los caficultores y productores agrícolas locales a una jornada de entrega de certificados de título este jueves en el Club 18 de Diciembre. La iniciativa se ejecuta junto a la UTECT, dependencia del Ministerio de la Presidencia, y otorga seguridad jurídica gratuita a los productores, según Diario Digital Barahona.",
-    "slug": "2026-12-14-alcaldesa-danilsa-cuevas-convoca-a-caficultores-de-polo-a-entrega-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-14-6cbcc798",
+    "slug": "2026-12-14-policia-apresa-a-dos-personas-por-porte-ilegal-de-arma-en-barahona",
     "createdAt": "2026-12-15T02:14:05.939Z",
     "publishedAt": "2026-12-15T01:49:57.000Z",
     "updatedAt": "2026-12-15T02:14:05.939Z",
@@ -40,6 +72,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Policía apresa a dos personas por porte ilegal de arma en Barahona",
+    "summary": "Agentes de la Policía Nacional apresaron en flagrante delito a dos personas durante operativos preventivos en Barahona, según el informe policial. A los detenidos se les ocupó una pistola Springfield calibre 9 milímetros sin documentación legal, localizada en el cajón de una pasola Honda Lead. Ambos serán puestos a disposición del Ministerio Público.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,13 +90,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-apresa-dos.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Policía apresa a dos personas por porte ilegal de arma en Barahona",
-    "summary": "Agentes de la Policía Nacional apresaron en flagrante delito a dos personas durante operativos preventivos en Barahona, según el informe policial. A los detenidos se les ocupó una pistola Springfield calibre 9 milímetros sin documentación legal, localizada en el cajón de una pasola Honda Lead. Ambos serán puestos a disposición del Ministerio Público.",
-    "slug": "2026-12-14-policia-apresa-a-dos-personas-por-porte-ilegal-de-arma-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-14-913251d8",
+    "slug": "2026-12-14-salud-coordina-acciones-contra-el-dengue-y-analiza-proyecciones-para",
     "createdAt": "2026-12-15T02:14:05.939Z",
     "publishedAt": "2026-12-14T21:10:22.000Z",
     "updatedAt": "2026-12-15T02:14:05.939Z",
@@ -71,6 +103,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Salud coordina acciones contra el dengue y analiza proyecciones para 2027 en Barahona",
+    "summary": "Autoridades del sector salud de la región Enriquillo sostuvieron un encuentro interinstitucional para socializar acciones de prevención frente al dengue y analizar proyecciones epidemiológicas para 2027, según Diario Digital Barahona. El director del SRSEN, doctor Alfonzo Herasme, llamó a mantener la colaboración entre las instancias del sistema sanitario. Los participantes evaluaron los protocolos nacionales y el sistema de referencia y contrarreferencia de pacientes.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -87,13 +121,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-realizan-encuentro.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Salud coordina acciones contra el dengue y analiza proyecciones para 2027 en Barahona",
-    "summary": "Autoridades del sector salud de la región Enriquillo sostuvieron un encuentro interinstitucional para socializar acciones de prevención frente al dengue y analizar proyecciones epidemiológicas para 2027, según Diario Digital Barahona. El director del SRSEN, doctor Alfonzo Herasme, llamó a mantener la colaboración entre las instancias del sistema sanitario. Los participantes evaluaron los protocolos nacionales y el sistema de referencia y contrarreferencia de pacientes.",
-    "slug": "2026-12-14-salud-coordina-acciones-contra-el-dengue-y-analiza-proyecciones-para"
+    "lastViolations": []
   },
   {
     "id": "2026-12-14-8f5aa41b",
+    "slug": "2026-12-14-director-regional-del-mopc-en-barahona-supervisa-obras-viales-en-la",
     "createdAt": "2026-12-15T02:14:05.939Z",
     "publishedAt": "2026-12-14T13:57:30.000Z",
     "updatedAt": "2026-12-15T02:14:05.939Z",
@@ -102,6 +134,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Director regional del MOPC en Barahona supervisa obras viales en la región Enriquillo",
+    "summary": "Henry Guillén Féliz, director regional del Ministerio de Obras Públicas y Comunicaciones (MOPC) con asiento en Barahona, acompaña personalmente los operativos de construcción y mantenimiento de carreteras, calles, aceras, contenes y puentes en las cuatro provincias de la región Enriquillo, según Diario Digital Barahona. Fue designado por el ministro Eduardo Estrella. El medio señala que también participa en actividades del Gobierno Central en la provincia Barahona.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -118,13 +152,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/henry-guillen-feliz-gerencia-vial-pie.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Director regional del MOPC en Barahona supervisa obras viales en la región Enriquillo",
-    "summary": "Henry Guillén Féliz, director regional del Ministerio de Obras Públicas y Comunicaciones (MOPC) con asiento en Barahona, acompaña personalmente los operativos de construcción y mantenimiento de carreteras, calles, aceras, contenes y puentes en las cuatro provincias de la región Enriquillo, según Diario Digital Barahona. Fue designado por el ministro Eduardo Estrella. El medio señala que también participa en actividades del Gobierno Central en la provincia Barahona.",
-    "slug": "2026-12-14-director-regional-del-mopc-en-barahona-supervisa-obras-viales-en-la"
+    "lastViolations": []
   },
   {
     "id": "2026-12-14-9937a68e",
+    "slug": "2026-12-14-rancho-costero-bar-y-grill-abre-en-el-malecon-de-barahona",
     "createdAt": "2026-12-15T02:14:05.939Z",
     "publishedAt": "2026-12-14T12:37:49.000Z",
     "updatedAt": "2026-12-15T02:14:05.939Z",
@@ -133,6 +165,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Rancho Costero Bar y Grill abre en el malecón de Barahona",
+    "summary": "El establecimiento Rancho Costero Bar y Grill inauguró sus operaciones en el malecón de Barahona, según Diario Digital Barahona. Su propietario, Teider A. Pérez, informó que el espacio ofrece gastronomía, bebidas y música para bailar. El negocio está ubicado en la avenida Enriquillo, cerca de la salida hacia la zona costera.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -149,13 +183,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/en-navidad-y-siempre-rancho-costero-bar.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Rancho Costero Bar y Grill abre en el malecón de Barahona",
-    "summary": "El establecimiento Rancho Costero Bar y Grill inauguró sus operaciones en el malecón de Barahona, según Diario Digital Barahona. Su propietario, Teider A. Pérez, informó que el espacio ofrece gastronomía, bebidas y música para bailar. El negocio está ubicado en la avenida Enriquillo, cerca de la salida hacia la zona costera.",
-    "slug": "2026-12-14-rancho-costero-bar-y-grill-abre-en-el-malecon-de-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-14-fd645e3a",
+    "slug": "2026-12-14-muere-capitan-retirado-en-choque-en-tramo-carretero-de-barahona",
     "createdAt": "2026-12-15T02:14:05.939Z",
     "publishedAt": "2026-12-14T12:00:27.000Z",
     "updatedAt": "2026-12-15T02:14:05.939Z",
@@ -164,6 +196,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Cabral",
+    "headline": "Muere capitán retirado en choque en tramo carretero de Barahona",
+    "summary": "Un capitán retirado de la Policía Nacional murió en un accidente de tránsito ocurrido anoche en el tramo carretero Cabral-La Lista, en Barahona, según la DIGESETT. El exoficial viajaba como pasajero en una camioneta Toyota blanca que chocó con otro automóvil de la misma marca y color. El conductor del otro vehículo abandonó la escena y dejó el automóvil en el lugar, por lo que las autoridades no lo han identificado e investigan el hecho.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -182,19 +216,17 @@
         "mode": "local"
       }
     ],
-    "needsResummary": false,
-    "lastViolations": [],
     "image": {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-Y9w3_qFxUyAG8ECsEZsWxpG-kPdtOVlIhgwqmShadMFoh3TSaobrt86ChV3MThLW1ZzCLjStWEgvl1_y1jdfV1t7SBDH_FTf0fDqymxkR-dapBcr9p7XDBIhGflBOuqm39qUUy41ojT4yuMZICq815owvBbFotImWX7tXrU_0s4ymlooi0xn08LTOpw/s1200/accidentefallecido-750x375-1.webp",
       "outlet": "Diario Digital Barahona",
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/un-muerto-en-un-accidente-de-transito.html"
     },
-    "headline": "Muere capitán retirado en choque en tramo carretero de Barahona",
-    "summary": "Un capitán retirado de la Policía Nacional murió en un accidente de tránsito ocurrido anoche en el tramo carretero Cabral-La Lista, en Barahona, según la DIGESETT. El exoficial viajaba como pasajero en una camioneta Toyota blanca que chocó con otro automóvil de la misma marca y color. El conductor del otro vehículo abandonó la escena y dejó el automóvil en el lugar, por lo que las autoridades no lo han identificado e investigan el hecho.",
-    "slug": "2026-12-14-muere-capitan-retirado-en-choque-en-tramo-carretero-de-barahona"
+    "needsResummary": false,
+    "lastViolations": []
   },
   {
     "id": "2026-12-14-7acab20d",
+    "slug": "2026-12-14-indomet-pronostica-lluvias-en-barahona-y-pedernales-por-viento-del",
     "createdAt": "2026-12-15T02:14:05.939Z",
     "publishedAt": "2026-12-14T10:45:00.000Z",
     "updatedAt": "2026-12-15T02:14:05.939Z",
@@ -203,6 +235,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Indomet pronostica lluvias en Barahona y Pedernales por viento del este",
+    "summary": "El Instituto Dominicano de Meteorología (Indomet) informó que se esperan precipitaciones pasajeras, de débiles a localmente moderadas, en Barahona, Pedernales y zonas cercanas a la costa Atlántica durante la mañana, según La Lupa del Sur. Para la tarde y la noche, el organismo prevé condiciones similares en La Altagracia, El Seibo, Hato Mayor, Monte Plata y Samaná. Indomet también advirtió sobre olas anormales en todo el perímetro costero y recomendó a los operadores de embarcaciones frágiles y pequeñas permanecer en puerto.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -214,10 +248,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Indomet pronostica lluvias en Barahona y Pedernales por viento del este",
-    "summary": "El Instituto Dominicano de Meteorología (Indomet) informó que se esperan precipitaciones pasajeras, de débiles a localmente moderadas, en Barahona, Pedernales y zonas cercanas a la costa Atlántica durante la mañana, según La Lupa del Sur. Para la tarde y la noche, el organismo prevé condiciones similares en La Altagracia, El Seibo, Hato Mayor, Monte Plata y Samaná. Indomet también advirtió sobre olas anormales en todo el perímetro costero y recomendó a los operadores de embarcaciones frágiles y pequeñas permanecer en puerto.",
-    "slug": "2026-12-14-indomet-pronostica-lluvias-en-barahona-y-pedernales-por-viento-del"
+    "lastViolations": []
   },
   {
     "id": "2026-12-13-6cea6e5e",
@@ -250,13 +281,13 @@
         "mode": "local"
       }
     ],
-    "needsResummary": false,
-    "lastViolations": [],
     "image": {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgo0l61uNZsf79ukfpdXtW40ofUtySOv3O8EpDtQiGS85tELJIeBqn8t3IkioDkVr0dYxDGpWcFN-odjz8c2Hdu17fInhkxDjiTyr5It0MlZvtMkEQSVKy6-Th-W8nWbag5Kkawo7dig9-TX1dq2qrvO1vKyOPNJT59xlv09AD8ksUz4QFXp-WTWBtWQ1k/s1200/incollage_save.jpeg",
       "outlet": "Diario Digital Barahona",
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-desmantela-fabrica.html"
-    }
+    },
+    "needsResummary": false,
+    "lastViolations": []
   },
   {
     "id": "2026-12-13-a0d4a6b8",
