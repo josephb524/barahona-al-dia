@@ -1,6 +1,161 @@
 [
   {
+    "id": "2026-12-16-cad73eb2",
+    "createdAt": "2026-12-16T22:44:34.814Z",
+    "publishedAt": "2026-12-16T22:32:01.000Z",
+    "updatedAt": "2026-12-16T22:44:34.814Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "TAVITO SUBERVÍ destaca impacto de nuevas obras educativas y de primera infancia inauguradas en Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/tavito-subervi-destaca-impacto-de.html",
+        "publishedAt": "2026-12-16T22:32:01.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzMzasS8E9pN9K-cP-ZJLYhCI9c4Udu3wQ-eX4gjUmefbSlVA26w5JKMB5U3z3h9-eH55K_YaF0VmtDX6Rc1w2iWHhyGvk4orRpYwJoFxKJEVbGrQrnb1jH6wZi0pVKxXQxGQfCcvDDVgmI_V78t0s4wZEzqnStP53g1HTpYRonvGs2cqSHYYzbC7jvP0/s1200/IMG_8694.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/tavito-subervi-destaca-impacto-de.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Indesur destaca impacto de extensión del ITLA y Estancia Infantil Camboya en Barahona",
+    "summary": "El director ejecutivo de Indesur, Noel Octavio Suberví Nin, resaltó el impacto social y económico de la nueva extensión del ITLA y la Estancia Infantil Camboya, inauguradas en Barahona en una jornada encabezada por el presidente Luis Abinader. Según Indesur, el ITLA permitirá a jóvenes capacitarse en áreas tecnológicas sin emigrar, mientras que la estancia brindará cuidado y estimulación temprana a hijos de padres trabajadores.",
+    "slug": "2026-12-16-indesur-destaca-impacto-de-extension-del-itla-y-estancia-infantil"
+  },
+  {
+    "id": "2026-12-16-d3315bc6",
+    "createdAt": "2026-12-16T22:44:34.814Z",
+    "publishedAt": "2026-12-16T19:58:03.000Z",
+    "updatedAt": "2026-12-16T22:44:34.814Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Vicente Noble",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Abinader inaugura extensión del ITLA en Barahona con capacidad para 1,350 estudiantes y 6,000 becas",
+        "url": "https://lalupadelsur.com/2026/12/16/abinader-inaugura-extension-del-itla-en-barahona-con-capacidad-para-1350-estudiantes-y-6000-becas/",
+        "publishedAt": "2026-12-16T20:30:22.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "PRESIDENTE ABINADER inaugura extensión del ITLA en Barahona con 6,000 becas",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/presidente-abinader-inaugura-extension.html",
+        "publishedAt": "2026-12-16T19:58:03.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPKOj5CuB1zeAeX6RoICnsfmUdYnNQ-LOks0BsVM9IqZuwPayvRiLxqu7D-dtwnqnZGANNkmvU4jrM9rSDtcIjPHoQMYT5xR7UHSl9cH79pGNVOkvNjRgDqoNDocILVqajpZkb0qNAnts7sz6aB9cFfmQfk0K0W-iNXNh6WQdIoZeM6SWaMerhyphenhyphen6NODNE/s1200/itla%20barahona%20af7629ac-9186-4b96-a0a2-3e994fa5e7d1.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/presidente-abinader-inaugura-extension.html"
+    },
+    "headline": "Abinader inaugura extensión del ITLA en Barahona con 6,000 becas",
+    "summary": "El presidente Luis Abinader inauguró este miércoles una extensión del Instituto Tecnológico de las Américas (ITLA) en Barahona, que recibirá a 1,350 estudiantes y ofrecerá 6,000 becas para más de 100 programas tecnológicos, según La Lupa del Sur y Diario Digital Barahona. La oferta incluye modalidades presencial, semipresencial y virtual, y beneficiará a jóvenes de Santa Cruz de Barahona y comunidades como Vicente Noble, Cabral, Enriquillo, Paraíso, Polo, La Ciénaga, Fundación, Jaquimeyes y Las Salinas. El rector del ITLA, Jimmy Rosario Bernard, indicó que las becas se solicitan en la página web de la institución.",
+    "slug": "2026-12-16-abinader-inaugura-extension-del-itla-en-barahona-con-6-000-becas"
+  },
+  {
+    "id": "2026-12-16-33a45735",
+    "createdAt": "2026-12-16T22:44:34.814Z",
+    "publishedAt": "2026-12-16T18:51:54.000Z",
+    "updatedAt": "2026-12-16T22:44:34.814Z",
+    "category": "Gobierno y obras",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "El Nuevo Diario",
+        "title": "",
+        "url": "https://elnuevodiario.com.do/abinader-encabeza-inauguracion-de-nuevo-caipi-en-barahona-que-beneficiara-a-250-ninos/",
+        "publishedAt": "2026-12-16T19:40:43.000Z",
+        "feedId": "elnuevodiario",
+        "mode": "tag"
+      },
+      {
+        "outlet": "Noticias SIN",
+        "title": "",
+        "url": "https://noticiassin.com/pais/nacional/2026/12/16/abinader-inaugura-caipi-en-barahona-para-250-ninos-2189951/",
+        "publishedAt": "2026-12-16T19:16:58.000Z",
+        "feedId": "noticiassin",
+        "mode": "tag"
+      },
+      {
+        "outlet": "N Digital",
+        "title": "",
+        "url": "https://n.com.do/2026/12/16/abinader-inaugura-estancia-infantil-en-barahona-con-capacidad-para-atender-a-250-ninos/",
+        "publishedAt": "2026-12-16T18:51:54.000Z",
+        "feedId": "ndigital",
+        "mode": "tag"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/presidente-luis-abinader-continua.html",
+        "publishedAt": "2026-12-16T20:21:12.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Luis-Abinader-junto-a-personalidades-en-nuevo-Caipi-de-Barahona-Foto-Direc.-de-Prensa-del-Presidente-1-scaled.jpeg",
+      "outlet": "El Nuevo Diario",
+      "articleUrl": "https://elnuevodiario.com.do/abinader-encabeza-inauguracion-de-nuevo-caipi-en-barahona-que-beneficiara-a-250-ninos/"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-16-45573132",
+    "createdAt": "2026-12-16T22:44:34.814Z",
+    "publishedAt": "2026-12-16T16:00:27.000Z",
+    "updatedAt": "2026-12-16T22:44:34.814Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Padre Ángel Cuevas cuestiona libertad a asesino de Francheska",
+        "url": "https://lalupadelsur.com/2026/12/16/padre-angel-cuevas-libertad-condicional-caso-francheska/",
+        "publishedAt": "2026-12-16T16:00:27.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2026/12/francheska.jpeg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/16/padre-angel-cuevas-libertad-condicional-caso-francheska/"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
     "id": "2026-12-16-2746d5b2",
+    "slug": "2026-12-16-patronato-nacional-de-ciegos-gradua-a-84-participantes-en-barahona",
     "createdAt": "2026-12-16T15:15:04.756Z",
     "publishedAt": "2026-12-16T13:05:36.000Z",
     "updatedAt": "2026-12-16T15:15:04.756Z",
@@ -9,6 +164,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Bahoruco",
+    "headline": "Patronato Nacional de Ciegos gradúa a 84 participantes en Barahona",
+    "summary": "El Patronato Nacional de Ciegos, filial Barahona, celebró este lunes la graduación de 84 participantes que culminaron su rehabilitación integral y el taller de masaje, según Diario Digital Barahona. Por dificultades de transporte no todos los graduandos asistieron, aunque participaron personas de comunidades cercanas. La directora técnica nacional, Melina Nolasco, anunció que en 2027 se desarrollarán nuevos talleres y cursos técnicos.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +182,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/patronato-nacional-de-ciegos-filial.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Patronato Nacional de Ciegos gradúa a 84 participantes en Barahona",
-    "summary": "El Patronato Nacional de Ciegos, filial Barahona, celebró este lunes la graduación de 84 participantes que culminaron su rehabilitación integral y el taller de masaje, según Diario Digital Barahona. Por dificultades de transporte no todos los graduandos asistieron, aunque participaron personas de comunidades cercanas. La directora técnica nacional, Melina Nolasco, anunció que en 2027 se desarrollarán nuevos talleres y cursos técnicos.",
-    "slug": "2026-12-16-patronato-nacional-de-ciegos-gradua-a-84-participantes-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-16-af483978",
+    "slug": "2026-12-16-comedores-economicos-entrega-raciones-alimenticias-a-familias-de",
     "createdAt": "2026-12-16T15:15:04.756Z",
     "publishedAt": "2026-12-16T12:46:19.000Z",
     "updatedAt": "2026-12-16T15:15:04.756Z",
@@ -40,6 +195,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Comedores Económicos entrega raciones alimenticias a familias de Palmarito, Barahona",
+    "summary": "Los Comedores Económicos del Estado Dominicano entregaron raciones alimenticias crudas a cientos de familias del sector Palmarito, en Barahona, según Diario Digital Barahona. El operativo fue encabezado por el subdirector general de la institución, Francisco Moreta, e incluyó kits con productos básicos de la canasta familiar. Moreta dijo que estos operativos responden a un cronograma continuo de intervención social.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,13 +213,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-gobierno-realiza-entrega-de.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Comedores Económicos entrega raciones alimenticias a familias de Palmarito, Barahona",
-    "summary": "Los Comedores Económicos del Estado Dominicano entregaron raciones alimenticias crudas a cientos de familias del sector Palmarito, en Barahona, según Diario Digital Barahona. El operativo fue encabezado por el subdirector general de la institución, Francisco Moreta, e incluyó kits con productos básicos de la canasta familiar. Moreta dijo que estos operativos responden a un cronograma continuo de intervención social.",
-    "slug": "2026-12-16-comedores-economicos-entrega-raciones-alimenticias-a-familias-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-16-8a095369",
+    "slug": "2026-12-16-gobernacion-de-barahona-entrega-bonos-navidenos-a-juntas-de-vecinos",
     "createdAt": "2026-12-16T15:15:04.756Z",
     "publishedAt": "2026-12-16T12:05:55.000Z",
     "updatedAt": "2026-12-16T15:15:04.756Z",
@@ -71,6 +226,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Gobernación de Barahona entrega bonos navideños a juntas de vecinos",
+    "summary": "La Gobernación Provincial de Barahona, encabezada por la gobernadora Oneida Féliz, entregó cientos de bonos navideños a representantes de juntas de vecinos de la provincia, según Diario Digital Barahona. El acto se realizó en los salones de ASOMURE y contó con la participación de Dominga Féliz y Dorca Orquídea González Vallejo. Los líderes comunitarios agradecieron al presidente Luis Abinader por los aportes.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -87,21 +244,21 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/gobernacion-de-barahona-entrega-cientos.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Gobernación de Barahona entrega bonos navideños a juntas de vecinos",
-    "summary": "La Gobernación Provincial de Barahona, encabezada por la gobernadora Oneida Féliz, entregó cientos de bonos navideños a representantes de juntas de vecinos de la provincia, según Diario Digital Barahona. El acto se realizó en los salones de ASOMURE y contó con la participación de Dominga Féliz y Dorca Orquídea González Vallejo. Los líderes comunitarios agradecieron al presidente Luis Abinader por los aportes.",
-    "slug": "2026-12-16-gobernacion-de-barahona-entrega-bonos-navidenos-a-juntas-de-vecinos"
+    "lastViolations": []
   },
   {
     "id": "2026-12-16-1184be76",
+    "slug": "2026-12-16-tribunal-varia-medida-de-coercion-a-imputados-por-faltante-millonario",
     "createdAt": "2026-12-16T15:15:04.756Z",
     "publishedAt": "2026-12-16T10:36:00.000Z",
-    "updatedAt": "2026-12-16T15:15:04.756Z",
+    "updatedAt": "2026-12-16T22:44:34.814Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Tribunal varía medida de coerción a imputados por faltante millonario en sucursal bancaria de Barahona",
+    "summary": "El Juzgado de la Instrucción del Distrito Judicial de Barahona varió la prisión preventiva a tres personas señaladas por un presunto faltante de 29 millones de pesos en una sucursal bancaria de esa ciudad, según Diario Libre. El tribunal impuso garantía económica y presentación periódica, y dictó auto de apertura a juicio. La defensa indicó que se rechazó incluir la calificación de lavado de activos y se mantuvo la imputación por robo agravado. El Ministerio Público evaluará la decisión.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -110,6 +267,14 @@
         "publishedAt": "2026-12-16T10:36:00.000Z",
         "feedId": "diariolibre",
         "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "DISPONEN LIBERTAD de tres excolaboradores del Banco de Reservas en caso de presunto desfalco de RD$29 millones",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/disponen-libertad-de-tres.html",
+        "publishedAt": "2026-12-16T20:06:31.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
       }
     ],
     "image": {
@@ -118,13 +283,11 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/justicia/2026/12/16/varian-prision-preventiva-a-imputados-por-desfalco-a-banreservas/3751151"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Tribunal varía medida de coerción a imputados por faltante millonario en sucursal bancaria de Barahona",
-    "summary": "El Juzgado de la Instrucción del Distrito Judicial de Barahona varió la prisión preventiva a tres personas señaladas por un presunto faltante de 29 millones de pesos en una sucursal bancaria de esa ciudad, según Diario Libre. El tribunal impuso garantía económica y presentación periódica, y dictó auto de apertura a juicio. La defensa indicó que se rechazó incluir la calificación de lavado de activos y se mantuvo la imputación por robo agravado. El Ministerio Público evaluará la decisión.",
-    "slug": "2026-12-16-tribunal-varia-medida-de-coercion-a-imputados-por-faltante-millonario"
+    "lastViolations": []
   },
   {
     "id": "2026-12-15-df4f5e7f",
+    "slug": "2026-12-15-hospital-jaime-mota-reporta-72-000-servicios-de-salud-en-noviembre-de",
     "createdAt": "2026-12-16T15:15:04.756Z",
     "publishedAt": "2026-12-16T03:58:19.000Z",
     "updatedAt": "2026-12-16T15:15:04.756Z",
@@ -133,6 +296,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Hospital Jaime Mota reporta 72,000 servicios de salud en noviembre de 2026",
+    "summary": "El Hospital Regional Universitario Jaime Mota (HRUJM) brindó 72,000 servicios de salud durante noviembre de 2026, según las estadísticas oficiales difundidas por la institución. Las pruebas de laboratorio concentraron la mayor parte del volumen, con 57,659 determinaciones, seguidas por emergencias con 5,413 atenciones y consultas con 4,441. El reporte también registra 3,551 pruebas de imágenes, 601 hospitalizaciones y 335 cirugías.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -149,13 +314,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-el-hospital-regional.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Hospital Jaime Mota reporta 72,000 servicios de salud en noviembre de 2026",
-    "summary": "El Hospital Regional Universitario Jaime Mota (HRUJM) brindó 72,000 servicios de salud durante noviembre de 2026, según las estadísticas oficiales difundidas por la institución. Las pruebas de laboratorio concentraron la mayor parte del volumen, con 57,659 determinaciones, seguidas por emergencias con 5,413 atenciones y consultas con 4,441. El reporte también registra 3,551 pruebas de imágenes, 601 hospitalizaciones y 335 cirugías.",
-    "slug": "2026-12-15-hospital-jaime-mota-reporta-72-000-servicios-de-salud-en-noviembre-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-15-65af7f7f",
+    "slug": "2026-12-15-aspirante-a-alcalde-por-el-prm-lodwin-cornielle-intensifica-consultas",
     "createdAt": "2026-12-16T15:15:04.756Z",
     "publishedAt": "2026-12-16T03:48:09.000Z",
     "updatedAt": "2026-12-16T15:15:04.756Z",
@@ -164,6 +327,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Aspirante a alcalde por el PRM Lodwin Cornielle intensifica consultas en barrios de Barahona",
+    "summary": "El aspirante a la alcaldía de Barahona por el PRM, Lodwin Narciso Cornielle, conocido como \"Nachito\", intensificó su agenda de encuentros y consultas ciudadanas en distintos sectores del municipio, según Diario Digital Barahona. Cornielle afirmó que la gestión municipal requiere escucha activa y que \"la política que se aleja de la gente pierde su razón de ser\". La iniciativa busca integrar inquietudes y propuestas de los munícipes en su proyecto de gobierno local, y las consultas continuarán en las próximas semanas.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -180,10 +345,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-aspitante-alcalde-del-prm.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Aspirante a alcalde por el PRM Lodwin Cornielle intensifica consultas en barrios de Barahona",
-    "summary": "El aspirante a la alcaldía de Barahona por el PRM, Lodwin Narciso Cornielle, conocido como \"Nachito\", intensificó su agenda de encuentros y consultas ciudadanas en distintos sectores del municipio, según Diario Digital Barahona. Cornielle afirmó que la gestión municipal requiere escucha activa y que \"la política que se aleja de la gente pierde su razón de ser\". La iniciativa busca integrar inquietudes y propuestas de los munícipes en su proyecto de gobierno local, y las consultas continuarán en las próximas semanas.",
-    "slug": "2026-12-15-aspirante-a-alcalde-por-el-prm-lodwin-cornielle-intensifica-consultas"
+    "lastViolations": []
   },
   {
     "id": "2026-12-15-7ec3ab07",
@@ -292,8 +454,8 @@
     "publishedAt": "2026-12-15T19:17:42.000Z",
     "updatedAt": "2026-12-16T03:37:42.723Z",
     "category": "Salud",
-    "status": "pending",
-    "attempts": 2,
+    "status": "gave_up",
+    "attempts": 3,
     "sensitive": false,
     "place": "Barahona",
     "sources": [
