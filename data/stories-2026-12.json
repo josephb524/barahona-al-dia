@@ -1,6 +1,317 @@
 [
   {
+    "id": "2026-12-15-7ec3ab07",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T23:53:12.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Política",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Aquiles Ledezma dejará su curul como diputado por Barahona",
+        "url": "https://lalupadelsur.com/2026/12/15/aquiles-ledezma-dejara-curul-diputado-barahona/",
+        "publishedAt": "2026-12-15T23:53:12.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "¿QUÉ PASÓ AHÍ? Diputado Aquiles Ledesma anuncia que se retira de sus funciones",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/que-paso-ahi-diputado-aquiles-ledesma.html",
+        "publishedAt": "2026-12-16T03:02:24.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVj1784zadAsVDLy9Ns0pu0iZrJXVPHLNprJc7ni1xn2GWeIcHQVQ19rfi7zDadL1tLpY0MzweRfmZTGWYQcX6PWsb2JHpA260agFAIGcOdzh5suM8Y9bkQn8QydMpgJF0HR2wiLTEUtQVFfiBq09-vauuTMjZ6tRdGi-sEBV7G3cA8zaH5CXT_Glm4Co/s1200/Diputado-Aquiles-Ledesma-768x456.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/que-paso-ahi-diputado-aquiles-ledesma.html"
+    },
+    "headline": "Diputado Aquiles Ledesma anuncia que deja su curul por Barahona",
+    "summary": "El diputado por Barahona Aquiles Ledesma informó este martes en la Cámara de Diputados que se retira de sus funciones legislativas, según La Lupa del Sur y Diario Digital Barahona. Ledesma dijo que seguirá como militante del PRM y que decidirá junto a su familia sus próximos pasos en la política. La Lupa del Sur indica que aún no se ha confirmado que haya depositado formalmente su renuncia.",
+    "slug": "2026-12-15-diputado-aquiles-ledesma-anuncia-que-deja-su-curul-por-barahona"
+  },
+  {
+    "id": "2026-12-15-82d5f982",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T21:06:00.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Salud",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "",
+        "url": "https://www.diariolibre.com/actualidad/salud/2026/12/15/bioanalistas-del-hospital-jaime-sanchez-exigen-mas-personal/3750677",
+        "publishedAt": "2026-12-15T21:06:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/16/bioanalistas-del-hospital-jaime-sanchez-exigen-mas-personal-827ea638-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/salud/2026/12/15/bioanalistas-del-hospital-jaime-sanchez-exigen-mas-personal/3750677"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy",
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-15-d4384943",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T21:05:15.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Política",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "PRESIDENTE LUÍS ABINADER estará este miercoles en Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/presidente-luis-abinader-estara-este.html",
+        "publishedAt": "2026-12-15T21:05:15.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjqz6r0Rqkst1oxHTR419JgRl2LoDti4gG9RPAEYX5ISLSEk7RlgKK_eWu4Ra98ygNhr6GzEVKC_kyba2hFbPXSaeORwmzN2vlPQLTIQgY0n-A0y-yRCv4ZA-zROZYBYKnnalCyiNWyt-1Uvt7ll6qWavTb5sHLqYAjYnPy8ZjRkLkw1-s6Dgkz2foOM/s1200/IMG_8601.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/presidente-luis-abinader-estara-este.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "PRM invita a almuerzo navideño con el presidente Abinader en Barahona",
+    "summary": "La Dirección Provincial del PRM en Barahona invitó a su dirigencia al Almuerzo Navideño Presidencial, encabezado por el presidente Luis Rodolfo Abinader Corona. El evento será el próximo miércoles a las 10:00 de la mañana en el Salón de Actos de la UASD Recinto Barahona, según Diario Digital Barahona. La invitación está firmada por Edgar Augusto Féliz Arbona y Mictor Fernández de la Cruz.",
+    "slug": "2026-12-15-prm-invita-a-almuerzo-navideno-con-el-presidente-abinader-en-barahona"
+  },
+  {
+    "id": "2026-12-15-121a2800",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T19:17:42.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Salud",
+    "status": "pending",
+    "attempts": 1,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "CDN",
+        "title": "Bioanalistas paralizan labores por 24 horas en demanda de mejoras laborales en Barahona",
+        "url": "https://cdn.com.do/nacionales/bioanalistas-paralizan-labores-por-24-horas-en-barahona/",
+        "publishedAt": "2026-12-15T19:17:42.000Z",
+        "feedId": "cdn",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-15-f77ae523",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T15:54:50.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Fundación",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "CONSORCIO AZUCARERO CENTRAL proyecta superar las 800 mil toneladas de caña y alcanzar un 80 % de mecanización en la zafra 2026-2027",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/consorcio-azucarero-central-proyecta.html",
+        "publishedAt": "2026-12-15T15:54:50.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8jfLYQK6xGWOFw7IyM75pdgHoPERiDbCKbqLLJxPy3YyuS-uDd5GgBijgYgPOgTsSPKYYEgqOVXWnGKC3IkgMDnWf5AlMAs5zHHP6aW5okcSodGmPCrlXyzDV6fFFiCVe4Rt_-edw9yQgOvPw4b9INECV7C8kxkpqyGZCBUmCmgmUCXXk3Nai3OlQqjI/s1200/1952780.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/consorcio-azucarero-central-proyecta.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Ingenio Barahona proyecta superar 800 mil toneladas de caña y 80 % de mecanización en zafra 2026-2027",
+    "summary": "El Consorcio Azucarero Central (CAC), operador del Ingenio Barahona, informó el inicio de la zafra 2026-2027, en la que espera cosechar más de 800 mil toneladas métricas de caña, cerca de un 7 % más que la temporada previa, y llegar por primera vez a un 80 % de corte mecanizado, según Diario Digital Barahona. La empresa prevé una inversión superior a los US$4.5 millones para modernización. En la zafra 2025-2026 reportó 748,000 toneladas métricas de caña y 81,124 toneladas de azúcar crema.",
+    "slug": "2026-12-15-ingenio-barahona-proyecta-superar-800-mil-toneladas-de-cana-y-80-de"
+  },
+  {
+    "id": "2026-12-15-3103924d",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T15:03:51.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALEXANDRA CASTRO JIMÉNEZ es nuevamente reconocida por Seguros Reservas por su esfuerzo y lealtad hacia esa entidad aseguradora",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alaexandra-castro-jimenez-es-nuevamente.html",
+        "publishedAt": "2026-12-15T15:03:51.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhjDdhXTNOupkXa8CWwFUyqgv2plnLbIKRVG5B_A127Jo8uwMlqUFRII_UT2N0dcY7Qgx7RiZoxBl-yc5PRfuCJr0wijKnjwIPGLw-sdicsPnsK3wwK8TSjdslhJJ-mpM9aO1ZG7JYjAbyTHkRqudLypKqFgLIwIsv2h1lCIsuO4IVSFeZkT3Z_2mdeiw/s1200/IMG_8560.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alaexandra-castro-jimenez-es-nuevamente.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Seguros Reservas reconoce a Alexandra Castro Jiménez por más de 20 años de trayectoria",
+    "summary": "Según Diario Digital Barahona, la empresa Seguros Reservas distinguió a la ejecutiva barahonera Alexandra Virginia Castro Jiménez por más de dos décadas de labor en la entidad aseguradora. El reconocimiento se entregó en la gala anual de la institución. Castro Jiménez agradeció el respaldo recibido y dedicó el logro a su familia, su equipo y sus clientes.",
+    "slug": "2026-12-15-seguros-reservas-reconoce-a-alexandra-castro-jimenez-por-mas-de-20"
+  },
+  {
+    "id": "2026-12-15-55fc7bd3",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T14:20:31.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Cabral",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "RAFAEL MATOS FÉLIZ: Nuestras Glorias: Robert Omar Alcántara Matos.",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-matos-feliz-nuestras-glorias_01560730052.html",
+        "publishedAt": "2026-12-15T14:20:31.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY9vCuX0xA0fwg7qo1rEA5IMrTbOFLHGCVVq3vYQLT1MRYPE31_EfWJlRpqYntFcoBcncLhn6wselcxzTcYC1Ok2QKJRl4_O1DgaCgn0G580UrfIYgxmOTQJMhuIkdev_xZQGZ-U9n4DWLsSTXVWQOaJd_4313D4fCKlvCjE4wgZ5a9UPnOi4_PuD28cU/s1200/deporte.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-matos-feliz-nuestras-glorias_01560730052.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Robert Omar Alcántara Matos: trayectoria deportiva en Cabral y Barahona",
+    "summary": "Robert Omar Alcántara Matos nació en Cabral, Barahona, el 23 de agosto de 1967. Según Diario Digital Barahona, se formó en baloncesto y béisbol, fue prospecto en la Academia de los Yanquees de New York y en la escuela deportiva de los Blue Jays de Toronto, y una lesión de rodilla lo apartó del béisbol. En 2004 recibió el Polideportivo de Cabral y en septiembre fue nombrado técnico de baloncesto por el Ministerio de Deporte.",
+    "slug": "2026-12-15-robert-omar-alcantara-matos-trayectoria-deportiva-en-cabral-y-barahona"
+  },
+  {
+    "id": "2026-12-15-b88add5b",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T14:10:53.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALCALDÍA DE BARAHONA agasaja a sus obreros con tradicional cena navideña y entrega de regalos",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-barahona-agasaja-sus.html",
+        "publishedAt": "2026-12-15T14:10:53.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiL0fRWLa6_nK26Mc5YoDZE3eRv9N5JU14Q9BVs9HHCzU17g1hD_qw8Mx-i8yL8UXCuU7D4kZizHDt_HSeMVlKwvJO24WjQYOXuG1vmF9jdC20ToesmXxrSV8Il2MEhaI3K9ZABvs3JbXfIPw_C1cih0K5YG5lqs4jTRCJ6vwyfkw-39y8Xk15rUvXtEqs/s1200/IMG_8554.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-barahona-agasaja-sus.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Alcaldía de Barahona celebra cena navideña para sus obreros y entrega regalos",
+    "summary": "La Alcaldía Municipal de Barahona celebró su tradicional cena navideña dedicada a los obreros del cabildo, según Diario Digital Barahona. Durante la actividad hubo banquete, música, baile y rifa y entrega de múltiples regalos. El personal administrativo sirvió los alimentos a los obreros, y el alcalde municipal destacó el aporte de los trabajadores al ornato y bienestar de la ciudad.",
+    "slug": "2026-12-15-alcaldia-de-barahona-celebra-cena-navidena-para-sus-obreros-y-entrega"
+  },
+  {
+    "id": "2026-12-15-e89e5493",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T13:47:56.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Palo Alto",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "PALO ALTO BAR RESTAURANTE anuncia su gran inauguración en la carretera Azua–Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/palo-alto-bar-restaurante-anuncia-su.html",
+        "publishedAt": "2026-12-15T13:47:56.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgURxBj5D3ohpC28Q8cCHfswlxbzgplxfNSIuZthbY9CsXsgRmz7QP9tWGrIBOwhWXsV9pYYo7uVogpCk_2EHvlazSh4bigce4U7j-0ZaiBnq-aqEKCbGfCQ8kL5aIxXNcPurc_EuHY-M5JbCoCZ9nTfwa51hfeU132g-ZvUG6JihN9mGV8-TiMexy3gTQ/s1200/inauguracion.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/palo-alto-bar-restaurante-anuncia-su.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Palo Alto Bar / Restaurante anuncia inauguración en la carretera Azua–Barahona",
+    "summary": "El establecimiento Palo Alto Bar / Restaurante celebrará su gran inauguración el sábado 19 de diciembre de 2026, a las 7:00 p. m., en las inmediaciones de la Bomba Ecco Palo Alto, en la carretera Azua–Barahona, según Diario Digital Barahona. La actividad contará con la artista invitada Kessia Cuevas y la conducción de Ana Polanco. Los organizadores anunciaron música, gastronomía, bebidas y un ambiente especial para residentes y visitantes.",
+    "slug": "2026-12-15-palo-alto-bar-restaurante-anuncia-inauguracion-en-la-carretera-azua"
+  },
+  {
+    "id": "2026-12-15-7c6f60e4",
+    "createdAt": "2026-12-16T03:37:42.723Z",
+    "publishedAt": "2026-12-15T12:22:55.000Z",
+    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "El Nuevo Diario",
+        "title": "Edgar Féliz dona sillas de ruedas al Hospital Jaime Mota de Barahona",
+        "url": "https://elnuevodiario.com.do/edgar-feliz-dona-sillas-de-ruedas-al-hospital-jaime-mota-de-barahona/",
+        "publishedAt": "2026-12-15T12:22:55.000Z",
+        "feedId": "elnuevodiario",
+        "mode": "tag"
+      }
+    ],
+    "image": {
+      "url": "https://nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Sillas-de-rueda.jpeg",
+      "outlet": "El Nuevo Diario",
+      "articleUrl": "https://elnuevodiario.com.do/edgar-feliz-dona-sillas-de-ruedas-al-hospital-jaime-mota-de-barahona/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Edgar Féliz dona sillas de ruedas al Hospital Jaime Mota de Barahona",
+    "summary": "El director general de la DASAC, Edgar Augusto Féliz Arbona, donó varias sillas de ruedas al Hospital Regional Universitario Jaime Mota, según El Nuevo Diario. La entrega respondió a una solicitud de las autoridades del centro, encabezadas por la directora Jenny Olivero y el administrador Darlin Cuevas. Según la dirección del hospital, los equipos se repartirán entre sus distintas áreas de atención, como Emergencia, Imágenes, Internamiento, Medicina Interna, Pediatría y Posquirúrgica.",
+    "slug": "2026-12-15-edgar-feliz-dona-sillas-de-ruedas-al-hospital-jaime-mota-de-barahona"
+  },
+  {
     "id": "2026-12-14-ce95d35c",
+    "slug": "2026-12-14-denuncian-hackeo-de-cuenta-de-mensajeria-y-suplantacion-de-identidad",
     "createdAt": "2026-12-15T07:54:48.801Z",
     "publishedAt": "2026-12-15T02:58:42.000Z",
     "updatedAt": "2026-12-15T07:54:48.801Z",
@@ -9,6 +320,8 @@
     "attempts": 0,
     "sensitive": true,
     "place": "Barahona",
+    "headline": "Denuncian hackeo de cuenta de mensajería y suplantación de identidad en Barahona",
+    "summary": "El presidente municipal de la Asociación Dominicana de Profesores en el municipio Barahona denunció que desconocidos intervinieron su cuenta de mensajería y usaron su identidad para pedir dinero, según La Lupa del Sur. Los responsables imitaron su voz con inteligencia artificial y una persona depositó RD$17,500. El dirigente anunció que acudirá a la Policía Nacional para presentar la denuncia.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -25,10 +338,7 @@
       "articleUrl": "https://lalupadelsur.com/2026/12/14/miguel-angel-feliz-hackeo-whatsapp-barahona/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Denuncian hackeo de cuenta de mensajería y suplantación de identidad en Barahona",
-    "summary": "El presidente municipal de la Asociación Dominicana de Profesores en el municipio Barahona denunció que desconocidos intervinieron su cuenta de mensajería y usaron su identidad para pedir dinero, según La Lupa del Sur. Los responsables imitaron su voz con inteligencia artificial y una persona depositó RD$17,500. El dirigente anunció que acudirá a la Policía Nacional para presentar la denuncia.",
-    "slug": "2026-12-14-denuncian-hackeo-de-cuenta-de-mensajeria-y-suplantacion-de-identidad"
+    "lastViolations": []
   },
   {
     "id": "2026-12-14-1a64239c",
