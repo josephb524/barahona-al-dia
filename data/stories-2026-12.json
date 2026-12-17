@@ -1,6 +1,146 @@
 [
   {
+    "id": "2026-12-16-810667a5",
+    "createdAt": "2026-12-17T03:09:00.493Z",
+    "publishedAt": "2026-12-17T02:27:44.000Z",
+    "updatedAt": "2026-12-17T03:09:00.493Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "EN AMBIENTE FESTIVO: Consorcio Azucarero Central celebra su tradicional agasajo navideño a comunicadores en su club privado de Villa Central",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/en-ambiente-festivo-consorcio-azucarero.html",
+        "publishedAt": "2026-12-17T02:27:44.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1Uo3pG_NhSeOYItTH_V-HfEIxkz0p2MCaZCTwbQF9C5-qVbHH_t9EHvfE_zSOnqNOzqHjadGQ53nGhvQAhfpVGnhY-KnISdPqZhw4LlrHJX-1zHzSJEFkYHwosgyOSeDt6pDTtNBMD_phvekHiubHg6z6SD2EwJxgVkDTG_ox8NDLbppAgY73VSuMS0g/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/en-ambiente-festivo-consorcio-azucarero.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Consorcio Azucarero Central agasaja a comunicadores en Villa Central",
+    "summary": "El Consorcio Azucarero Central (CAC) celebró su tradicional agasajo navideño para periodistas, locutores, blogueros y opinadores de Barahona y la región Enriquillo en su club privado de Villa Central. El gerente administrativo José Antonio García Casillas encabezó la actividad y resaltó la labor informativa de la prensa, según Diario Digital Barahona. Asistieron los secretarios generales del SNTP, Paúl Meguis, y del CDP, Omayra Mañán. El encuentro incluyó un documental sobre la Fundación Central CAC, almuerzo, música, karaoke y entrega de canastas navideñas.",
+    "slug": "2026-12-16-consorcio-azucarero-central-agasaja-a-comunicadores-en-villa-central"
+  },
+  {
+    "id": "2026-12-16-c87ce2e3",
+    "createdAt": "2026-12-17T03:09:00.493Z",
+    "publishedAt": "2026-12-17T01:18:59.000Z",
+    "updatedAt": "2026-12-17T03:09:00.493Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Red de Directores de Escuelas y la Integración Provincial de Juntas de Vecinos reconocen a Edgar Féliz Arbona y su labor al frente de DASAC",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-red-de-directores-de-escuelas.html",
+        "publishedAt": "2026-12-17T01:18:59.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgj9q1Jjh8Eh7FwJGgurR2fahwaw6iXJel7EriY60Dv6RM6twjxSpM7a_ZhDvvFkjyf4SG6OhN3SFcyXc8I8LfBA10DukR8LbIBI-lqFr46dutwkVIL_20w0e9NU4hiAkuMDYls5bpewdkEdsu50l8-kUjfgjmdCUdTMfbNMWETjHNY6p0rWBsPxDNR2-k/s1200/ade01eb0-91d1-4a8c-8e15-539534b4d985.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-red-de-directores-de-escuelas.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Reconocen a Edgar Féliz Arbona por su labor al frente de DASAC en Barahona",
+    "summary": "La Integración Provincial de Juntas de Vecinos de Barahona (INTERPROJUVEBA) y la Red de Directores de Escuelas de Barahona entregaron reconocimientos a Edgar Augusto Féliz Arbona, director general de la Dirección de Asistencia Social y Alimentación Comunitaria (DASAC), según Diario Digital Barahona. Ambas entidades resaltaron su trabajo con las familias en situación de vulnerabilidad y su contribución al desarrollo de la provincia. Féliz Arbona agradeció las distinciones y reafirmó su compromiso de acercar los programas de asistencia social a las familias dominicanas.",
+    "slug": "2026-12-16-reconocen-a-edgar-feliz-arbona-por-su-labor-al-frente-de-dasac-en"
+  },
+  {
+    "id": "2026-12-16-f0297a32",
+    "createdAt": "2026-12-17T03:09:00.493Z",
+    "publishedAt": "2026-12-17T00:59:46.000Z",
+    "updatedAt": "2026-12-17T03:09:00.493Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALCALDÍA DE VILLA CENTRAL inicia pago de Regalía Pascual a más de 200 empleados con fondos propios",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-villa-central-inicia-pago.html",
+        "publishedAt": "2026-12-17T00:59:46.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQ0BCozIZkY8BqM5-_m6d8XIUiVPr5znjy85uHgFmBtnJ9irdSqc014PynjL3mqYnITq3YyfWs3SrA2W6I9buKWLmHbnsm09729xZyN9t-Y9gHpjDgIZNydK076FL_tXUWInMJGRzg3mAUfSNFq_rtof7iqQvZKAbmHqxDTRdeIXTjJI2O6iunJ86j6wE/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-villa-central-inicia-pago.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Alcaldía de Villa Central paga Regalía Pascual a más de 200 empleados",
+    "summary": "La Alcaldía de Villa Central comenzó este miércoles a desembolsar la Regalía Pascual a más de 200 servidores del cabildo, según informó la institución. El monto supera los RD$1.3 millones y se cubrió con fondos propios del ayuntamiento, indicó la Alcaldía. En la actividad participaron el alcalde Hamilton Nin (Pichón) y la tesorera municipal Cicelis Sepúlveda.",
+    "slug": "2026-12-16-alcaldia-de-villa-central-paga-regalia-pascual-a-mas-de-200-empleados"
+  },
+  {
+    "id": "2026-12-16-acf72b9a",
+    "createdAt": "2026-12-17T03:09:00.493Z",
+    "publishedAt": "2026-12-16T23:23:17.000Z",
+    "updatedAt": "2026-12-17T03:09:00.493Z",
+    "category": "Gobierno y obras",
+    "status": "pending",
+    "attempts": 1,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "CDN",
+        "title": "Abinader inaugura CAIPI en Barahona con capacidad para atender a 250 niños",
+        "url": "https://cdn.com.do/nacionales/regionales/abinader-inaugura-caipi-en-barahona-para-250-ninos/",
+        "publishedAt": "2026-12-16T23:23:17.000Z",
+        "feedId": "cdn",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-16-dfafdf6d",
+    "createdAt": "2026-12-17T03:09:00.493Z",
+    "publishedAt": "2026-12-16T22:48:33.000Z",
+    "updatedAt": "2026-12-17T03:09:00.493Z",
+    "category": "Política",
+    "status": "pending",
+    "attempts": 1,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "CDN",
+        "title": "Abinader afirma que el Sur avanza hacia una nueva etapa de desarrollo",
+        "url": "https://cdn.com.do/nacionales/regionales/abinader-afirma-que-el-sur-avanza-hacia-el-desarrollo/",
+        "publishedAt": "2026-12-16T22:48:33.000Z",
+        "feedId": "cdn",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
     "id": "2026-12-16-cad73eb2",
+    "slug": "2026-12-16-indesur-destaca-impacto-de-extension-del-itla-y-estancia-infantil",
     "createdAt": "2026-12-16T22:44:34.814Z",
     "publishedAt": "2026-12-16T22:32:01.000Z",
     "updatedAt": "2026-12-16T22:44:34.814Z",
@@ -9,6 +149,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Indesur destaca impacto de extensión del ITLA y Estancia Infantil Camboya en Barahona",
+    "summary": "El director ejecutivo de Indesur, Noel Octavio Suberví Nin, resaltó el impacto social y económico de la nueva extensión del ITLA y la Estancia Infantil Camboya, inauguradas en Barahona en una jornada encabezada por el presidente Luis Abinader. Según Indesur, el ITLA permitirá a jóvenes capacitarse en áreas tecnológicas sin emigrar, mientras que la estancia brindará cuidado y estimulación temprana a hijos de padres trabajadores.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +167,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/tavito-subervi-destaca-impacto-de.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Indesur destaca impacto de extensión del ITLA y Estancia Infantil Camboya en Barahona",
-    "summary": "El director ejecutivo de Indesur, Noel Octavio Suberví Nin, resaltó el impacto social y económico de la nueva extensión del ITLA y la Estancia Infantil Camboya, inauguradas en Barahona en una jornada encabezada por el presidente Luis Abinader. Según Indesur, el ITLA permitirá a jóvenes capacitarse en áreas tecnológicas sin emigrar, mientras que la estancia brindará cuidado y estimulación temprana a hijos de padres trabajadores.",
-    "slug": "2026-12-16-indesur-destaca-impacto-de-extension-del-itla-y-estancia-infantil"
+    "lastViolations": []
   },
   {
     "id": "2026-12-16-d3315bc6",
+    "slug": "2026-12-16-abinader-inaugura-extension-del-itla-en-barahona-con-6-000-becas",
     "createdAt": "2026-12-16T22:44:34.814Z",
     "publishedAt": "2026-12-16T19:58:03.000Z",
     "updatedAt": "2026-12-16T22:44:34.814Z",
@@ -40,6 +180,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Vicente Noble",
+    "headline": "Abinader inaugura extensión del ITLA en Barahona con 6,000 becas",
+    "summary": "El presidente Luis Abinader inauguró este miércoles una extensión del Instituto Tecnológico de las Américas (ITLA) en Barahona, que recibirá a 1,350 estudiantes y ofrecerá 6,000 becas para más de 100 programas tecnológicos, según La Lupa del Sur y Diario Digital Barahona. La oferta incluye modalidades presencial, semipresencial y virtual, y beneficiará a jóvenes de Santa Cruz de Barahona y comunidades como Vicente Noble, Cabral, Enriquillo, Paraíso, Polo, La Ciénaga, Fundación, Jaquimeyes y Las Salinas. El rector del ITLA, Jimmy Rosario Bernard, indicó que las becas se solicitan en la página web de la institución.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -58,16 +200,13 @@
         "mode": "local"
       }
     ],
-    "needsResummary": false,
-    "lastViolations": [],
     "image": {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPKOj5CuB1zeAeX6RoICnsfmUdYnNQ-LOks0BsVM9IqZuwPayvRiLxqu7D-dtwnqnZGANNkmvU4jrM9rSDtcIjPHoQMYT5xR7UHSl9cH79pGNVOkvNjRgDqoNDocILVqajpZkb0qNAnts7sz6aB9cFfmQfk0K0W-iNXNh6WQdIoZeM6SWaMerhyphenhyphen6NODNE/s1200/itla%20barahona%20af7629ac-9186-4b96-a0a2-3e994fa5e7d1.webp",
       "outlet": "Diario Digital Barahona",
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/presidente-abinader-inaugura-extension.html"
     },
-    "headline": "Abinader inaugura extensión del ITLA en Barahona con 6,000 becas",
-    "summary": "El presidente Luis Abinader inauguró este miércoles una extensión del Instituto Tecnológico de las Américas (ITLA) en Barahona, que recibirá a 1,350 estudiantes y ofrecerá 6,000 becas para más de 100 programas tecnológicos, según La Lupa del Sur y Diario Digital Barahona. La oferta incluye modalidades presencial, semipresencial y virtual, y beneficiará a jóvenes de Santa Cruz de Barahona y comunidades como Vicente Noble, Cabral, Enriquillo, Paraíso, Polo, La Ciénaga, Fundación, Jaquimeyes y Las Salinas. El rector del ITLA, Jimmy Rosario Bernard, indicó que las becas se solicitan en la página web de la institución.",
-    "slug": "2026-12-16-abinader-inaugura-extension-del-itla-en-barahona-con-6-000-becas"
+    "needsResummary": false,
+    "lastViolations": []
   },
   {
     "id": "2026-12-16-33a45735",
@@ -251,7 +390,7 @@
     "slug": "2026-12-16-tribunal-varia-medida-de-coercion-a-imputados-por-faltante-millonario",
     "createdAt": "2026-12-16T15:15:04.756Z",
     "publishedAt": "2026-12-16T10:36:00.000Z",
-    "updatedAt": "2026-12-16T22:44:34.814Z",
+    "updatedAt": "2026-12-17T03:09:00.493Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
@@ -275,6 +414,14 @@
         "publishedAt": "2026-12-16T20:06:31.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
+      },
+      {
+        "outlet": "Diario Libre",
+        "title": "Auditoría forense destapa desfalco Banco de Reservas en Barahona",
+        "url": "https://www.diariolibre.com/actualidad/justicia/2026/12/16/auditoria-forense-destapa-desfalco-banco-de-reservas-en-barahona/3751568",
+        "publishedAt": "2026-12-16T16:31:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
       }
     ],
     "image": {
@@ -422,7 +569,7 @@
     "slug": "2026-12-15-prm-invita-a-almuerzo-navideno-con-el-presidente-abinader-en-barahona",
     "createdAt": "2026-12-16T03:37:42.723Z",
     "publishedAt": "2026-12-15T21:05:15.000Z",
-    "updatedAt": "2026-12-16T03:37:42.723Z",
+    "updatedAt": "2026-12-17T03:09:00.493Z",
     "category": "Política",
     "status": "summarized",
     "attempts": 0,
@@ -436,6 +583,14 @@
         "title": "PRESIDENTE LUÍS ABINADER estará este miercoles en Barahona",
         "url": "https://diariodigitalbarahona.blogspot.com/2026/12/presidente-luis-abinader-estara-este.html",
         "publishedAt": "2026-12-15T21:05:15.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "El PRM lleva la alegría de la Navidad y el espíritu de unidad a la dirigencia de la Región Sur",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/el-prm-lleva-la-alegria-de-la-navidad-y.html",
+        "publishedAt": "2026-12-16T23:37:35.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
       }
