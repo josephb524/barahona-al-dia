@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-17-1a87bd54",
+    "createdAt": "2026-12-17T16:51:14.605Z",
+    "publishedAt": "2026-12-17T10:41:23.000Z",
+    "updatedAt": "2026-12-17T16:51:14.605Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Padre Ángel Cuevas llama a celebrar Navidad en familia",
+        "url": "https://lalupadelsur.com/2026/12/17/padre-angel-cuevas-celebrar-navidad-en-familia/",
+        "publishedAt": "2026-12-17T10:41:23.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Padre Ángel Cuevas pide celebrar la Navidad en familia y con moderación",
+    "summary": "El sacerdote Ángel Manuel Cuevas Rosario, párroco de la Catedral Nuestra Señora del Rosario, exhortó a los dominicanos a vivir la Navidad en familia y sin excesos, según La Lupa del Sur. El también director de Radio Enriquillo reconoció las dificultades económicas de 2026 y deseó que 2027 traiga mejores condiciones para los hogares dominicanos.",
+    "slug": "2026-12-17-padre-angel-cuevas-pide-celebrar-la-navidad-en-familia-y-con"
+  },
+  {
     "id": "2026-12-16-810667a5",
     "slug": "2026-12-16-consorcio-azucarero-central-agasaja-a-comunicadores-en-villa-central",
     "createdAt": "2026-12-17T03:09:00.493Z",
@@ -35,7 +61,7 @@
     "slug": "2026-12-16-reconocen-a-edgar-feliz-arbona-por-su-labor-al-frente-de-dasac-en",
     "createdAt": "2026-12-17T03:09:00.493Z",
     "publishedAt": "2026-12-17T01:18:59.000Z",
-    "updatedAt": "2026-12-17T03:09:00.493Z",
+    "updatedAt": "2026-12-17T16:51:14.605Z",
     "category": "Comunidad",
     "status": "summarized",
     "attempts": 0,
@@ -49,6 +75,14 @@
         "title": "BARAHONA: Red de Directores de Escuelas y la Integración Provincial de Juntas de Vecinos reconocen a Edgar Féliz Arbona y su labor al frente de DASAC",
         "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-red-de-directores-de-escuelas.html",
         "publishedAt": "2026-12-17T01:18:59.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "RUBEN FIGUEREO: Hay que ser agradecidos.",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/ruben-figuereo-hay-que-ser-agradecidos.html",
+        "publishedAt": "2026-12-17T14:04:56.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
       }
@@ -98,8 +132,8 @@
     "publishedAt": "2026-12-16T23:23:17.000Z",
     "updatedAt": "2026-12-17T03:09:00.493Z",
     "category": "Gobierno y obras",
-    "status": "pending",
-    "attempts": 2,
+    "status": "gave_up",
+    "attempts": 3,
     "sensitive": false,
     "place": "Barahona",
     "sources": [
@@ -121,8 +155,8 @@
     "publishedAt": "2026-12-16T22:48:33.000Z",
     "updatedAt": "2026-12-17T03:09:00.493Z",
     "category": "Política",
-    "status": "pending",
-    "attempts": 2,
+    "status": "gave_up",
+    "attempts": 3,
     "sensitive": false,
     "place": "Barahona",
     "sources": [
@@ -390,7 +424,7 @@
     "slug": "2026-12-16-tribunal-varia-medida-de-coercion-a-imputados-por-faltante-millonario",
     "createdAt": "2026-12-16T15:15:04.756Z",
     "publishedAt": "2026-12-16T10:36:00.000Z",
-    "updatedAt": "2026-12-17T03:09:00.493Z",
+    "updatedAt": "2026-12-17T16:51:14.605Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
@@ -422,6 +456,14 @@
         "publishedAt": "2026-12-16T16:31:00.000Z",
         "feedId": "diariolibre",
         "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA; Abogado Lino Gómez ogra variación medida coerción para Deurys Florián implicado caso Banreservas",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-abogado-lino-gomez-ogra.html",
+        "publishedAt": "2026-12-17T14:37:21.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
       }
     ],
     "image": {
