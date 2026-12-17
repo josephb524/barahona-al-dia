@@ -1,6 +1,100 @@
 [
   {
+    "id": "2026-12-17-d5a28b73",
+    "createdAt": "2026-12-17T21:03:32.004Z",
+    "publishedAt": "2026-12-17T21:01:12.000Z",
+    "updatedAt": "2026-12-17T21:03:32.004Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "AUTORIDAD PORTUARIA anuncia que el crucero más grandes del mundo llegó a Cabo Rojo con casi 7 mil pasajeros",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/autoridad-portuaria-anuncia-que-el.html",
+        "publishedAt": "2026-12-17T21:01:12.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg55KOImDdGE4z1JaqQn0l2_jKR8ygjyAqqBscK6WvZhQ1rCg2vQ3ErY1zan1sygPB_LYkjWQLOI4QC6owpRJkWnM0P1HEHEs2pgyJ797oqhhlhPLqal_dlRK8lJzOO4ogyRaOmDA1xLq3qXaLNQsr1b-Rf26-C0Yl2-R41XpY_pwCvqLFLd1MHrlWfyEE/s1200/WhatsApp-Image-2026-12-17-at-3.50.02-PM-768x573.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/autoridad-portuaria-anuncia-que-el.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Legend of the Seas llega a Cabo Rojo con casi 7,000 pasajeros, según APORDOM",
+    "summary": "La Autoridad Portuaria Dominicana (APORDOM) informó que el Legend of the Seas, de Royal Caribbean, arribó este jueves al puerto de Cabo Rojo con 6,999 pasajeros a bordo. Según APORDOM, la embarcación tiene aproximadamente 365 metros de longitud y pertenece a la clase Icon. El arribo coincide con el 56 aniversario de la institución.",
+    "slug": "2026-12-17-legend-of-the-seas-llega-a-cabo-rojo-con-casi-7-000-pasajeros-segun"
+  },
+  {
+    "id": "2026-12-17-7c75a5c4",
+    "createdAt": "2026-12-17T21:03:32.004Z",
+    "publishedAt": "2026-12-17T20:56:15.000Z",
+    "updatedAt": "2026-12-17T21:03:32.004Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "TRES EXEMPLEADOS DE BANRESERVAS irán a juicio por presunto desfalco de RD$29 millones en Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/tres-exempleados-de-banreservas-iran.html",
+        "publishedAt": "2026-12-17T20:56:15.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFGai6KHhP-KaxMLMtLuwgpbmxl4JQSfAVYy2ZEiJJbC-eZucTFyv4juTGxhRJEDFiipTNMZy665nDDIUJxFYDvnaleB04PipRBBoGvduESE9w0tr7WNsaQ1x6G4w3cY9oPWahSPyJmEX7m5Mu01ooXAXZHRyx-YoaWOtnn4a9OJfYJ0QQh6-p4eirE5c/s1200/RESERVAS.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/tres-exempleados-de-banreservas-iran.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Tribunal abre juicio a tres exempleados bancarios por presunto desfalco en Barahona",
+    "summary": "El Juzgado de la Instrucción del Distrito Judicial de Barahona dispuso la apertura a juicio contra tres exempleados de una entidad bancaria por un presunto faltante de RD$29 millones, según Diario Digital Barahona. El tribunal varió la prisión preventiva por garantía económica y presentación periódica, y excluyó la acusación por lavado de activos, por lo que los imputados responderán por robo agravado. El procurador fiscal de Barahona, Wellington Matos Espinal, dijo que esperará la resolución completa para coordinar con el banco, querellante y actor civil.",
+    "slug": "2026-12-17-tribunal-abre-juicio-a-tres-exempleados-bancarios-por-presunto"
+  },
+  {
+    "id": "2026-12-17-8a376197",
+    "createdAt": "2026-12-17T21:03:32.004Z",
+    "publishedAt": "2026-12-17T19:48:05.000Z",
+    "updatedAt": "2026-12-17T21:03:32.004Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Imponen medidas de coerción a director del Centro Cultural María Montez por denuncias de presunto acoso",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-imponen-medidas-de-coercion.html",
+        "publishedAt": "2026-12-17T19:48:05.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXhvyz4CqWLiQwemyhdfRWeug8I5NKTyLjmpvwUpoP6kHJhybjrt2BqR7WvQi-ErsrupPfv2tZsfnRfJ_20JbbhXSDtJEjIZiK7fuWJOAI1o5RA3qG2HUw7CyEWQEJQ0xikdQRKuoYnolI1FiCPk0TVEGcEhyphenhyphenQv9C-TGuwsa2kJNibKR_KLUyFK9y5vcc/s1200/IMG_8782.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-imponen-medidas-de-coercion.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy",
+      "sensitive"
+    ]
+  },
+  {
     "id": "2026-12-17-1a87bd54",
+    "slug": "2026-12-17-padre-angel-cuevas-pide-celebrar-la-navidad-en-familia-y-con",
     "createdAt": "2026-12-17T16:51:14.605Z",
     "publishedAt": "2026-12-17T10:41:23.000Z",
     "updatedAt": "2026-12-17T16:51:14.605Z",
@@ -9,6 +103,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Padre Ángel Cuevas pide celebrar la Navidad en familia y con moderación",
+    "summary": "El sacerdote Ángel Manuel Cuevas Rosario, párroco de la Catedral Nuestra Señora del Rosario, exhortó a los dominicanos a vivir la Navidad en familia y sin excesos, según La Lupa del Sur. El también director de Radio Enriquillo reconoció las dificultades económicas de 2026 y deseó que 2027 traiga mejores condiciones para los hogares dominicanos.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -20,10 +116,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Padre Ángel Cuevas pide celebrar la Navidad en familia y con moderación",
-    "summary": "El sacerdote Ángel Manuel Cuevas Rosario, párroco de la Catedral Nuestra Señora del Rosario, exhortó a los dominicanos a vivir la Navidad en familia y sin excesos, según La Lupa del Sur. El también director de Radio Enriquillo reconoció las dificultades económicas de 2026 y deseó que 2027 traiga mejores condiciones para los hogares dominicanos.",
-    "slug": "2026-12-17-padre-angel-cuevas-pide-celebrar-la-navidad-en-familia-y-con"
+    "lastViolations": []
   },
   {
     "id": "2026-12-16-810667a5",
