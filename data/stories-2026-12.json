@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-17-948ef924",
+    "slug": "2026-12-17-a-media-manana-reafirma-compromiso-con-periodismo-etico-y-solucion-de",
     "createdAt": "2026-12-18T05:48:57.013Z",
     "publishedAt": "2026-12-18T01:01:23.000Z",
     "updatedAt": "2026-12-18T05:48:57.013Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "A Media Mañana reafirma compromiso con periodismo ético y solución de problemas comunitarios",
+    "summary": "Los integrantes del programa A Media Mañana ratificaron su compromiso de mantener una línea editorial de periodismo serio, ético y responsable, orientada a informar, educar y contribuir a resolver problemas de Barahona y del país. Durante un almuerzo de confraternidad por Navidad y cierre de año, coincidieron en consolidar el espacio como referente comunicacional y puente entre comunidades y autoridades. También exhortaron a las familias a compartir las festividades en tranquilidad y evitar excesos.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +28,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/a-media-manana-reafirma-compromiso-con.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "A Media Mañana reafirma compromiso con periodismo ético y solución de problemas comunitarios",
-    "summary": "Los integrantes del programa A Media Mañana ratificaron su compromiso de mantener una línea editorial de periodismo serio, ético y responsable, orientada a informar, educar y contribuir a resolver problemas de Barahona y del país. Durante un almuerzo de confraternidad por Navidad y cierre de año, coincidieron en consolidar el espacio como referente comunicacional y puente entre comunidades y autoridades. También exhortaron a las familias a compartir las festividades en tranquilidad y evitar excesos.",
-    "slug": "2026-12-17-a-media-manana-reafirma-compromiso-con-periodismo-etico-y-solucion-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-17-2e4f8553",
