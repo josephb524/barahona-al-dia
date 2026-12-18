@@ -1,5 +1,83 @@
 [
   {
+    "id": "2026-12-18-2b1e0f17",
+    "createdAt": "2026-12-18T17:49:54.481Z",
+    "publishedAt": "2026-12-18T13:42:46.000Z",
+    "updatedAt": "2026-12-18T17:49:54.481Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*P.N. y M.P., ocupan siete motocicletas durante allanamiento en una vivienda del sector Camboya, en Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/pn-y-mp-ocupan-siete-motocicletas.html",
+        "publishedAt": "2026-12-18T13:42:46.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVKX0BxJv49COoKEyUVNVpskQpfLr7eMCiUMjfw1t1Q3SqkqmnEXOvQqplvFFwbK-Evd_vKjeplhUzQfhT0LJCBFBkvBcJbPRWP1ldoU4e6kLZ1mr8sjy93Czu74LhBGQiaSN_eeFlU2K4Xjfvy-UENRFfLaIFc8FCtYH2zCuH13TKdCqQN4Mf5koQuPE/s1200/e659d08a-a71d-47c6-9a7f-7b51bb06521f.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/pn-y-mp-ocupan-siete-motocicletas.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Ocupan siete motocicletas sin documentación durante allanamiento en Barahona",
+    "summary": "La Policía Nacional, junto al Ministerio Público, realizó un allanamiento en una vivienda de Barahona y ocupó siete motocicletas que carecían de documentación sobre su procedencia legal, según el informe policial. La orden judicial se ejecutó en la residencia de un individuo señalado como antisocial en la zona, quien no fue localizado. Las motocicletas quedaron bajo control de las autoridades para la investigación.",
+    "slug": "2026-12-18-ocupan-siete-motocicletas-sin-documentacion-durante-allanamiento-en"
+  },
+  {
+    "id": "2026-12-18-76dda039",
+    "createdAt": "2026-12-18T17:49:54.481Z",
+    "publishedAt": "2026-12-18T11:11:00.000Z",
+    "updatedAt": "2026-12-18T17:49:54.481Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Noticias SIN",
+        "title": "",
+        "url": "https://noticiassin.com/pais/justicia/2026/12/18/condenan-a-cinco-anos-a-mujer-por-agredir-a-su-expareja-en-barahona-2191480/",
+        "publishedAt": "2026-12-18T14:49:07.000Z",
+        "feedId": "noticiassin",
+        "mode": "tag"
+      },
+      {
+        "outlet": "N Digital",
+        "title": "",
+        "url": "https://n.com.do/2026/12/18/condenan-a-cinco-anos-de-prision-a-mujer-por-agredir-a-su-expareja-en-barahona/",
+        "publishedAt": "2026-12-18T14:50:25.000Z",
+        "feedId": "ndigital",
+        "mode": "tag"
+      },
+      {
+        "outlet": "Diario Libre",
+        "title": "",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/18/mujer-condenada-por-violencia-de-genero-en-barahona/3753379",
+        "publishedAt": "2026-12-18T11:11:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "copy",
+      "sensitive"
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/04/17/ex-empleado-penitenciario-condenado-por-estafa-21430551-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/18/mujer-condenada-por-violencia-de-genero-en-barahona/3753379"
+    }
+  },
+  {
     "id": "2026-12-17-948ef924",
     "slug": "2026-12-17-a-media-manana-reafirma-compromiso-con-periodismo-etico-y-solucion-de",
     "createdAt": "2026-12-18T05:48:57.013Z",
@@ -66,7 +144,7 @@
     "slug": "2026-12-17-policia-arresta-a-un-presunto-implicado-en-robo-de-rd-356-000-en",
     "createdAt": "2026-12-18T00:23:58.179Z",
     "publishedAt": "2026-12-17T21:55:00.000Z",
-    "updatedAt": "2026-12-18T05:48:57.013Z",
+    "updatedAt": "2026-12-18T17:49:54.481Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
@@ -90,6 +168,14 @@
         "publishedAt": "2026-12-17T21:55:00.000Z",
         "feedId": "diariolibre",
         "mode": "filter"
+      },
+      {
+        "outlet": "CDN",
+        "title": "Arrestan a hombre vinculado a robo de RD$356 mil en Barahona",
+        "url": "https://cdn.com.do/nacionales/regionales/arrestan-a-presunto-implicado-en-robo-de-rd356-mil-en-barahona/",
+        "publishedAt": "2026-12-18T16:20:44.000Z",
+        "feedId": "cdn",
+        "mode": "tag"
       }
     ],
     "image": {
@@ -105,14 +191,14 @@
     "slug": "2026-12-17-embajada-de-estados-unidos-y-el-sns-inauguran-clinica-modular-en",
     "createdAt": "2026-12-18T00:23:58.179Z",
     "publishedAt": "2026-12-17T21:28:16.000Z",
-    "updatedAt": "2026-12-18T00:23:58.179Z",
+    "updatedAt": "2026-12-18T17:49:54.481Z",
     "category": "Salud",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Cabral",
-    "headline": "Embajada de Estados Unidos y el SNS inauguran clínica modular en Cabral, Barahona",
-    "summary": "La Embajada de los Estados Unidos en la República Dominicana y el Servicio Nacional de Salud (SNS) inauguraron una Clínica Modular del Centro de Primer Nivel de Atención en el sector El Majagual, municipio de Cabral, según Diario Digital Barahona. El acto fue encabezado por la embajadora Leah Francis Campos, el director del SNS, Julio César Landrón de la Rosa, y el ministro de Salud Pública, Víctor Elías Atallah Lajam. La infraestructura cuenta con áreas para consultas de atención primaria, salud materna, trauma, odontología y farmacia.",
+    "headline": "EE. UU. dona clínica modular de US$1.4 millones al SNS en Cabral, Barahona",
+    "summary": "El Gobierno de Estados Unidos entregó al Servicio Nacional de Salud una clínica modular valorada en 1.4 millones de dólares en el sector El Majagual, municipio de Cabral, según Diario Libre. El Comando Sur aportó los 1.4 millones para siete módulos, mientras que el SNS se encargó de los terrenos y destinó 125,000 dólares a la base de hormigón. La embajadora Leah Francis Campos y el director del SNS, Julio César Landrón, encabezaron la entrega, en la que también participó el ministro de Salud Pública, Víctor Atallah.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -121,6 +207,14 @@
         "publishedAt": "2026-12-17T21:28:16.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
+      },
+      {
+        "outlet": "Diario Libre",
+        "title": "EE. UU. dona clínica modular de US$1.4 millones a Barahona",
+        "url": "https://www.diariolibre.com/actualidad/salud/2026/12/18/ee-uu-dona-clinica-modular-de-us14-millones-a-barahona/3753257",
+        "publishedAt": "2026-12-18T09:10:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
       }
     ],
     "image": {
