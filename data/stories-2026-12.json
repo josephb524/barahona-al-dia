@@ -1,6 +1,100 @@
 [
   {
+    "id": "2026-12-17-2e4f8553",
+    "createdAt": "2026-12-18T00:23:58.179Z",
+    "publishedAt": "2026-12-17T23:55:53.000Z",
+    "updatedAt": "2026-12-18T00:23:58.179Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Dirección Regional de Educación destaca avances del Nivel Secundario y reconoce labor de sus equipos durante el 2026",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-direccion-regional-de.html",
+        "publishedAt": "2026-12-17T23:55:53.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi625Bl9r46oJSkgf5LxCiGyTuJ98ta1sImuQeQlk-UNfM2KV_9Sj27l_QjyGcrFrdVBznSTp6s5QuDg_3FIVqtt2s9VHQSJ4xkHB1vnVIDeT0oGiDJ2zrs0fMDzjfK3brMNSCDQPm50PR2AALoP4rGSYNUFhBm-dgwCfOTh6GYPfIkbEd7Yo7Wr9DMiRA/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-direccion-regional-de.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Dirección Regional de Educación destaca avances del Nivel Secundario en Barahona",
+    "summary": "El sector educativo de la región celebró el Encuentro de Presentación de Logros 2026 del Nivel Secundario, donde se expusieron experiencias, iniciativas y resultados del año, según Diario Digital Barahona. Durante el acto se reconoció a colaboradores, coordinadores distritales, directores distritales y a la directora regional por su labor de acompañamiento y apoyo técnico a los centros educativos. Los participantes coincidieron en que los resultados positivos son fruto del trabajo en equipo de todos los actores del sistema.",
+    "slug": "2026-12-17-direccion-regional-de-educacion-destaca-avances-del-nivel-secundario"
+  },
+  {
+    "id": "2026-12-17-6fa5dbe9",
+    "createdAt": "2026-12-18T00:23:58.179Z",
+    "publishedAt": "2026-12-17T22:30:42.000Z",
+    "updatedAt": "2026-12-18T00:23:58.179Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*POLICIA NACIONAL informa arresta a uno de los presuntos implicados en robo de más de RD$350 mil pesos en una vivienda de Villa Central, Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-arresta-uno-de.html",
+        "publishedAt": "2026-12-17T22:30:42.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDr6HRGrD11nqxn50nBTzF3IP-CHy7rAgFMLQBvXqGiojmuY1zPM0j2OSES6r8tKjUlVaB8dvC-1eNn_baTi4H5XLOWTMcE6ljp9c4WT8jIQ5gxnqGn7r0ZAz250UJNKV-Gjm9EhdMnM_TYkfaJfWR1GAV5E27H9qNRew4bfdiVCTSF5fM_rTd6xZkO6M/s1200/27164d03-f5d0-465f-b697-203279e7f064.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-arresta-uno-de.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Policía arresta a un presunto implicado en robo de RD$356,000 en Villa Central",
+    "summary": "La Policía Nacional informó el arresto de Wilmer Valentín Vargas, alias Pachona, de 32 años, señalado como uno de los presuntos responsables de un robo en una vivienda del sector Barrio de Balaguer, en Villa Central. Según la Policía, fueron sustraídos RD$356,000 en efectivo y Vargas se entregó voluntariamente ante el DICRIM de la Dirección Regional Sur. El hecho, ocurrido el 29 de noviembre de 2026, quedó captado por cámaras de seguridad, indicó la institución.",
+    "slug": "2026-12-17-policia-arresta-a-un-presunto-implicado-en-robo-de-rd-356-000-en"
+  },
+  {
+    "id": "2026-12-17-f3f32fb2",
+    "createdAt": "2026-12-18T00:23:58.179Z",
+    "publishedAt": "2026-12-17T21:28:16.000Z",
+    "updatedAt": "2026-12-18T00:23:58.179Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Cabral",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "EMBAJADA DE EEUU y el SNS inauguran Clínica Modular en Cabral, Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/embajada-de-eeuu-y-el-sns-inauguran.html",
+        "publishedAt": "2026-12-17T21:28:16.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9j6ePcLDUdkMmf1N-HwfB0QGS15sfS2R9VgNc-6tZSLpSV1pXOSvEfzIuomArUrmDsS8sbF0GXxCWcPUdXjJJc4kLxBDuwnBwHYyTvjFW4CokXSVa2PLxFMpZrtaZp_KkhBj3R0VsQxlLaoY92GGjY248V3FobMUmDCW7VLmivvuNpmy_Om2cifRXeck/s1200/957330159_29751549861141783_2481148509586866591_n-1536x1024.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/embajada-de-eeuu-y-el-sns-inauguran.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Embajada de Estados Unidos y el SNS inauguran clínica modular en Cabral, Barahona",
+    "summary": "La Embajada de los Estados Unidos en la República Dominicana y el Servicio Nacional de Salud (SNS) inauguraron una Clínica Modular del Centro de Primer Nivel de Atención en el sector El Majagual, municipio de Cabral, según Diario Digital Barahona. El acto fue encabezado por la embajadora Leah Francis Campos, el director del SNS, Julio César Landrón de la Rosa, y el ministro de Salud Pública, Víctor Elías Atallah Lajam. La infraestructura cuenta con áreas para consultas de atención primaria, salud materna, trauma, odontología y farmacia.",
+    "slug": "2026-12-17-embajada-de-estados-unidos-y-el-sns-inauguran-clinica-modular-en"
+  },
+  {
     "id": "2026-12-17-d5a28b73",
+    "slug": "2026-12-17-legend-of-the-seas-llega-a-cabo-rojo-con-casi-7-000-pasajeros-segun",
     "createdAt": "2026-12-17T21:03:32.004Z",
     "publishedAt": "2026-12-17T21:01:12.000Z",
     "updatedAt": "2026-12-17T21:03:32.004Z",
@@ -9,6 +103,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Legend of the Seas llega a Cabo Rojo con casi 7,000 pasajeros, según APORDOM",
+    "summary": "La Autoridad Portuaria Dominicana (APORDOM) informó que el Legend of the Seas, de Royal Caribbean, arribó este jueves al puerto de Cabo Rojo con 6,999 pasajeros a bordo. Según APORDOM, la embarcación tiene aproximadamente 365 metros de longitud y pertenece a la clase Icon. El arribo coincide con el 56 aniversario de la institución.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +121,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/autoridad-portuaria-anuncia-que-el.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Legend of the Seas llega a Cabo Rojo con casi 7,000 pasajeros, según APORDOM",
-    "summary": "La Autoridad Portuaria Dominicana (APORDOM) informó que el Legend of the Seas, de Royal Caribbean, arribó este jueves al puerto de Cabo Rojo con 6,999 pasajeros a bordo. Según APORDOM, la embarcación tiene aproximadamente 365 metros de longitud y pertenece a la clase Icon. El arribo coincide con el 56 aniversario de la institución.",
-    "slug": "2026-12-17-legend-of-the-seas-llega-a-cabo-rojo-con-casi-7-000-pasajeros-segun"
+    "lastViolations": []
   },
   {
     "id": "2026-12-17-7c75a5c4",
+    "slug": "2026-12-17-tribunal-abre-juicio-a-tres-exempleados-bancarios-por-presunto",
     "createdAt": "2026-12-17T21:03:32.004Z",
     "publishedAt": "2026-12-17T20:56:15.000Z",
     "updatedAt": "2026-12-17T21:03:32.004Z",
@@ -40,6 +134,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Tribunal abre juicio a tres exempleados bancarios por presunto desfalco en Barahona",
+    "summary": "El Juzgado de la Instrucción del Distrito Judicial de Barahona dispuso la apertura a juicio contra tres exempleados de una entidad bancaria por un presunto faltante de RD$29 millones, según Diario Digital Barahona. El tribunal varió la prisión preventiva por garantía económica y presentación periódica, y excluyó la acusación por lavado de activos, por lo que los imputados responderán por robo agravado. El procurador fiscal de Barahona, Wellington Matos Espinal, dijo que esperará la resolución completa para coordinar con el banco, querellante y actor civil.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,10 +152,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/tres-exempleados-de-banreservas-iran.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Tribunal abre juicio a tres exempleados bancarios por presunto desfalco en Barahona",
-    "summary": "El Juzgado de la Instrucción del Distrito Judicial de Barahona dispuso la apertura a juicio contra tres exempleados de una entidad bancaria por un presunto faltante de RD$29 millones, según Diario Digital Barahona. El tribunal varió la prisión preventiva por garantía económica y presentación periódica, y excluyó la acusación por lavado de activos, por lo que los imputados responderán por robo agravado. El procurador fiscal de Barahona, Wellington Matos Espinal, dijo que esperará la resolución completa para coordinar con el banco, querellante y actor civil.",
-    "slug": "2026-12-17-tribunal-abre-juicio-a-tres-exempleados-bancarios-por-presunto"
+    "lastViolations": []
   },
   {
     "id": "2026-12-17-8a376197",
