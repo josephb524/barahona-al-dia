@@ -1,6 +1,38 @@
 [
   {
+    "id": "2026-12-18-ff3d5bbe",
+    "createdAt": "2026-12-18T21:48:49.487Z",
+    "publishedAt": "2026-12-18T20:07:41.000Z",
+    "updatedAt": "2026-12-18T21:48:49.487Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Arroyo Dulce",
+    "sources": [
+      {
+        "outlet": "Noticias SIN",
+        "title": "Ejército inaugura nuevo destacamento militar en Arroyo Dulce, Barahona",
+        "url": "https://noticiassin.com/pais/provincias/2026/12/18/ejercito-inaugura-nuevo-destacamento-militar-en-arroyo-dulce-barahona-2191780/",
+        "publishedAt": "2026-12-18T20:07:41.000Z",
+        "feedId": "noticiassin",
+        "mode": "tag"
+      }
+    ],
+    "image": {
+      "url": "https://multimedia.noticiassin.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-3.55.58-PM.webp",
+      "outlet": "Noticias SIN",
+      "articleUrl": "https://noticiassin.com/pais/provincias/2026/12/18/ejercito-inaugura-nuevo-destacamento-militar-en-arroyo-dulce-barahona-2191780/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Ejército inaugura destacamento militar en Arroyo Dulce, Barahona",
+    "summary": "El Ejército de República Dominicana inauguró este viernes 18 de diciembre las nuevas instalaciones del Destacamento Militar \"Arroyo Dulce\", en el distrito municipal del mismo nombre, Barahona. El acto fue encabezado por el comandante general del Ejército, mayor general Jimmy Arias Grullón. La infraestructura, de unos 60 metros cuadrados y capacidad para diez soldados, sustituye instalaciones deterioradas, según el Ejército.",
+    "slug": "2026-12-18-ejercito-inaugura-destacamento-militar-en-arroyo-dulce-barahona"
+  },
+  {
     "id": "2026-12-18-2b1e0f17",
+    "slug": "2026-12-18-ocupan-siete-motocicletas-sin-documentacion-durante-allanamiento-en",
     "createdAt": "2026-12-18T17:49:54.481Z",
     "publishedAt": "2026-12-18T13:42:46.000Z",
     "updatedAt": "2026-12-18T17:49:54.481Z",
@@ -9,6 +41,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Ocupan siete motocicletas sin documentación durante allanamiento en Barahona",
+    "summary": "La Policía Nacional, junto al Ministerio Público, realizó un allanamiento en una vivienda de Barahona y ocupó siete motocicletas que carecían de documentación sobre su procedencia legal, según el informe policial. La orden judicial se ejecutó en la residencia de un individuo señalado como antisocial en la zona, quien no fue localizado. Las motocicletas quedaron bajo control de las autoridades para la investigación.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +59,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/pn-y-mp-ocupan-siete-motocicletas.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Ocupan siete motocicletas sin documentación durante allanamiento en Barahona",
-    "summary": "La Policía Nacional, junto al Ministerio Público, realizó un allanamiento en una vivienda de Barahona y ocupó siete motocicletas que carecían de documentación sobre su procedencia legal, según el informe policial. La orden judicial se ejecutó en la residencia de un individuo señalado como antisocial en la zona, quien no fue localizado. Las motocicletas quedaron bajo control de las autoridades para la investigación.",
-    "slug": "2026-12-18-ocupan-siete-motocicletas-sin-documentacion-durante-allanamiento-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-18-76dda039",
@@ -66,16 +97,16 @@
         "mode": "filter"
       }
     ],
-    "needsResummary": false,
-    "lastViolations": [
-      "copy",
-      "sensitive"
-    ],
     "image": {
       "url": "https://resources.diariolibre.com/images/2026/04/17/ex-empleado-penitenciario-condenado-por-estafa-21430551-focus-0-0-400-300.jpg",
       "outlet": "Diario Libre",
       "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/18/mujer-condenada-por-violencia-de-genero-en-barahona/3753379"
-    }
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy",
+      "sensitive"
+    ]
   },
   {
     "id": "2026-12-17-948ef924",
