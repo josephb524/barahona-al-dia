@@ -1,6 +1,38 @@
 [
   {
+    "id": "2026-12-17-948ef924",
+    "createdAt": "2026-12-18T05:48:57.013Z",
+    "publishedAt": "2026-12-18T01:01:23.000Z",
+    "updatedAt": "2026-12-18T05:48:57.013Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "A MEDIA MAÑANA reafirma compromiso con el periodismo ético y la solución de los problemas comunitarios",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/a-media-manana-reafirma-compromiso-con.html",
+        "publishedAt": "2026-12-18T01:01:23.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhr-K1FEBKDOC24v802qzT6W95496xitjAUdGCj6y2CozDogTEFKsAjBR11wHmb4wEGdJ2oRskQJFZbZ2g7l0R2GAOa-3kdqWLYmak3aKuxsFGeXG1RqnAZOTKkJrFKZacdFC4J9bs0opNDJIWGowuJnZjCuM5p6rCe4uvWf1RTmGn0RtOAiXYJsFasisA/s1200/a6e6372e-66b8-4215-8f3c-6a94cce285b2.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/a-media-manana-reafirma-compromiso-con.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "A Media Mañana reafirma compromiso con periodismo ético y solución de problemas comunitarios",
+    "summary": "Los integrantes del programa A Media Mañana ratificaron su compromiso de mantener una línea editorial de periodismo serio, ético y responsable, orientada a informar, educar y contribuir a resolver problemas de Barahona y del país. Durante un almuerzo de confraternidad por Navidad y cierre de año, coincidieron en consolidar el espacio como referente comunicacional y puente entre comunidades y autoridades. También exhortaron a las familias a compartir las festividades en tranquilidad y evitar excesos.",
+    "slug": "2026-12-17-a-media-manana-reafirma-compromiso-con-periodismo-etico-y-solucion-de"
+  },
+  {
     "id": "2026-12-17-2e4f8553",
+    "slug": "2026-12-17-direccion-regional-de-educacion-destaca-avances-del-nivel-secundario",
     "createdAt": "2026-12-18T00:23:58.179Z",
     "publishedAt": "2026-12-17T23:55:53.000Z",
     "updatedAt": "2026-12-18T00:23:58.179Z",
@@ -9,6 +41,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Dirección Regional de Educación destaca avances del Nivel Secundario en Barahona",
+    "summary": "El sector educativo de la región celebró el Encuentro de Presentación de Logros 2026 del Nivel Secundario, donde se expusieron experiencias, iniciativas y resultados del año, según Diario Digital Barahona. Durante el acto se reconoció a colaboradores, coordinadores distritales, directores distritales y a la directora regional por su labor de acompañamiento y apoyo técnico a los centros educativos. Los participantes coincidieron en que los resultados positivos son fruto del trabajo en equipo de todos los actores del sistema.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,21 +59,21 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-direccion-regional-de.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Dirección Regional de Educación destaca avances del Nivel Secundario en Barahona",
-    "summary": "El sector educativo de la región celebró el Encuentro de Presentación de Logros 2026 del Nivel Secundario, donde se expusieron experiencias, iniciativas y resultados del año, según Diario Digital Barahona. Durante el acto se reconoció a colaboradores, coordinadores distritales, directores distritales y a la directora regional por su labor de acompañamiento y apoyo técnico a los centros educativos. Los participantes coincidieron en que los resultados positivos son fruto del trabajo en equipo de todos los actores del sistema.",
-    "slug": "2026-12-17-direccion-regional-de-educacion-destaca-avances-del-nivel-secundario"
+    "lastViolations": []
   },
   {
     "id": "2026-12-17-6fa5dbe9",
+    "slug": "2026-12-17-policia-arresta-a-un-presunto-implicado-en-robo-de-rd-356-000-en",
     "createdAt": "2026-12-18T00:23:58.179Z",
-    "publishedAt": "2026-12-17T22:30:42.000Z",
-    "updatedAt": "2026-12-18T00:23:58.179Z",
+    "publishedAt": "2026-12-17T21:55:00.000Z",
+    "updatedAt": "2026-12-18T05:48:57.013Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Villa Central",
+    "headline": "Policía arresta a un presunto implicado en robo de RD$356,000 en Villa Central",
+    "summary": "La Policía Nacional informó el arresto de Wilmer Valentín Vargas, alias Pachona, de 32 años, señalado como uno de los presuntos responsables de un robo en una vivienda del sector Barrio de Balaguer, en Villa Central. Según la Policía, fueron sustraídos RD$356,000 en efectivo y Vargas se entregó voluntariamente ante el DICRIM de la Dirección Regional Sur. El hecho, ocurrido el 29 de noviembre de 2026, quedó captado por cámaras de seguridad, indicó la institución.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -48,6 +82,14 @@
         "publishedAt": "2026-12-17T22:30:42.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
+      },
+      {
+        "outlet": "Diario Libre",
+        "title": "Cámara de seguridad revela robo en Villa Central",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/17/camara-de-seguridad-revela-robo-en-villa-central/3752936",
+        "publishedAt": "2026-12-17T21:55:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
       }
     ],
     "image": {
@@ -56,13 +98,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-arresta-uno-de.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Policía arresta a un presunto implicado en robo de RD$356,000 en Villa Central",
-    "summary": "La Policía Nacional informó el arresto de Wilmer Valentín Vargas, alias Pachona, de 32 años, señalado como uno de los presuntos responsables de un robo en una vivienda del sector Barrio de Balaguer, en Villa Central. Según la Policía, fueron sustraídos RD$356,000 en efectivo y Vargas se entregó voluntariamente ante el DICRIM de la Dirección Regional Sur. El hecho, ocurrido el 29 de noviembre de 2026, quedó captado por cámaras de seguridad, indicó la institución.",
-    "slug": "2026-12-17-policia-arresta-a-un-presunto-implicado-en-robo-de-rd-356-000-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-17-f3f32fb2",
+    "slug": "2026-12-17-embajada-de-estados-unidos-y-el-sns-inauguran-clinica-modular-en",
     "createdAt": "2026-12-18T00:23:58.179Z",
     "publishedAt": "2026-12-17T21:28:16.000Z",
     "updatedAt": "2026-12-18T00:23:58.179Z",
@@ -71,6 +111,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Cabral",
+    "headline": "Embajada de Estados Unidos y el SNS inauguran clínica modular en Cabral, Barahona",
+    "summary": "La Embajada de los Estados Unidos en la República Dominicana y el Servicio Nacional de Salud (SNS) inauguraron una Clínica Modular del Centro de Primer Nivel de Atención en el sector El Majagual, municipio de Cabral, según Diario Digital Barahona. El acto fue encabezado por la embajadora Leah Francis Campos, el director del SNS, Julio César Landrón de la Rosa, y el ministro de Salud Pública, Víctor Elías Atallah Lajam. La infraestructura cuenta con áreas para consultas de atención primaria, salud materna, trauma, odontología y farmacia.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -87,10 +129,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/embajada-de-eeuu-y-el-sns-inauguran.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Embajada de Estados Unidos y el SNS inauguran clínica modular en Cabral, Barahona",
-    "summary": "La Embajada de los Estados Unidos en la República Dominicana y el Servicio Nacional de Salud (SNS) inauguraron una Clínica Modular del Centro de Primer Nivel de Atención en el sector El Majagual, municipio de Cabral, según Diario Digital Barahona. El acto fue encabezado por la embajadora Leah Francis Campos, el director del SNS, Julio César Landrón de la Rosa, y el ministro de Salud Pública, Víctor Elías Atallah Lajam. La infraestructura cuenta con áreas para consultas de atención primaria, salud materna, trauma, odontología y farmacia.",
-    "slug": "2026-12-17-embajada-de-estados-unidos-y-el-sns-inauguran-clinica-modular-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-17-d5a28b73",
