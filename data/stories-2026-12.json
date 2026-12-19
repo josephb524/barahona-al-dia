@@ -1,5 +1,30 @@
 [
   {
+    "id": "2026-12-19-b621b54d",
+    "createdAt": "2026-12-19T06:51:53.985Z",
+    "publishedAt": "2026-12-19T04:00:50.000Z",
+    "updatedAt": "2026-12-19T06:51:53.985Z",
+    "category": "Economía",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Escasez de pollo en Barahona eleva precios antes de Navidad",
+        "url": "https://lalupadelsur.com/2026/12/19/escasez-pollo-barahona-precios-navidad/",
+        "publishedAt": "2026-12-19T04:00:50.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
     "id": "2026-12-18-ff3d5bbe",
     "slug": "2026-12-18-ejercito-inaugura-destacamento-militar-en-arroyo-dulce-barahona",
     "createdAt": "2026-12-18T21:48:49.487Z",
@@ -29,6 +54,37 @@
     },
     "needsResummary": false,
     "lastViolations": []
+  },
+  {
+    "id": "2026-12-18-1ef5669b",
+    "createdAt": "2026-12-19T06:51:53.985Z",
+    "publishedAt": "2026-12-18T19:40:00.000Z",
+    "updatedAt": "2026-12-19T06:51:53.985Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Prisión preventiva por sustracción en supermercado Blanquizales",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/18/prision-preventiva-por-sustraccion-en-supermercado-blanquizales/3753814",
+        "publishedAt": "2026-12-18T19:40:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2025/02/12/acusan-a-dos-mujeres-de-estafar-a-103-personas-con-viajes-a-eeuu-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/18/prision-preventiva-por-sustraccion-en-supermercado-blanquizales/3753814"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Tres meses de prisión preventiva para seis imputados por sustracción en supermercado",
+    "summary": "La Oficina de Servicios Judiciales de Atención Permanente del Distrito Judicial de Barahona impuso tres meses de prisión preventiva a seis personas por la presunta sustracción de dinero y mercancías del Supermercado Blanquizales, según Diario Libre. Cinco hombres cumplirán la medida en la cárcel pública de Barahona y una mujer en el Centro de Corrección y Rehabilitación Baní Mujeres. La acusación estima pérdidas superiores a cinco millones de pesos y presentó 69 videos y grabaciones de audio.",
+    "slug": "2026-12-18-tres-meses-de-prision-preventiva-para-seis-imputados-por-sustraccion"
   },
   {
     "id": "2026-12-18-2b1e0f17",
