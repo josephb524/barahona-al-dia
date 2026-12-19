@@ -1,5 +1,120 @@
 [
   {
+    "id": "2026-12-19-ffbf5c63",
+    "createdAt": "2026-12-19T23:21:56.997Z",
+    "publishedAt": "2026-12-19T23:01:58.000Z",
+    "updatedAt": "2026-12-19T23:21:56.997Z",
+    "category": "Sucesos",
+    "status": "pending",
+    "attempts": 1,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "CDN",
+        "title": "Empresario barahonero Don Kelly Kipes denuncia robo en su establecimiento",
+        "url": "https://cdn.com.do/en-desarrollo/don-kelly-denuncia-irrupcion-y-danos-en-kellykipes/",
+        "publishedAt": "2026-12-19T23:01:58.000Z",
+        "feedId": "cdn",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-19-b76a9eea",
+    "createdAt": "2026-12-19T23:21:56.997Z",
+    "publishedAt": "2026-12-19T21:04:54.000Z",
+    "updatedAt": "2026-12-19T23:21:56.997Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "INDESUR interviene cabeza del río Birán en Barahona tras reclamo de vecinos de Pueblo Nuevo",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-interviene-cabeza-del-rio-biran.html",
+        "publishedAt": "2026-12-19T21:04:54.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXSWqDHqR1P1J2upkoMfmf-0RurtXY34OaDghbvRYfhewPkDjM36Ufy7BJ0nL3fm2vpG5ME3xC6ONdRSXmdZNm0XUT7Nb1l8cMvSn08g4liAOrC9-YQLxH4PryangaDGKk9iIhbae0djT8nkfWY-kjJZFwxDKO4Kd_hOfOZcvHBNPH_iXtN4fMa9qAAHk/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-interviene-cabeza-del-rio-biran.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "INDESUR limpia la cabeza del río Birán en Barahona tras solicitud de vecinos de Pueblo Nuevo",
+    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) envió una brigada para intervenir la cabeza del río Birán, en Barahona, tras una solicitud de moradores de Pueblo Nuevo. La disposición fue del director ejecutivo Noel Octavio Suberví Nin, según Diario Digital Barahona. La brigada recogió residuos sólidos y acondicionó el entorno del afluente.",
+    "slug": "2026-12-19-indesur-limpia-la-cabeza-del-rio-biran-en-barahona-tras-solicitud-de"
+  },
+  {
+    "id": "2026-12-19-4e2cccd6",
+    "createdAt": "2026-12-19T23:21:56.997Z",
+    "publishedAt": "2026-12-19T20:32:30.000Z",
+    "updatedAt": "2026-12-19T23:21:56.997Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "UN MUERTO y dos heridos durante balacera en fiestas patronales de Las Calderas",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/un-muerto-y-dos-heridos-durante.html",
+        "publishedAt": "2026-12-19T20:32:30.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8XtwIRcNsmVABO9p7w1sjxSanOh_zbj_r5fo2Qny3DoOr8NUb3VaqC6BNqmvdFY7yZG1UozXBwg5AN5w77AST15tl9cJL_l0VEFw7YPrWxxUecya5ymgmWXPOZ7Z7NZQnIHvSXIJ5RfYHbWpn9LO1d0dZChztIRRGctQcrE3R4JyT_mQ0DRlTabGy_pE/s1200/policia-vincula-a-presuntas-rencillas-personales-tiroteo-en-boca-chica-68779711-focus-0.01-0.23-896-504.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/un-muerto-y-dos-heridos-durante.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-19-33a72ddc",
+    "createdAt": "2026-12-19T23:21:56.997Z",
+    "publishedAt": "2026-12-19T17:12:00.000Z",
+    "updatedAt": "2026-12-19T23:21:56.997Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "",
+        "url": "https://www.diariolibre.com/actualidad/justicia/2026/12/19/condena-a-mujer-agresora-expareja-por-violencia-intrafamiliar/3754318",
+        "publishedAt": "2026-12-19T17:12:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/19/condena-a-mujer-agresora-expareja-por-violencia-intrafamiliar-45e8a38b-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/justicia/2026/12/19/condena-a-mujer-agresora-expareja-por-violencia-intrafamiliar/3754318"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy",
+      "sensitive"
+    ]
+  },
+  {
     "id": "2026-12-19-5ca587a8",
     "createdAt": "2026-12-19T17:31:30.881Z",
     "publishedAt": "2026-12-19T15:00:26.000Z",
