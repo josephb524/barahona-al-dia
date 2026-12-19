@@ -1,6 +1,67 @@
 [
   {
+    "id": "2026-12-19-5ca587a8",
+    "createdAt": "2026-12-19T17:31:30.881Z",
+    "publishedAt": "2026-12-19T15:00:26.000Z",
+    "updatedAt": "2026-12-19T17:31:30.881Z",
+    "category": "Comunidad",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Polo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: ICPARD celebra fiesta navideña y reconoce a destacados profesionales de la contabilidad",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-icpard-celebra-fiesta-navidena.html",
+        "publishedAt": "2026-12-19T15:00:26.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTvyRR2KYDaFKLH7aAg46-qlmXcCUIg0Tp-NgWwTbYahy97ycTsb-eiIAYjDW9nTTjGPQYB3lQVnOjF90ICHsZaEk1uf8qifxWCZvZspTLGYBkYbcRlu6bBiJhzL8IH9R9A4J2_h8XX2w120SJyo-rXGBov-7tG2rfiW3vjgHz2wvRmoGEnfxY5chtXqk/s1200/2961662a-54bc-4c57-a405-e82e9b4975b0%20(1).jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-icpard-celebra-fiesta-navidena.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "name"
+    ]
+  },
+  {
+    "id": "2026-12-19-9d1a9d8a",
+    "createdAt": "2026-12-19T17:31:30.881Z",
+    "publishedAt": "2026-12-19T14:54:42.000Z",
+    "updatedAt": "2026-12-19T17:31:30.881Z",
+    "category": "Gobierno y obras",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Polo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "GOBIERNO entrega más de 300 títulos de propiedad en Polo Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/gobierno-entrega-mas-de-300-titulos-de.html",
+        "publishedAt": "2026-12-19T14:54:42.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBcc4a8PEMqADyl_YAR50N7MChUf1sTXwQr-M-PyC680xnMTGGXUUMfWGQjo4dV9B2jTiv5v_m7uj0kS7TfSePL00IabWMO8017XANgA9ra0HrJ0jDoVsuvPmELbvL0_BtzpXm2mVwUJ-s_q9GB4VY7hJj-7Mhyphenhyphenxdt8j0ATbWPZk7ZpjSTqxti2gU2QTM/s1200/titulosssss-1200x805-1.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/gobierno-entrega-mas-de-300-titulos-de.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
     "id": "2026-12-19-3dbea289",
+    "slug": "2026-12-19-tercera-feria-agroecologica-reune-a-productores-en-barahona",
     "createdAt": "2026-12-19T13:03:09.410Z",
     "publishedAt": "2026-12-19T12:11:39.000Z",
     "updatedAt": "2026-12-19T13:03:09.410Z",
@@ -9,6 +70,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Tercera Feria Agroecológica reúne a productores en Barahona",
+    "summary": "Productores de distintas comunidades participaron en la tercera Feria Agroecológica y Convencional, coordinada por Promoción Campesina (LEMBA), en el Obispado de Barahona, según La Lupa del Sur. El evento incluyó venta de frutas, granos y otros alimentos, así como artesanías y platos tradicionales. LEMBA incorporó charlas sobre agricultura familiar y buena alimentación.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -25,13 +88,11 @@
       "articleUrl": "https://lalupadelsur.com/2026/12/19/feria-agroecologica-productores-barahona/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Tercera Feria Agroecológica reúne a productores en Barahona",
-    "summary": "Productores de distintas comunidades participaron en la tercera Feria Agroecológica y Convencional, coordinada por Promoción Campesina (LEMBA), en el Obispado de Barahona, según La Lupa del Sur. El evento incluyó venta de frutas, granos y otros alimentos, así como artesanías y platos tradicionales. LEMBA incorporó charlas sobre agricultura familiar y buena alimentación.",
-    "slug": "2026-12-19-tercera-feria-agroecologica-reune-a-productores-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-19-cce53cbe",
+    "slug": "2026-12-19-organizaciones-comunitarias-y-educativas-reconocen-gestion-de-edgar",
     "createdAt": "2026-12-19T13:03:09.410Z",
     "publishedAt": "2026-12-19T12:00:38.000Z",
     "updatedAt": "2026-12-19T13:03:09.410Z",
@@ -40,6 +101,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Organizaciones comunitarias y educativas reconocen gestión de Edgar Féliz Arbona en Barahona",
+    "summary": "Organizaciones comunitarias y representantes del sector educativo de Barahona otorgaron reconocimientos al director general de la DASAC, Edgar Augusto Féliz Arbona, según La Lupa del Sur. Entre las entidades figura la Integración Provincial de Juntas de Vecinos de Barahona y la Red de Directores de Escuelas de Barahona. Féliz Arbona agradeció las distinciones y reafirmó su compromiso de continuar trabajando desde la DASAC.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -51,10 +114,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Organizaciones comunitarias y educativas reconocen gestión de Edgar Féliz Arbona en Barahona",
-    "summary": "Organizaciones comunitarias y representantes del sector educativo de Barahona otorgaron reconocimientos al director general de la DASAC, Edgar Augusto Féliz Arbona, según La Lupa del Sur. Entre las entidades figura la Integración Provincial de Juntas de Vecinos de Barahona y la Red de Directores de Escuelas de Barahona. Féliz Arbona agradeció las distinciones y reafirmó su compromiso de continuar trabajando desde la DASAC.",
-    "slug": "2026-12-19-organizaciones-comunitarias-y-educativas-reconocen-gestion-de-edgar"
+    "lastViolations": []
   },
   {
     "id": "2026-12-19-b621b54d",
