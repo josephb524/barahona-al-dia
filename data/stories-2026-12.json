@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-18-ff3d5bbe",
+    "slug": "2026-12-18-ejercito-inaugura-destacamento-militar-en-arroyo-dulce-barahona",
     "createdAt": "2026-12-18T21:48:49.487Z",
     "publishedAt": "2026-12-18T20:07:41.000Z",
     "updatedAt": "2026-12-18T21:48:49.487Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Arroyo Dulce",
+    "headline": "Ejército inaugura destacamento militar en Arroyo Dulce, Barahona",
+    "summary": "El Ejército de República Dominicana inauguró este viernes 18 de diciembre las nuevas instalaciones del Destacamento Militar \"Arroyo Dulce\", en el distrito municipal del mismo nombre, Barahona. El acto fue encabezado por el comandante general del Ejército, mayor general Jimmy Arias Grullón. La infraestructura, de unos 60 metros cuadrados y capacidad para diez soldados, sustituye instalaciones deterioradas, según el Ejército.",
     "sources": [
       {
         "outlet": "Noticias SIN",
@@ -25,10 +28,7 @@
       "articleUrl": "https://noticiassin.com/pais/provincias/2026/12/18/ejercito-inaugura-nuevo-destacamento-militar-en-arroyo-dulce-barahona-2191780/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Ejército inaugura destacamento militar en Arroyo Dulce, Barahona",
-    "summary": "El Ejército de República Dominicana inauguró este viernes 18 de diciembre las nuevas instalaciones del Destacamento Militar \"Arroyo Dulce\", en el distrito municipal del mismo nombre, Barahona. El acto fue encabezado por el comandante general del Ejército, mayor general Jimmy Arias Grullón. La infraestructura, de unos 60 metros cuadrados y capacidad para diez soldados, sustituye instalaciones deterioradas, según el Ejército.",
-    "slug": "2026-12-18-ejercito-inaugura-destacamento-militar-en-arroyo-dulce-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-18-2b1e0f17",
