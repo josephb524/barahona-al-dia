@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-19-3dbea289",
+    "createdAt": "2026-12-19T13:03:09.410Z",
+    "publishedAt": "2026-12-19T12:11:39.000Z",
+    "updatedAt": "2026-12-19T13:03:09.410Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Feria Agroecológica reúne a productores en Barahona",
+        "url": "https://lalupadelsur.com/2026/12/19/feria-agroecologica-productores-barahona/",
+        "publishedAt": "2026-12-19T12:11:39.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2026/12/asistenteagroferia.jpeg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/19/feria-agroecologica-productores-barahona/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Tercera Feria Agroecológica reúne a productores en Barahona",
+    "summary": "Productores de distintas comunidades participaron en la tercera Feria Agroecológica y Convencional, coordinada por Promoción Campesina (LEMBA), en el Obispado de Barahona, según La Lupa del Sur. El evento incluyó venta de frutas, granos y otros alimentos, así como artesanías y platos tradicionales. LEMBA incorporó charlas sobre agricultura familiar y buena alimentación.",
+    "slug": "2026-12-19-tercera-feria-agroecologica-reune-a-productores-en-barahona"
+  },
+  {
+    "id": "2026-12-19-cce53cbe",
+    "createdAt": "2026-12-19T13:03:09.410Z",
+    "publishedAt": "2026-12-19T12:00:38.000Z",
+    "updatedAt": "2026-12-19T13:03:09.410Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Organizaciones comunitarias y educativas de Barahona reconocen gestión de Edgar Féliz Arbona",
+        "url": "https://lalupadelsur.com/2026/12/19/organizaciones-comunitarias-y-educativas-de-barahona-reconocen-gestion-de-edgar-feliz-arbona/",
+        "publishedAt": "2026-12-19T12:00:38.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Organizaciones comunitarias y educativas reconocen gestión de Edgar Féliz Arbona en Barahona",
+    "summary": "Organizaciones comunitarias y representantes del sector educativo de Barahona otorgaron reconocimientos al director general de la DASAC, Edgar Augusto Féliz Arbona, según La Lupa del Sur. Entre las entidades figura la Integración Provincial de Juntas de Vecinos de Barahona y la Red de Directores de Escuelas de Barahona. Féliz Arbona agradeció las distinciones y reafirmó su compromiso de continuar trabajando desde la DASAC.",
+    "slug": "2026-12-19-organizaciones-comunitarias-y-educativas-reconocen-gestion-de-edgar"
+  },
+  {
     "id": "2026-12-19-b621b54d",
     "createdAt": "2026-12-19T06:51:53.985Z",
     "publishedAt": "2026-12-19T04:00:50.000Z",
@@ -57,6 +114,7 @@
   },
   {
     "id": "2026-12-18-1ef5669b",
+    "slug": "2026-12-18-tres-meses-de-prision-preventiva-para-seis-imputados-por-sustraccion",
     "createdAt": "2026-12-19T06:51:53.985Z",
     "publishedAt": "2026-12-18T19:40:00.000Z",
     "updatedAt": "2026-12-19T06:51:53.985Z",
@@ -65,6 +123,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Tres meses de prisión preventiva para seis imputados por sustracción en supermercado",
+    "summary": "La Oficina de Servicios Judiciales de Atención Permanente del Distrito Judicial de Barahona impuso tres meses de prisión preventiva a seis personas por la presunta sustracción de dinero y mercancías del Supermercado Blanquizales, según Diario Libre. Cinco hombres cumplirán la medida en la cárcel pública de Barahona y una mujer en el Centro de Corrección y Rehabilitación Baní Mujeres. La acusación estima pérdidas superiores a cinco millones de pesos y presentó 69 videos y grabaciones de audio.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -81,10 +141,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/18/prision-preventiva-por-sustraccion-en-supermercado-blanquizales/3753814"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Tres meses de prisión preventiva para seis imputados por sustracción en supermercado",
-    "summary": "La Oficina de Servicios Judiciales de Atención Permanente del Distrito Judicial de Barahona impuso tres meses de prisión preventiva a seis personas por la presunta sustracción de dinero y mercancías del Supermercado Blanquizales, según Diario Libre. Cinco hombres cumplirán la medida en la cárcel pública de Barahona y una mujer en el Centro de Corrección y Rehabilitación Baní Mujeres. La acusación estima pérdidas superiores a cinco millones de pesos y presentó 69 videos y grabaciones de audio.",
-    "slug": "2026-12-18-tres-meses-de-prision-preventiva-para-seis-imputados-por-sustraccion"
+    "lastViolations": []
   },
   {
     "id": "2026-12-18-2b1e0f17",
