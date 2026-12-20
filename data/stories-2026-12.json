@@ -1,6 +1,69 @@
 [
   {
+    "id": "2026-12-20-d0cbdc4a",
+    "createdAt": "2026-12-20T19:30:45.735Z",
+    "publishedAt": "2026-12-20T19:01:23.000Z",
+    "updatedAt": "2026-12-20T19:30:45.735Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "RAFAEL MATOS FÉLIZ: Nuestras Glorias: Maykel Ortiz Cuevas",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-matos-feliz-nuestras-glorias_02064383712.html",
+        "publishedAt": "2026-12-20T19:01:23.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7dyecD9YFmMqlC14wqSGAZ7CozrVFJxI633FqHm3GOBsNDk4x1QR7Q8o1-ZOau_B5dsv5K6w1ZKPoDxbT_PLlrmUS2FzTV2ceeBW4QrQCRC_pnza5AqX42IAaLLigBFn0nhxho2n_nN9P30fZB7vuZCUq9u1r41yXbDCXxLd26QxBnG2P59h39RboKko/s1200/IMG_9060.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-matos-feliz-nuestras-glorias_02064383712.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Maykel Ortiz Cuevas, atleta de Barahona con logros en baloncesto y atletismo",
+    "summary": "Maykel Ortiz Cuevas nació en Barahona el 5 de febrero de 2006. Practicó baloncesto en la Academia de Baloncesto Herasme Melo \"Villa Central\" y atletismo bajo la dirección de Alejandro Medina (Muningo). En 2022 obtuvo medalla de plata en salto alto en el III Torneo Nacional de Atletismo Escolar (INDOMITA R.D.), organizado por el INEFI, según Diario Digital Barahona.",
+    "slug": "2026-12-20-maykel-ortiz-cuevas-atleta-de-barahona-con-logros-en-baloncesto-y"
+  },
+  {
+    "id": "2026-12-20-6f162100",
+    "createdAt": "2026-12-20T19:30:45.735Z",
+    "publishedAt": "2026-12-20T15:43:37.000Z",
+    "updatedAt": "2026-12-20T19:30:45.735Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Bahoruco",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*POLICIA NACIONAL y DNCD apresan a tres personas y ocupan tres armas de fuego ilegales en operativos realizados en Neyba y Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-y-dncd-apresan-tres.html",
+        "publishedAt": "2026-12-20T15:43:37.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1jnYa4073F-FswG84GrLzSoN-mIRsReK49uRxGEP2G9Sw32ttNrEbo2LGr-6ITYRJjvuLnzQ89_slUPn9tfDe_qPL-YDRqhclKCn3iGrFY6DeiK3u1E54udd-xFPnPjucEzwfUUx8ezrkxyqO6YXUtbWHm9cGNYZNebGpCljQ8VLDDLj5dDGoUng8aK8/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-y-dncd-apresan-tres.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Policía y DNCD detienen a tres personas y decomisan tres armas ilegales en Bahoruco y Barahona",
+    "summary": "La Policía Nacional y la DNCD informaron sobre la detención de tres personas y la incautación de tres armas de fuego sin documentación legal en operativos en Bahoruco y Barahona. En Bahoruco apresaron a Odalis Trinidad, alias La Guinea, de 38 años, con una pistola calibre 9 milímetros. En Paraíso, Barahona, detuvieron a Alison Henríquez Román y Brayan Polanco, de 27 y 28 años, a quienes se les ocuparon dos pistolas Glock modelo 26. Los detenidos y las armas fueron remitidos al DICRIM.",
+    "slug": "2026-12-20-policia-y-dncd-detienen-a-tres-personas-y-decomisan-tres-armas"
+  },
+  {
     "id": "2026-12-20-2220208d",
+    "slug": "2026-12-20-icpard-barahona-celebra-su-fiesta-navidena-2026-con-reconocimientos-y",
     "createdAt": "2026-12-20T15:10:35.124Z",
     "publishedAt": "2026-12-20T14:44:32.000Z",
     "updatedAt": "2026-12-20T15:10:35.124Z",
@@ -9,6 +72,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "ICPARD Barahona celebra su Fiesta Navideña 2026 con reconocimientos y rifa",
+    "summary": "La filial Barahona del ICPARD celebró su tradicional Fiesta Navideña 2026 el viernes 18 de diciembre en su local de la Plaza El Arco, según Diario Digital Barahona. La actividad incluyó reconocimientos a los contadores Príamo Rivas, Ramón Guzmán, Carmen Burroughs, Emmanuel Vásquez y Mayobanex Laurens. También hubo música, karaoke, cena y el sorteo de decenas de enseres del hogar.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +90,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/icpard-barahona-celebra-historica.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "ICPARD Barahona celebra su Fiesta Navideña 2026 con reconocimientos y rifa",
-    "summary": "La filial Barahona del ICPARD celebró su tradicional Fiesta Navideña 2026 el viernes 18 de diciembre en su local de la Plaza El Arco, según Diario Digital Barahona. La actividad incluyó reconocimientos a los contadores Príamo Rivas, Ramón Guzmán, Carmen Burroughs, Emmanuel Vásquez y Mayobanex Laurens. También hubo música, karaoke, cena y el sorteo de decenas de enseres del hogar.",
-    "slug": "2026-12-20-icpard-barahona-celebra-su-fiesta-navidena-2026-con-reconocimientos-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-20-00037751",
