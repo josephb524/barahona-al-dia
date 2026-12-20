@@ -1,6 +1,124 @@
 [
   {
+    "id": "2026-12-20-f6d827b3",
+    "createdAt": "2026-12-20T22:41:49.298Z",
+    "publishedAt": "2026-12-20T20:38:10.000Z",
+    "updatedAt": "2026-12-20T22:41:49.298Z",
+    "category": "Política",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "EDGAR FÉLIZ ARBONA envía mensaje de Navidad y exhorta a renovar la esperanza, la unidad y el compromiso con el pueblo dominicano",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/edgar-feliz-arbona-envia-mensaje-de.html",
+        "publishedAt": "2026-12-20T20:38:10.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlxylP_vo1Bgbpo4QT58yjmuceDofZ_psnPLtOFGreoDyp20w6wXlWxCOOHpBnVB-1bcKh_xaqbZtWnVCRFWL51OsN1nxI9tWs6JKQZAP0zXzeR8x528WxriuTwEy3qvhyphenhyphengyLPGYj_FvexEykz0VyQIDNLfwX6fPC4KAL73b1Ny3R8NWI7JZS2kSjOtho/s1200/watermarked_img_4881546350887194892.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/edgar-feliz-arbona-envia-mensaje-de.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-20-73705f77",
+    "createdAt": "2026-12-20T22:41:49.298Z",
+    "publishedAt": "2026-12-20T20:32:09.000Z",
+    "updatedAt": "2026-12-20T22:41:49.298Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Polo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ALCALDÍA DE POLO Y LA DASAC despliegan amplia jornada de entrega de alimentos por la Navidad",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-polo-y-la-dasac-despliegan.html",
+        "publishedAt": "2026-12-20T20:32:09.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOCEsxOpcumjjLZJe7EIrhIgpAAM50J-rRBFXzKswjMYAKl3kOUByKm7IiP5zR5FTSME7OPzLov1lD_EicfFaAeBlXtdtHZtlRg_hgiSjCiy1l_eyMQy9Zgpr-sPSjuxJIbzfxVfPKsPhWhHr-SpyWoNwI7DCopNoFnQMsgwMD0cYmylJsd_WWkQeiI7o/s1200/polo%20watermarked_img_11033303347425621375.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-polo-y-la-dasac-despliegan.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Alcaldía de Polo y DASAC entregan alimentos por Navidad en varias comunidades",
+    "summary": "La alcaldesa de Polo, Danilsa Cuevas, encabezó este domingo una jornada de distribución de raciones crudas, pollos, teleras y piernas de cerdo, con el respaldo de la DASAC, dirigida por Edgar Augusto Féliz Arbona, según Diario Digital Barahona. La actividad benefició a comunidades como Los Arroyos, Los Fondos, Las Auyamas, Los Lirios, La Lanza, Monteada Nueva, Cortico, Gajo del Toro y Puentecito. Cuevas indicó que es una costumbre anual llevar alimentos a las familias del municipio.",
+    "slug": "2026-12-20-alcaldia-de-polo-y-dasac-entregan-alimentos-por-navidad-en-varias"
+  },
+  {
+    "id": "2026-12-20-05ebb5e7",
+    "createdAt": "2026-12-20T22:41:49.298Z",
+    "publishedAt": "2026-12-20T20:13:05.000Z",
+    "updatedAt": "2026-12-20T22:41:49.298Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "El DASAC lleva la “Brisita Navideña” casa por casa a familias del sector Baitoíta, en Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/el-dasac-lleva-la-brisita-navidena-casa.html",
+        "publishedAt": "2026-12-20T20:13:05.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6misK7KHAkifyhc8qBK4ADR0m4R7QdSEkUWCc3SuNoKWpqTFHDyUHM4oq-u-Lat_H6vWwAc1mKYp3Ta-osogwOEpK1ahuE0LC0r1DBefdXkqJWT6AjVsatOsBX3Ao2DuKhE0EKHDn0Gq5EJk19nXnWjrASngkkNvbquc3bZX9nakd_YOBaMIYlIIOAt8/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/el-dasac-lleva-la-brisita-navidena-casa.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "DASAC entrega la \"Brisita Navideña\" casa por casa en Baitoíta, Barahona",
+    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) realizó este sábado una jornada de reparto de alimentos en el sector Baitoíta, en Barahona, según Diario Digital Barahona. Los colaboradores entregaron puerta a puerta fundas con productos de la canasta básica, teleras y golosinas navideñas. La actividad contó con el respaldo de juntas de vecinos y la supervisión de autoridades regionales y provinciales.",
+    "slug": "2026-12-20-dasac-entrega-la-brisita-navidena-casa-por-casa-en-baitoita-barahona"
+  },
+  {
+    "id": "2026-12-20-ab722b42",
+    "createdAt": "2026-12-20T22:41:49.298Z",
+    "publishedAt": "2026-12-20T19:42:10.000Z",
+    "updatedAt": "2026-12-20T22:41:49.298Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "CDN",
+        "title": "Hallan cadáver de joven en aguas del mar Caribe, próximo al muelle 6 de Barahona",
+        "url": "https://cdn.com.do/nacionales/regionales/hallan-a-un-joven-muerto-en-el-mar-caribe-cerca-del-muelle-6-de-barahona/",
+        "publishedAt": "2026-12-20T19:42:10.000Z",
+        "feedId": "cdn",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
     "id": "2026-12-20-d0cbdc4a",
+    "slug": "2026-12-20-maykel-ortiz-cuevas-atleta-de-barahona-con-logros-en-baloncesto-y",
     "createdAt": "2026-12-20T19:30:45.735Z",
     "publishedAt": "2026-12-20T19:01:23.000Z",
     "updatedAt": "2026-12-20T19:30:45.735Z",
@@ -9,6 +127,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Villa Central",
+    "headline": "Maykel Ortiz Cuevas, atleta de Barahona con logros en baloncesto y atletismo",
+    "summary": "Maykel Ortiz Cuevas nació en Barahona el 5 de febrero de 2006. Practicó baloncesto en la Academia de Baloncesto Herasme Melo \"Villa Central\" y atletismo bajo la dirección de Alejandro Medina (Muningo). En 2022 obtuvo medalla de plata en salto alto en el III Torneo Nacional de Atletismo Escolar (INDOMITA R.D.), organizado por el INEFI, según Diario Digital Barahona.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +145,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-matos-feliz-nuestras-glorias_02064383712.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Maykel Ortiz Cuevas, atleta de Barahona con logros en baloncesto y atletismo",
-    "summary": "Maykel Ortiz Cuevas nació en Barahona el 5 de febrero de 2006. Practicó baloncesto en la Academia de Baloncesto Herasme Melo \"Villa Central\" y atletismo bajo la dirección de Alejandro Medina (Muningo). En 2022 obtuvo medalla de plata en salto alto en el III Torneo Nacional de Atletismo Escolar (INDOMITA R.D.), organizado por el INEFI, según Diario Digital Barahona.",
-    "slug": "2026-12-20-maykel-ortiz-cuevas-atleta-de-barahona-con-logros-en-baloncesto-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-20-6f162100",
+    "slug": "2026-12-20-policia-y-dncd-detienen-a-tres-personas-y-decomisan-tres-armas",
     "createdAt": "2026-12-20T19:30:45.735Z",
     "publishedAt": "2026-12-20T15:43:37.000Z",
     "updatedAt": "2026-12-20T19:30:45.735Z",
@@ -40,6 +158,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Bahoruco",
+    "headline": "Policía y DNCD detienen a tres personas y decomisan tres armas ilegales en Bahoruco y Barahona",
+    "summary": "La Policía Nacional y la DNCD informaron sobre la detención de tres personas y la incautación de tres armas de fuego sin documentación legal en operativos en Bahoruco y Barahona. En Bahoruco apresaron a Odalis Trinidad, alias La Guinea, de 38 años, con una pistola calibre 9 milímetros. En Paraíso, Barahona, detuvieron a Alison Henríquez Román y Brayan Polanco, de 27 y 28 años, a quienes se les ocuparon dos pistolas Glock modelo 26. Los detenidos y las armas fueron remitidos al DICRIM.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,10 +176,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-y-dncd-apresan-tres.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Policía y DNCD detienen a tres personas y decomisan tres armas ilegales en Bahoruco y Barahona",
-    "summary": "La Policía Nacional y la DNCD informaron sobre la detención de tres personas y la incautación de tres armas de fuego sin documentación legal en operativos en Bahoruco y Barahona. En Bahoruco apresaron a Odalis Trinidad, alias La Guinea, de 38 años, con una pistola calibre 9 milímetros. En Paraíso, Barahona, detuvieron a Alison Henríquez Román y Brayan Polanco, de 27 y 28 años, a quienes se les ocuparon dos pistolas Glock modelo 26. Los detenidos y las armas fueron remitidos al DICRIM.",
-    "slug": "2026-12-20-policia-y-dncd-detienen-a-tres-personas-y-decomisan-tres-armas"
+    "lastViolations": []
   },
   {
     "id": "2026-12-20-2220208d",
