@@ -1,6 +1,63 @@
 [
   {
+    "id": "2026-12-20-2220208d",
+    "createdAt": "2026-12-20T15:10:35.124Z",
+    "publishedAt": "2026-12-20T14:44:32.000Z",
+    "updatedAt": "2026-12-20T15:10:35.124Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ICPARD Barahona celebra histórica Fiesta Navideña 2026 con multitudinaria asistencia, reconocimientos y cuantiosa rifa",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/icpard-barahona-celebra-historica.html",
+        "publishedAt": "2026-12-20T14:44:32.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipj2nRhlqVqQwT4toXw-1qGeRz_2FBJeYjPWmauWWkcB2dchb8fi4aSui50DamZ9Bbep979LGCCv3BcW4Iw2bv0RuoL8vfnwey8J3FsEBk289CGffBW3YQjxo3sJKMypASTQFqSc70nnvo47Wdk4waE63jhpafzNVBKkYZ8HWRWaag1gzwMaezNy0XsMA/s1200/IMG_9049.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/icpard-barahona-celebra-historica.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "ICPARD Barahona celebra su Fiesta Navideña 2026 con reconocimientos y rifa",
+    "summary": "La filial Barahona del ICPARD celebró su tradicional Fiesta Navideña 2026 el viernes 18 de diciembre en su local de la Plaza El Arco, según Diario Digital Barahona. La actividad incluyó reconocimientos a los contadores Príamo Rivas, Ramón Guzmán, Carmen Burroughs, Emmanuel Vásquez y Mayobanex Laurens. También hubo música, karaoke, cena y el sorteo de decenas de enseres del hogar.",
+    "slug": "2026-12-20-icpard-barahona-celebra-su-fiesta-navidena-2026-con-reconocimientos-y"
+  },
+  {
+    "id": "2026-12-20-00037751",
+    "createdAt": "2026-12-20T15:10:35.124Z",
+    "publishedAt": "2026-12-20T14:00:37.000Z",
+    "updatedAt": "2026-12-20T15:10:35.124Z",
+    "category": "Economía",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Fuerza del Pueblo exige garantizar pollo en Barahona",
+        "url": "https://lalupadelsur.com/2026/12/20/fuerza-del-pueblo-abastecimiento-pollo-barahona/",
+        "publishedAt": "2026-12-20T14:00:37.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
     "id": "2026-12-20-1d47ca65",
+    "slug": "2026-12-20-dasac-entrega-raciones-navidenas-en-canada-de-papoy",
     "createdAt": "2026-12-20T08:40:22.629Z",
     "publishedAt": "2026-12-20T04:07:56.000Z",
     "updatedAt": "2026-12-20T08:40:22.629Z",
@@ -9,6 +66,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "DASAC entrega raciones navideñas en Cañada de Papoy",
+    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) llevó este sábado el programa \"Brisita Navideña\" al sector Cañada de Papoy, en Barahona, donde decenas de familias recibieron fundas con raciones alimenticias y teleras, según Diario Digital Barahona. El operativo se realizó en cumplimiento de directrices del presidente Luis Abinader y bajo la coordinación del director general del DASAC, Edgar Augusto Féliz Arbona. La fuente indicó que los residentes mostraron civismo y organización durante la entrega.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +84,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/dasac-lleva-brisita-navidena-la-canada.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "DASAC entrega raciones navideñas en Cañada de Papoy",
-    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) llevó este sábado el programa \"Brisita Navideña\" al sector Cañada de Papoy, en Barahona, donde decenas de familias recibieron fundas con raciones alimenticias y teleras, según Diario Digital Barahona. El operativo se realizó en cumplimiento de directrices del presidente Luis Abinader y bajo la coordinación del director general del DASAC, Edgar Augusto Féliz Arbona. La fuente indicó que los residentes mostraron civismo y organización durante la entrega.",
-    "slug": "2026-12-20-dasac-entrega-raciones-navidenas-en-canada-de-papoy"
+    "lastViolations": []
   },
   {
     "id": "2026-12-19-8a4a9d86",
+    "slug": "2026-12-19-deportivo-barahona-celebra-cena-navidena-con-su-grupo-de-voleibol",
     "createdAt": "2026-12-20T08:40:22.629Z",
     "publishedAt": "2026-12-20T03:39:07.000Z",
     "updatedAt": "2026-12-20T08:40:22.629Z",
@@ -40,6 +97,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Deportivo Barahona celebra cena navideña con su grupo de voleibol",
+    "summary": "El Deportivo Barahona, dirigido por Betzaida Burroughs, celebró una cena navideña dedicada a los niños y adolescentes de su grupo de voleibol, según Diario Digital Barahona. La actividad contó con la presencia de la gobernadora provincial Oneida Féliz. Durante la celebración se resaltó el deporte como herramienta para la formación de valores y el trabajo en equipo.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,13 +115,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/deportivo-barahona-celebra-cena.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Deportivo Barahona celebra cena navideña con su grupo de voleibol",
-    "summary": "El Deportivo Barahona, dirigido por Betzaida Burroughs, celebró una cena navideña dedicada a los niños y adolescentes de su grupo de voleibol, según Diario Digital Barahona. La actividad contó con la presencia de la gobernadora provincial Oneida Féliz. Durante la celebración se resaltó el deporte como herramienta para la formación de valores y el trabajo en equipo.",
-    "slug": "2026-12-19-deportivo-barahona-celebra-cena-navidena-con-su-grupo-de-voleibol"
+    "lastViolations": []
   },
   {
     "id": "2026-12-19-8f55dd73",
+    "slug": "2026-12-19-alcaldesa-danilsa-cuevas-encabeza-fiesta-navidena-para-empleados-y",
     "createdAt": "2026-12-20T08:40:22.629Z",
     "publishedAt": "2026-12-20T03:14:05.000Z",
     "updatedAt": "2026-12-20T08:40:22.629Z",
@@ -71,6 +128,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Alcaldesa Danilsa Cuevas encabeza fiesta navideña para empleados y munícipes",
+    "summary": "La alcaldesa Danilsa Cuevas encabezó la tradicional Fiesta Navideña del cabildo municipal, según Diario Digital Barahona. En el evento se entregaron rifas, electrodomésticos y productos de la canasta básica, como piernas de cerdo, pollos y saquitos de arroz. Cuevas agradeció el compromiso de los empleados del ayuntamiento y reiteró su compromiso de trabajar con las comunidades el próximo año.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -87,10 +146,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldesa-danilsa-cuevas-lleva-la-magia.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Alcaldesa Danilsa Cuevas encabeza fiesta navideña para empleados y munícipes",
-    "summary": "La alcaldesa Danilsa Cuevas encabezó la tradicional Fiesta Navideña del cabildo municipal, según Diario Digital Barahona. En el evento se entregaron rifas, electrodomésticos y productos de la canasta básica, como piernas de cerdo, pollos y saquitos de arroz. Cuevas agradeció el compromiso de los empleados del ayuntamiento y reiteró su compromiso de trabajar con las comunidades el próximo año.",
-    "slug": "2026-12-19-alcaldesa-danilsa-cuevas-encabeza-fiesta-navidena-para-empleados-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-19-44d5f398",
@@ -129,8 +185,8 @@
     "publishedAt": "2026-12-19T23:01:58.000Z",
     "updatedAt": "2026-12-20T02:14:51.746Z",
     "category": "Sucesos",
-    "status": "pending",
-    "attempts": 2,
+    "status": "gave_up",
+    "attempts": 3,
     "sensitive": false,
     "place": "Barahona",
     "sources": [
