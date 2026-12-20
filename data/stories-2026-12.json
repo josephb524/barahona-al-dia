@@ -1,12 +1,66 @@
 [
   {
+    "id": "2026-12-19-44d5f398",
+    "createdAt": "2026-12-20T02:14:51.746Z",
+    "publishedAt": "2026-12-20T01:52:19.000Z",
+    "updatedAt": "2026-12-20T02:14:51.746Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/mujer-recibe-cinco-anos-de-prision-en.html",
+        "publishedAt": "2026-12-20T01:52:19.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgejP16R2wRZ3wToA3oGLXnsAYexMZ34yQwWjGwS1icSFgROR6W35QwJ3COf5M7NSFgCfaDsl9VBYDAHgJnU24Pet7A8u2s-dWrN62C4pQHLCpP8o1ecRvQsG4AchrBsucdN1XhI8Wl9LYFk5VUdyf9ReXUE0yau4xqq9A_8I7g3TuXmivkQ3pj2XcalXI/s1200/condena-a-mujer-agresora-expareja-por-violencia-intrafamiliar-45e8a38b-focus-0-0-896-504.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/mujer-recibe-cinco-anos-de-prision-en.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive",
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-19-47c91d4d",
+    "createdAt": "2026-12-20T02:14:51.746Z",
+    "publishedAt": "2026-12-19T23:01:58.000Z",
+    "updatedAt": "2026-12-20T02:14:51.746Z",
+    "category": "Sucesos",
+    "status": "pending",
+    "attempts": 1,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "CDN",
+        "title": "Empresario barahonero Don Kelly Kipes denuncia robo en su establecimiento",
+        "url": "https://cdn.com.do/nacionales/don-kelly-denuncia-irrupcion-y-danos-en-kellykipes/",
+        "publishedAt": "2026-12-19T23:01:58.000Z",
+        "feedId": "cdn",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
     "id": "2026-12-19-ffbf5c63",
     "createdAt": "2026-12-19T23:21:56.997Z",
     "publishedAt": "2026-12-19T23:01:58.000Z",
     "updatedAt": "2026-12-19T23:21:56.997Z",
     "category": "Sucesos",
     "status": "pending",
-    "attempts": 1,
+    "attempts": 2,
     "sensitive": false,
     "place": "Barahona",
     "sources": [
@@ -24,6 +78,7 @@
   },
   {
     "id": "2026-12-19-b76a9eea",
+    "slug": "2026-12-19-indesur-limpia-la-cabeza-del-rio-biran-en-barahona-tras-solicitud-de",
     "createdAt": "2026-12-19T23:21:56.997Z",
     "publishedAt": "2026-12-19T21:04:54.000Z",
     "updatedAt": "2026-12-19T23:21:56.997Z",
@@ -32,6 +87,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "INDESUR limpia la cabeza del río Birán en Barahona tras solicitud de vecinos de Pueblo Nuevo",
+    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) envió una brigada para intervenir la cabeza del río Birán, en Barahona, tras una solicitud de moradores de Pueblo Nuevo. La disposición fue del director ejecutivo Noel Octavio Suberví Nin, según Diario Digital Barahona. La brigada recogió residuos sólidos y acondicionó el entorno del afluente.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -48,10 +105,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-interviene-cabeza-del-rio-biran.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "INDESUR limpia la cabeza del río Birán en Barahona tras solicitud de vecinos de Pueblo Nuevo",
-    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) envió una brigada para intervenir la cabeza del río Birán, en Barahona, tras una solicitud de moradores de Pueblo Nuevo. La disposición fue del director ejecutivo Noel Octavio Suberví Nin, según Diario Digital Barahona. La brigada recogió residuos sólidos y acondicionó el entorno del afluente.",
-    "slug": "2026-12-19-indesur-limpia-la-cabeza-del-rio-biran-en-barahona-tras-solicitud-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-19-4e2cccd6",
