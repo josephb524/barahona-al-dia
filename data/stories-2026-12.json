@@ -1,5 +1,62 @@
 [
   {
+    "id": "2026-12-21-22fff3f8",
+    "createdAt": "2026-12-21T08:42:03.988Z",
+    "publishedAt": "2026-12-21T04:01:25.000Z",
+    "updatedAt": "2026-12-21T08:42:03.988Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Fallece Juan Gómez, «Juan Meniao», en Barahona",
+        "url": "https://lalupadelsur.com/2026/12/21/fallece-juan-gomez-juan-meniao-barahonac/",
+        "publishedAt": "2026-12-21T04:01:25.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Fallece Juan Gómez, conocido como \"Juan Meniao\", en Barahona",
+    "summary": "Falleció la noche de este domingo Juan Gómez, conocido popularmente como \"Juan Meniao\", según La Lupa del Sur. Gómez desarrolló actividades en el sector de préstamos a trabajadores, entre ellos empleados del Ingenio Barahona. Su nombre quedó ligado a una bachata de César Durán, \"Pata de Leche\", que popularizó el estribillo \"como anoche Juan Meniao\". La fuente indica que aún no hay información sobre las ceremonias de despedida.",
+    "slug": "2026-12-21-fallece-juan-gomez-conocido-como-juan-meniao-en-barahona"
+  },
+  {
+    "id": "2026-12-20-4030e424",
+    "createdAt": "2026-12-21T08:42:03.988Z",
+    "publishedAt": "2026-12-21T03:14:04.000Z",
+    "updatedAt": "2026-12-21T08:42:03.988Z",
+    "category": "Política",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "DIPUTADA SARA FÉLIZ DÍAZ agasaja a varios periodistas y comunicadores de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/diputada-sara-feliz-diaz-agasaja.html",
+        "publishedAt": "2026-12-21T03:14:04.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRMGtkiraipOohcHnoFeVpxex0KMHcjetBEq9OBTdbrz5UVcxRmD1Zpkd4woRQ27TW3xLIz5-OHEzRCZ2IcQywP-D660fwoCu2yVSU9_JUlcCdRaThGBm3YsofoY9Wy6Cxb9iTpSdRHjrTdC8umj2DY_Gmyub_HNn9aq09RAb_ZWFu7w3o02P9RCfO95E/s1200/IMG_9134.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/diputada-sara-feliz-diaz-agasaja.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Diputada Sara Féliz Díaz agasaja a periodistas y comunicadores de Barahona",
+    "summary": "La diputada del PRM por Barahona, Sara Féliz Díaz, encabezó un compartir navideño con periodistas y comunicadores de la provincia, según Diario Digital Barahona. Durante el encuentro ofreció una cena, realizó rifas y entregó canastas navideñas, y deseó a los presentes una feliz Navidad y un próspero 2027. La actividad se realizó en D' Chovi Buffet Restaurante.",
+    "slug": "2026-12-20-diputada-sara-feliz-diaz-agasaja-a-periodistas-y-comunicadores-de"
+  },
+  {
     "id": "2026-12-20-f6d827b3",
     "createdAt": "2026-12-20T22:41:49.298Z",
     "publishedAt": "2026-12-20T20:38:10.000Z",
