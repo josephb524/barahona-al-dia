@@ -1,14 +1,47 @@
 [
   {
+    "id": "2026-12-21-0110e556",
+    "createdAt": "2026-12-21T15:49:31.391Z",
+    "publishedAt": "2026-12-21T15:41:41.000Z",
+    "updatedAt": "2026-12-21T15:49:31.391Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "El Nuevo Diario",
+        "title": "Recuperan cadáver de joven en avanzado estado de descomposición en muelle de Barahona",
+        "url": "https://elnuevodiario.com.do/recuperan-cadaver-de-joven-en-avanzado-estado-de-descomposicion-en-muelle-de-barahona/",
+        "publishedAt": "2026-12-21T15:41:41.000Z",
+        "feedId": "elnuevodiario",
+        "mode": "tag"
+      }
+    ],
+    "image": {
+      "url": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/Cadaver-en-Barahona-Ilustracion-Erick-Trujillo-El-Nuevo-Diario.jpeg?fit=640%2C544&quality=100&ssl=1",
+      "outlet": "El Nuevo Diario",
+      "articleUrl": "https://elnuevodiario.com.do/recuperan-cadaver-de-joven-en-avanzado-estado-de-descomposicion-en-muelle-de-barahona/"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
     "id": "2026-12-21-22fff3f8",
+    "slug": "2026-12-21-fallece-juan-gomez-conocido-como-juan-meniao-en-barahona",
     "createdAt": "2026-12-21T08:42:03.988Z",
     "publishedAt": "2026-12-21T04:01:25.000Z",
-    "updatedAt": "2026-12-21T08:42:03.988Z",
+    "updatedAt": "2026-12-21T15:49:31.391Z",
     "category": "Comunidad",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Fallece Juan Gómez, \"Juan Meniao\", y sus restos serán expuestos en Funeraria El Ángel",
+    "summary": "Falleció la noche de este domingo Juan Gómez, conocido popularmente como \"Juan Meniao\", según La Lupa del Sur. Gómez se dedicó a los préstamos a trabajadores, entre ellos empleados del Ingenio Barahona, y su nombre quedó ligado a la bachata \"Pata de Leche\" de César Durán. Diario Digital Barahona informó que sus restos estarán expuestos en la Funeraria El Ángel. La Lupa del Sur indicó que aún no hay detalles sobre las honras fúnebres.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -17,16 +50,27 @@
         "publishedAt": "2026-12-21T04:01:25.000Z",
         "feedId": "lalupadelsur",
         "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Fallece Juan Gómez, popularmente conocido como ‘Juan Menio’",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-fallece-juan-gomez.html",
+        "publishedAt": "2026-12-21T10:57:07.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
       }
     ],
     "needsResummary": false,
     "lastViolations": [],
-    "headline": "Fallece Juan Gómez, conocido como \"Juan Meniao\", en Barahona",
-    "summary": "Falleció la noche de este domingo Juan Gómez, conocido popularmente como \"Juan Meniao\", según La Lupa del Sur. Gómez desarrolló actividades en el sector de préstamos a trabajadores, entre ellos empleados del Ingenio Barahona. Su nombre quedó ligado a una bachata de César Durán, \"Pata de Leche\", que popularizó el estribillo \"como anoche Juan Meniao\". La fuente indica que aún no hay información sobre las ceremonias de despedida.",
-    "slug": "2026-12-21-fallece-juan-gomez-conocido-como-juan-meniao-en-barahona"
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif_E24X1d12u-r3xBWeKmVCiKzCV9WmwnYPeLB50ow6Kw76NirmHv9JtK1NJk69HRrJ8FIJ7hqXzFB3XZ6H_dDt0fZhKtpkdJ1wQSwV-UVXyJQlex4-ep8YnSruyBxzo272vByUw_AFKmRc-4jSBIguC3xpIiZtxoNi4PBmteWZ_OtsVbe-T2UqKb6I6A/s1200/IMG_9135.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-fallece-juan-gomez.html"
+    }
   },
   {
     "id": "2026-12-20-4030e424",
+    "slug": "2026-12-20-diputada-sara-feliz-diaz-agasaja-a-periodistas-y-comunicadores-de",
     "createdAt": "2026-12-21T08:42:03.988Z",
     "publishedAt": "2026-12-21T03:14:04.000Z",
     "updatedAt": "2026-12-21T08:42:03.988Z",
@@ -35,6 +79,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Diputada Sara Féliz Díaz agasaja a periodistas y comunicadores de Barahona",
+    "summary": "La diputada del PRM por Barahona, Sara Féliz Díaz, encabezó un compartir navideño con periodistas y comunicadores de la provincia, según Diario Digital Barahona. Durante el encuentro ofreció una cena, realizó rifas y entregó canastas navideñas, y deseó a los presentes una feliz Navidad y un próspero 2027. La actividad se realizó en D' Chovi Buffet Restaurante.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -51,10 +97,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/diputada-sara-feliz-diaz-agasaja.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Diputada Sara Féliz Díaz agasaja a periodistas y comunicadores de Barahona",
-    "summary": "La diputada del PRM por Barahona, Sara Féliz Díaz, encabezó un compartir navideño con periodistas y comunicadores de la provincia, según Diario Digital Barahona. Durante el encuentro ofreció una cena, realizó rifas y entregó canastas navideñas, y deseó a los presentes una feliz Navidad y un próspero 2027. La actividad se realizó en D' Chovi Buffet Restaurante.",
-    "slug": "2026-12-20-diputada-sara-feliz-diaz-agasaja-a-periodistas-y-comunicadores-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-20-f6d827b3",
