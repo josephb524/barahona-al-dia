@@ -31,6 +31,7 @@
   },
   {
     "id": "2026-12-20-73705f77",
+    "slug": "2026-12-20-alcaldia-de-polo-y-dasac-entregan-alimentos-por-navidad-en-varias",
     "createdAt": "2026-12-20T22:41:49.298Z",
     "publishedAt": "2026-12-20T20:32:09.000Z",
     "updatedAt": "2026-12-20T22:41:49.298Z",
@@ -39,6 +40,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Polo",
+    "headline": "Alcaldía de Polo y DASAC entregan alimentos por Navidad en varias comunidades",
+    "summary": "La alcaldesa de Polo, Danilsa Cuevas, encabezó este domingo una jornada de distribución de raciones crudas, pollos, teleras y piernas de cerdo, con el respaldo de la DASAC, dirigida por Edgar Augusto Féliz Arbona, según Diario Digital Barahona. La actividad benefició a comunidades como Los Arroyos, Los Fondos, Las Auyamas, Los Lirios, La Lanza, Monteada Nueva, Cortico, Gajo del Toro y Puentecito. Cuevas indicó que es una costumbre anual llevar alimentos a las familias del municipio.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -55,13 +58,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/alcaldia-de-polo-y-la-dasac-despliegan.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Alcaldía de Polo y DASAC entregan alimentos por Navidad en varias comunidades",
-    "summary": "La alcaldesa de Polo, Danilsa Cuevas, encabezó este domingo una jornada de distribución de raciones crudas, pollos, teleras y piernas de cerdo, con el respaldo de la DASAC, dirigida por Edgar Augusto Féliz Arbona, según Diario Digital Barahona. La actividad benefició a comunidades como Los Arroyos, Los Fondos, Las Auyamas, Los Lirios, La Lanza, Monteada Nueva, Cortico, Gajo del Toro y Puentecito. Cuevas indicó que es una costumbre anual llevar alimentos a las familias del municipio.",
-    "slug": "2026-12-20-alcaldia-de-polo-y-dasac-entregan-alimentos-por-navidad-en-varias"
+    "lastViolations": []
   },
   {
     "id": "2026-12-20-05ebb5e7",
+    "slug": "2026-12-20-dasac-entrega-la-brisita-navidena-casa-por-casa-en-baitoita-barahona",
     "createdAt": "2026-12-20T22:41:49.298Z",
     "publishedAt": "2026-12-20T20:13:05.000Z",
     "updatedAt": "2026-12-20T22:41:49.298Z",
@@ -70,6 +71,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "DASAC entrega la \"Brisita Navideña\" casa por casa en Baitoíta, Barahona",
+    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) realizó este sábado una jornada de reparto de alimentos en el sector Baitoíta, en Barahona, según Diario Digital Barahona. Los colaboradores entregaron puerta a puerta fundas con productos de la canasta básica, teleras y golosinas navideñas. La actividad contó con el respaldo de juntas de vecinos y la supervisión de autoridades regionales y provinciales.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -86,10 +89,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/el-dasac-lleva-la-brisita-navidena-casa.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "DASAC entrega la \"Brisita Navideña\" casa por casa en Baitoíta, Barahona",
-    "summary": "La Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) realizó este sábado una jornada de reparto de alimentos en el sector Baitoíta, en Barahona, según Diario Digital Barahona. Los colaboradores entregaron puerta a puerta fundas con productos de la canasta básica, teleras y golosinas navideñas. La actividad contó con el respaldo de juntas de vecinos y la supervisión de autoridades regionales y provinciales.",
-    "slug": "2026-12-20-dasac-entrega-la-brisita-navidena-casa-por-casa-en-baitoita-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-20-ab722b42",
@@ -146,6 +146,37 @@
     },
     "needsResummary": false,
     "lastViolations": []
+  },
+  {
+    "id": "2026-12-20-82a82bad",
+    "createdAt": "2026-12-21T01:56:58.578Z",
+    "publishedAt": "2026-12-20T17:14:00.000Z",
+    "updatedAt": "2026-12-21T01:56:58.578Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Hallan cadáver de joven en estado de descomposición",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/20/hallan-cadaver-de-joven-en-estado-de-descomposicion/3754830",
+        "publishedAt": "2026-12-20T17:14:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/20/hallan-cadaver-de-joven-en-estado-de-descomposicion-9dbe0d52-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/20/hallan-cadaver-de-joven-en-estado-de-descomposicion/3754830"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy",
+      "sensitive"
+    ]
   },
   {
     "id": "2026-12-20-6f162100",
