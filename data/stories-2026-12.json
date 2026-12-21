@@ -30,6 +30,37 @@
     ]
   },
   {
+    "id": "2026-12-21-5318c246",
+    "createdAt": "2026-12-21T18:48:56.877Z",
+    "publishedAt": "2026-12-21T06:00:35.000Z",
+    "updatedAt": "2026-12-21T18:48:56.877Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Cabral",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Accidentes de tránsito en Navidad: alerta médica",
+        "url": "https://lalupadelsur.com/2026/12/21/accidentes-transito-navidad-alerta-medica/",
+        "publishedAt": "2026-12-21T06:00:35.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2024/05/emergenciahospital.jpeg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/21/accidentes-transito-navidad-alerta-medica/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Emergenciólogo pide prudencia en Navidad por accidentes y intoxicaciones",
+    "summary": "El emergenciólogo Leonardo Tavárez Morla exhortó a la población a celebrar las festividades con moderación, debido al alza de accidentes de tránsito e intoxicaciones que suele elevar la demanda hospitalaria, según La Lupa del Sur. Señaló que mezclar alcohol con la conducción, sobre todo en motocicletas sin casco, resulta peligroso. Añadió que perder la conciencia por alcohol exige atención médica inmediata y que en emergencias la prioridad depende de la gravedad del paciente, no del orden de llegada.",
+    "slug": "2026-12-21-emergenciologo-pide-prudencia-en-navidad-por-accidentes-y"
+  },
+  {
     "id": "2026-12-21-22fff3f8",
     "slug": "2026-12-21-fallece-juan-gomez-conocido-como-juan-meniao-en-barahona",
     "createdAt": "2026-12-21T08:42:03.988Z",
@@ -60,13 +91,13 @@
         "mode": "local"
       }
     ],
-    "needsResummary": false,
-    "lastViolations": [],
     "image": {
       "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif_E24X1d12u-r3xBWeKmVCiKzCV9WmwnYPeLB50ow6Kw76NirmHv9JtK1NJk69HRrJ8FIJ7hqXzFB3XZ6H_dDt0fZhKtpkdJ1wQSwV-UVXyJQlex4-ep8YnSruyBxzo272vByUw_AFKmRc-4jSBIguC3xpIiZtxoNi4PBmteWZ_OtsVbe-T2UqKb6I6A/s1200/IMG_9135.jpeg",
       "outlet": "Diario Digital Barahona",
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-fallece-juan-gomez.html"
-    }
+    },
+    "needsResummary": false,
+    "lastViolations": []
   },
   {
     "id": "2026-12-20-4030e424",
