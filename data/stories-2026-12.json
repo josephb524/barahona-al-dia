@@ -1,6 +1,192 @@
 [
   {
+    "id": "2026-12-22-fc24869b",
+    "createdAt": "2026-12-22T15:43:42.879Z",
+    "publishedAt": "2026-12-22T15:22:39.000Z",
+    "updatedAt": "2026-12-22T15:43:42.879Z",
+    "category": "Educación",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ITLA abre becas en Barahona para diplomados, cursos y talleres del 16 de diciembre al 17 de enero",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/itla-abre-becas-en-barahona-para.html",
+        "publishedAt": "2026-12-22T15:22:39.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaU-R6t_OptflFOzaaI1sXV5S84LlKDJeCI_Z1z_N5kyrYvWtyefCEBmS4IvngpuoSfL3dhatHNtKNBx-wZLcyCUQJbQ_LrJHdFknmODZaWvgLrqHPtL19EsrJi6gxY5Ngwl-qoCWFkQIk8sZ_EuhIiHV6Iz6RbTvjl3EQOoc9DFiiN4joGr99_QLIYVQ/s1200/966276568_1660557078301362_19858372114830245_n.jfif",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/itla-abre-becas-en-barahona-para.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-22-ef17ffdb",
+    "createdAt": "2026-12-22T15:43:42.879Z",
+    "publishedAt": "2026-12-22T15:02:12.000Z",
+    "updatedAt": "2026-12-22T15:43:42.879Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Director del Indesur Tavito Suberví hace aporte para actividad deportiva \"Barahona Powerlftting Challenge\", organizado por Cocoló Hierro",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-director-del-indesur-tavito_01542666939.html",
+        "publishedAt": "2026-12-22T15:02:12.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJR1Se7_dnNDb3ewQxsxAHS_KBP0R4qBlSekh0UP4bcZVmdKasKNspEtfb2G5cnsJ-1Q-ExJNjfH9-cYi90dTAIvPk6hcKRxheS0xUxPLXgh3LQuRYsJ5Q-7JgaXFhwBW5k7yp5fpgoujtxACqgNVk_2kJS2elVig75-s02JSCm_j7sORnvdZHpw6s_os/s1200/964457213_18204704668381053_3060299585409253211_n.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-director-del-indesur-tavito_01542666939.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Indesur aporta a competencia de powerlifting en Barahona",
+    "summary": "El director ejecutivo del Indesur, Noel Octavio Suberví Nin, realizó un aporte económico al Barahona Powerlifting Challenge, según Diario Digital Barahona. La competencia, organizada por el gimnasio Cocoló Hierro, Cuna de Campeones, reunió a atletas masculinos y femeninos en Barahona. El evento busca impulsar el talento local en powerlifting en la región Enriquillo.",
+    "slug": "2026-12-22-indesur-aporta-a-competencia-de-powerlifting-en-barahona"
+  },
+  {
+    "id": "2026-12-22-8561aa15",
+    "createdAt": "2026-12-22T15:43:42.879Z",
+    "publishedAt": "2026-12-22T14:36:52.000Z",
+    "updatedAt": "2026-12-22T15:43:42.879Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "El Peñón",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "CON RESPALDO DE DASAC Y CHIQUI CAN: Mujeres Emprendedoras entregan fundas con raciones alimenticias a comunitarios de El Peñón",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/con-respaldo-de-dasac-y-chiqui-can.html",
+        "publishedAt": "2026-12-22T14:36:52.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieIFkoHwnkkbaOWOnGephBBVBnnR9yLFqfKDaAT4UjADFq59ddifNvjJqwX14Oymz6EycgXYL-PhTRqQ0wACSE0wmQp_dc9NMKtd6iI59vcxKc_txHMZj96y1C52jKHQEi57ZCtky0b7uTgIFExRVnFNPdgL9RKsDH3pJYycykdo6FELslE4pBCKS4A9I/s1200/watermarked_img_4498364650723774370.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/con-respaldo-de-dasac-y-chiqui-can.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Entregan raciones alimenticias a familias de El Peñón con apoyo de DASAC",
+    "summary": "Mujeres emprendedoras y la Dirección de Asistencia Social y Alimentación Comunitaria (DASAC), junto al dirigente Augusto Manuel Caraballo (Chiqui Can), repartieron raciones alimenticias a decenas de familias de El Peñón, según Diario Digital Barahona. La jornada benefició a hogares de escasos recursos. Caraballo agradeció el respaldo de DASAC y dijo que seguirán impulsando iniciativas similares en la provincia Barahona.",
+    "slug": "2026-12-22-entregan-raciones-alimenticias-a-familias-de-el-penon-con-apoyo-de"
+  },
+  {
+    "id": "2026-12-22-b9571c3e",
+    "createdAt": "2026-12-22T15:43:42.879Z",
+    "publishedAt": "2026-12-22T14:17:55.000Z",
+    "updatedAt": "2026-12-22T15:43:42.879Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: La Pastoral Social de la Catedral Nuestra Señora del Rosario celebró la décima edición de su tradicional Tarde de Té,",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-la-pastoral-social-de-la.html",
+        "publishedAt": "2026-12-22T14:17:55.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfeYO5If413XUSVCP4Lo5_KcbwqZFmX9NKcbtQ16mBS-v2EiJuHh5FaE6j9n2fuI1cSXUDfVfekKCU4gK-Gv1EazgIvVuyJd0qxvKVS7pWd2e0-pDLT0AyHTBiyZW0tCyn-gp0CeO-zElHUAPf7QFO1mGaiHoIY7XY2s55KSnzV7398maLIETMGTf4vHI/s1200/religion%20watermarked_img_17286438001839110622.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-la-pastoral-social-de-la.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Pastoral Social de la Catedral celebra décima edición de su Tarde de Té en Barahona",
+    "summary": "La Pastoral Social de la Catedral Nuestra Señora del Rosario celebró la décima edición de su tradicional Tarde de Té, un encuentro benéfico para recaudar fondos destinados a programas de asistencia a familias y personas en situación de vulnerabilidad del municipio y la región. La actividad se realizó en el jardín del templo matriz y reunió a feligreses, voluntarios y colaboradores. Los organizadores no divulgaron el monto exacto recaudado, según Diario Digital Barahona.",
+    "slug": "2026-12-22-pastoral-social-de-la-catedral-celebra-decima-edicion-de-su-tarde-de"
+  },
+  {
+    "id": "2026-12-22-763f2b91",
+    "createdAt": "2026-12-22T15:43:42.879Z",
+    "publishedAt": "2026-12-22T13:10:22.000Z",
+    "updatedAt": "2026-12-22T15:43:42.879Z",
+    "category": "Educación",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "REDIEBA reafirma su unidad institucional y reconoce la trayectoria de 15 directores en su Gala Navideña 2026",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/redieba-reafirma-su-unidad.html",
+        "publishedAt": "2026-12-22T13:10:22.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd1VvcmVJBfX-LwWymiKxQLCW1Kw6pndOf4IepgAqt1eW7sDEiPVHkFwO1yxOFKVgEstnByMr-NuHpNzJHi5xSA3kwE1GH1yJV5KK9Fsy3qZOQgthC0T6KQBHnwOThn9Vm_Ry5e5iwg9FoUQkontoXWElbYI-GrAm_osmyzY20ufvCGeaDczkQSsX4xFQ/s1200/980735597_3080693928940660_675120502952326957_n.jfif",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/redieba-reafirma-su-unidad.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "REDIEBA reconoce a 15 directores con 30 años de servicio en su Gala Navideña 2026",
+    "summary": "La Red de Directores de Centros Educativos de Barahona (REDIEBA) celebró su Gala Navideña 2026 con la asistencia de 85 directores y directoras de la Regional 01 de Educación, según Diario Digital Barahona. Durante el evento se reconoció a 15 gestores escolares por tres décadas de labor en la dirección educativa. REDIEBA agradeció a la Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) por su patrocinio del evento.",
+    "slug": "2026-12-22-redieba-reconoce-a-15-directores-con-30-anos-de-servicio-en-su-gala"
+  },
+  {
+    "id": "2026-12-22-bf48c961",
+    "createdAt": "2026-12-22T15:43:42.879Z",
+    "publishedAt": "2026-12-22T12:16:40.000Z",
+    "updatedAt": "2026-12-22T15:43:42.879Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Bahoruco",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Producción de larimar llega a 406 mil libras anuales, afirma Minería",
+        "url": "https://lalupadelsur.com/2026/12/22/produccion-larimar-406-mil-libras-anuales/",
+        "publishedAt": "2026-12-22T12:16:40.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2026/12/ejempla.jpeg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/22/produccion-larimar-406-mil-libras-anuales/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Minería reporta producción de 406 mil libras de larimar y plantea exportar excedentes",
+    "summary": "La producción de larimar en República Dominicana alcanzó las 406 mil libras este año, informó el director general de Minería, Rolando Muñoz, según La Lupa del Sur. Muñoz indicó que el volumen supera la demanda del mercado nacional y que el sector busca mercados internacionales para colocar los excedentes. La piedra se extrae en la loma Las Filipinas, en Bahoruco, La Ciénaga, provincia Barahona.",
+    "slug": "2026-12-22-mineria-reporta-produccion-de-406-mil-libras-de-larimar-y-plantea"
+  },
+  {
     "id": "2026-12-21-c154e117",
+    "slug": "2026-12-21-alcaldia-de-barahona-entrega-bonos-navidenos-a-sectores-laborales-y",
     "createdAt": "2026-12-22T07:53:40.818Z",
     "publishedAt": "2026-12-22T03:00:15.000Z",
     "updatedAt": "2026-12-22T07:53:40.818Z",
@@ -9,6 +195,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Alcaldía de Barahona entrega bonos navideños a sectores laborales y de salud",
+    "summary": "La Alcaldía Municipal de Barahona, encabezada por el alcalde Míctor Fernández, realizó una jornada de entrega de bonos navideños a diversos sectores laborales, de socorro y de inclusión social, según Diario Digital Barahona. La distribución comenzó con brigadas de Obras Públicas y personal de limpieza, y continuó con el Cuerpo de Bomberos, la comunidad de personas sordomudas y promotores de salud. El cabildo indicó que la iniciativa responde a directrices del Gobierno central para llevar la \"brisita navideña\" a las familias.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +213,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-alcalde-mictor-fernanez.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Alcaldía de Barahona entrega bonos navideños a sectores laborales y de salud",
-    "summary": "La Alcaldía Municipal de Barahona, encabezada por el alcalde Míctor Fernández, realizó una jornada de entrega de bonos navideños a diversos sectores laborales, de socorro y de inclusión social, según Diario Digital Barahona. La distribución comenzó con brigadas de Obras Públicas y personal de limpieza, y continuó con el Cuerpo de Bomberos, la comunidad de personas sordomudas y promotores de salud. El cabildo indicó que la iniciativa responde a directrices del Gobierno central para llevar la \"brisita navideña\" a las familias.",
-    "slug": "2026-12-21-alcaldia-de-barahona-entrega-bonos-navidenos-a-sectores-laborales-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-21-b06b8b60",
+    "slug": "2026-12-21-reconocen-a-familia-segura-espinosa-por-su-aporte-economico-y",
     "createdAt": "2026-12-22T07:53:40.818Z",
     "publishedAt": "2026-12-22T02:31:29.000Z",
     "updatedAt": "2026-12-22T07:53:40.818Z",
@@ -40,6 +226,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Reconocen a familia Segura Espinosa por su aporte económico y generación de empleos en Barahona",
+    "summary": "La familia Segura Espinosa, encabezada por Rafael Segura Novas e Ivelisse Espinosa, recibió un reconocimiento público en Barahona por su aporte al desarrollo económico local y la generación de empleos, según Diario Digital Barahona. El conglomerado integra empresas de servicios como Bancas 411 SPORT, Mundo Cargo Barahona y Phone Game Celulares. Se destacó su trato humanizado hacia el personal, con regalías, bonificaciones e incentivos.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,13 +244,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-e-ivelisse-familia-segura.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Reconocen a familia Segura Espinosa por su aporte económico y generación de empleos en Barahona",
-    "summary": "La familia Segura Espinosa, encabezada por Rafael Segura Novas e Ivelisse Espinosa, recibió un reconocimiento público en Barahona por su aporte al desarrollo económico local y la generación de empleos, según Diario Digital Barahona. El conglomerado integra empresas de servicios como Bancas 411 SPORT, Mundo Cargo Barahona y Phone Game Celulares. Se destacó su trato humanizado hacia el personal, con regalías, bonificaciones e incentivos.",
-    "slug": "2026-12-21-reconocen-a-familia-segura-espinosa-por-su-aporte-economico-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-21-f98c428e",
+    "slug": "2026-12-21-alcaldia-de-villa-central-entrega-regalia-pascual-a-mas-de-200",
     "createdAt": "2026-12-22T07:53:40.818Z",
     "publishedAt": "2026-12-22T02:15:33.000Z",
     "updatedAt": "2026-12-22T07:53:40.818Z",
@@ -71,6 +257,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Villa Central",
+    "headline": "Alcaldía de Villa Central entrega regalía pascual a más de 200 servidores",
+    "summary": "La Alcaldía de Villa Central, dirigida por el alcalde Hamilton Nin Connor, comenzó este miércoles el pago de la Regalía Pascual de 2026 a más de 200 empleados del cabildo, según Diario Digital Barahona. El desembolso cubre al personal administrativo, técnico y operativo, conforme al Código de Trabajo y la normativa presupuestaria vigente. Las autoridades municipales señalaron que la medida busca dinamizar el comercio y la economía local.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -87,10 +275,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/villa-central-alcalde-hamilton-nin.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Alcaldía de Villa Central entrega regalía pascual a más de 200 servidores",
-    "summary": "La Alcaldía de Villa Central, dirigida por el alcalde Hamilton Nin Connor, comenzó este miércoles el pago de la Regalía Pascual de 2026 a más de 200 empleados del cabildo, según Diario Digital Barahona. El desembolso cubre al personal administrativo, técnico y operativo, conforme al Código de Trabajo y la normativa presupuestaria vigente. Las autoridades municipales señalaron que la medida busca dinamizar el comercio y la economía local.",
-    "slug": "2026-12-21-alcaldia-de-villa-central-entrega-regalia-pascual-a-mas-de-200"
+    "lastViolations": []
   },
   {
     "id": "2026-12-21-53b34d1a",
