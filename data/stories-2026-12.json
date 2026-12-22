@@ -1,6 +1,100 @@
 [
   {
+    "id": "2026-12-21-c154e117",
+    "createdAt": "2026-12-22T07:53:40.818Z",
+    "publishedAt": "2026-12-22T03:00:15.000Z",
+    "updatedAt": "2026-12-22T07:53:40.818Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Alcalde Míctor Fernández realiza entrega de bonos navideños a diversos sectores laborales de la ciudad",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-alcalde-mictor-fernanez.html",
+        "publishedAt": "2026-12-22T03:00:15.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaoESbPIei4L37Nvaao1tgaZIOXCH9OxVCr6hcwuZuB4lx6v2rIqatHPzf2XDcdKqckl88lvgLIRrRQW78SReTMEToC8jI60vhdXnZyXWuOom4CDRhxMQdViOhKnqXJkmgJqDQjG-L2zo52Y3ERNdafVa4wSjXNqErQ7jcwTCsCIU79k-b0m8_OyzmKNI/s1200/mictor%20watermarked_img_878689955269650112.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-alcalde-mictor-fernanez.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Alcaldía de Barahona entrega bonos navideños a sectores laborales y de salud",
+    "summary": "La Alcaldía Municipal de Barahona, encabezada por el alcalde Míctor Fernández, realizó una jornada de entrega de bonos navideños a diversos sectores laborales, de socorro y de inclusión social, según Diario Digital Barahona. La distribución comenzó con brigadas de Obras Públicas y personal de limpieza, y continuó con el Cuerpo de Bomberos, la comunidad de personas sordomudas y promotores de salud. El cabildo indicó que la iniciativa responde a directrices del Gobierno central para llevar la \"brisita navideña\" a las familias.",
+    "slug": "2026-12-21-alcaldia-de-barahona-entrega-bonos-navidenos-a-sectores-laborales-y"
+  },
+  {
+    "id": "2026-12-21-b06b8b60",
+    "createdAt": "2026-12-22T07:53:40.818Z",
+    "publishedAt": "2026-12-22T02:31:29.000Z",
+    "updatedAt": "2026-12-22T07:53:40.818Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "RAFAEL E IVELISSE: Familia Segura Espinosa reciben reconocimiento por su aporte al desarrollo económico, generación de empleos y trato humanizado de sus empresas",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-e-ivelisse-familia-segura.html",
+        "publishedAt": "2026-12-22T02:31:29.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYw9z4kXiyDSG1hbHfIGt6WLv22x6mH36r68xvdNafTRSMX8_f20BFuI1Kd_oN3alpVDvN-WaVAtg1ZxB9uXqtJ4xTx9M5_RQXkN2guIJg0f6H7wBevENzrqQNCDUE4Vibmm5fy6tIq-TRlbVHvMJYIAi2-DQVVWpQsT-RevN1JsYKDCQrc6YlwrLvfbI/s1200/rafelito%20watermarked_img_12925148327552389267.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/rafael-e-ivelisse-familia-segura.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Reconocen a familia Segura Espinosa por su aporte económico y generación de empleos en Barahona",
+    "summary": "La familia Segura Espinosa, encabezada por Rafael Segura Novas e Ivelisse Espinosa, recibió un reconocimiento público en Barahona por su aporte al desarrollo económico local y la generación de empleos, según Diario Digital Barahona. El conglomerado integra empresas de servicios como Bancas 411 SPORT, Mundo Cargo Barahona y Phone Game Celulares. Se destacó su trato humanizado hacia el personal, con regalías, bonificaciones e incentivos.",
+    "slug": "2026-12-21-reconocen-a-familia-segura-espinosa-por-su-aporte-economico-y"
+  },
+  {
+    "id": "2026-12-21-f98c428e",
+    "createdAt": "2026-12-22T07:53:40.818Z",
+    "publishedAt": "2026-12-22T02:15:33.000Z",
+    "updatedAt": "2026-12-22T07:53:40.818Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "VILLA CENTRAL: Alcalde Hamilton Nin Connor realiza entrega de la regalía pascual al persona del ayuntamiento que dirige",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/villa-central-alcalde-hamilton-nin.html",
+        "publishedAt": "2026-12-22T02:15:33.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfS2Ik3hoPtjcupzZ92vYFDo7FnOKt3KB4uFVvJ71GV57UjBtyxATE6Jo7WWgTDA5BDieK883odHjR1BscqQy8ivaUrJnrQH4XGuZnMo_Ipq8UF-V4hsslrrWkAIJM8MIElXDVNe3qDDT5i0c0pS6pZekmuSzOMi261oKdWrT1Cy7Zli9FDiqc_JveQrQ/s1200/936065105_1135054149586273_8939287504468307200_n.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/villa-central-alcalde-hamilton-nin.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Alcaldía de Villa Central entrega regalía pascual a más de 200 servidores",
+    "summary": "La Alcaldía de Villa Central, dirigida por el alcalde Hamilton Nin Connor, comenzó este miércoles el pago de la Regalía Pascual de 2026 a más de 200 empleados del cabildo, según Diario Digital Barahona. El desembolso cubre al personal administrativo, técnico y operativo, conforme al Código de Trabajo y la normativa presupuestaria vigente. Las autoridades municipales señalaron que la medida busca dinamizar el comercio y la economía local.",
+    "slug": "2026-12-21-alcaldia-de-villa-central-entrega-regalia-pascual-a-mas-de-200"
+  },
+  {
     "id": "2026-12-21-53b34d1a",
+    "slug": "2026-12-21-indesur-reacondiciona-calles-de-rio-chill-y-el-alfa-tras-deterioro",
     "createdAt": "2026-12-22T01:16:34.365Z",
     "publishedAt": "2026-12-21T20:25:42.000Z",
     "updatedAt": "2026-12-22T01:16:34.365Z",
@@ -9,6 +103,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "INDESUR reacondiciona calles de Río Chill y El Alfa tras deterioro por lluvias",
+    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) dispuso el envío de equipos pesados para reacondicionar las vías de Río Chill y El Alfa, afectadas por las lluvias recientes, según Diario Digital Barahona. La disposición fue emitida por el director ejecutivo Noel Octavio Suberví Nin, quien instruyó al equipo técnico a trasladarse a las zonas. La intervención permitió restablecer la viabilidad y mejorar el tránsito en ambas localidades.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +121,40 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-interviene-y-reacondiciona.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "INDESUR reacondiciona calles de Río Chill y El Alfa tras deterioro por lluvias",
-    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) dispuso el envío de equipos pesados para reacondicionar las vías de Río Chill y El Alfa, afectadas por las lluvias recientes, según Diario Digital Barahona. La disposición fue emitida por el director ejecutivo Noel Octavio Suberví Nin, quien instruyó al equipo técnico a trasladarse a las zonas. La intervención permitió restablecer la viabilidad y mejorar el tránsito en ambas localidades.",
-    "slug": "2026-12-21-indesur-reacondiciona-calles-de-rio-chill-y-el-alfa-tras-deterioro"
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-21-5366d42e",
+    "createdAt": "2026-12-22T07:53:40.818Z",
+    "publishedAt": "2026-12-21T20:11:00.000Z",
+    "updatedAt": "2026-12-22T07:53:40.818Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "",
+        "url": "https://www.diariolibre.com/actualidad/justicia/2026/12/21/condenan-a-hombre-por-agresion-sexual-contra-una-nina-de-tres-anos/3755745",
+        "publishedAt": "2026-12-21T20:11:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2025/02/12/acusan-a-dos-mujeres-de-estafar-a-103-personas-con-viajes-a-eeuu-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/justicia/2026/12/21/condenan-a-hombre-por-agresion-sexual-contra-una-nina-de-tres-anos/3755745"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy",
+      "sensitive",
+      "sensitive",
+      "sensitive"
+    ]
   },
   {
     "id": "2026-12-21-8c169058",
@@ -62,6 +188,7 @@
   },
   {
     "id": "2026-12-21-ce1ce499",
+    "slug": "2026-12-21-denuncian-en-barahona-estafas-mediante-transferencias-bancarias",
     "createdAt": "2026-12-22T01:16:34.365Z",
     "publishedAt": "2026-12-21T17:17:00.000Z",
     "updatedAt": "2026-12-22T01:16:34.365Z",
@@ -70,6 +197,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "La Ciénaga",
+    "headline": "Denuncian en Barahona estafas mediante transferencias bancarias simuladas",
+    "summary": "Comerciantes de la provincia de Barahona reportaron ante la prensa casos de personas que, de forma presunta, obtienen mercancías simulando transferencias bancarias, según Diario Libre. Los hechos se han reportado en La Ciénaga y otros sectores del municipio. Un dueño de negocio denunció una compra de RD$8,250 cuyo pago no se reflejó, y otro reportó una operación similar por RD$7,650. La Policía Nacional no ha ofrecido una versión oficial.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -86,10 +215,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/21/comerciantes-de-barahona-denuncian-estafas-con-transferencias/3755631"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Denuncian en Barahona estafas mediante transferencias bancarias simuladas",
-    "summary": "Comerciantes de la provincia de Barahona reportaron ante la prensa casos de personas que, de forma presunta, obtienen mercancías simulando transferencias bancarias, según Diario Libre. Los hechos se han reportado en La Ciénaga y otros sectores del municipio. Un dueño de negocio denunció una compra de RD$8,250 cuyo pago no se reflejó, y otro reportó una operación similar por RD$7,650. La Policía Nacional no ha ofrecido una versión oficial.",
-    "slug": "2026-12-21-denuncian-en-barahona-estafas-mediante-transferencias-bancarias"
+    "lastViolations": []
   },
   {
     "id": "2026-12-21-0110e556",
