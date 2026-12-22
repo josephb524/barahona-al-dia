@@ -1,5 +1,92 @@
 [
   {
+    "id": "2026-12-22-6f50de39",
+    "createdAt": "2026-12-22T21:21:37.903Z",
+    "publishedAt": "2026-12-22T19:23:40.000Z",
+    "updatedAt": "2026-12-22T21:21:37.903Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "CON GRAN ALEGRÍA y gozo la feligresía de la Diócesis de Barahona, celebró la clausura del Año Jubilar 2026 “Agradecer, Celebrar y Proyectar”",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/con-gran-alegria-y-gozo-la-feligresia.html",
+        "publishedAt": "2026-12-22T19:23:40.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZ5jD_p3-zNB4ACe-vTgE0Da0wnQ-G0zkmAVhrwX4nXJ4M_4l5dFNFyW8h_Tl5mQNtwn97VgYo3hpbjOvR4aSDMOhbHDtLri12tmPqc0wkZp7ZSCnYOU9Oh1RkAcIDseKWjEZ7QlNUyrng833HmBaDA9hYFHKavfuM-I3Xt_HhqZUphTQhyQ5CqtdnQo/s1200/diocesis%20watermarked_img_16682545281212176380.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/con-gran-alegria-y-gozo-la-feligresia.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Diócesis de Barahona clausura el Año Jubilar 2026 con misa y concentración navideña",
+    "summary": "La Diócesis de Barahona celebró la clausura del Año Jubilar 2026 \"Agradecer, Celebrar y Proyectar\", según Diario Digital Barahona. La actividad incluyó una misa presidida por Monseñor Faustino Burgos Brisman, obispo de la Diócesis de Baní y Administrador Apostólico de la Diócesis de Barahona, en la catedral Nuestra Señora del Rosario el sábado 19 de diciembre. También se realizó la Concentración Navideña Diocesana con participación de parroquias y comunidades.",
+    "slug": "2026-12-22-diocesis-de-barahona-clausura-el-ano-jubilar-2026-con-misa-y"
+  },
+  {
+    "id": "2026-12-22-9a928d02",
+    "createdAt": "2026-12-22T21:21:37.903Z",
+    "publishedAt": "2026-12-22T19:12:15.000Z",
+    "updatedAt": "2026-12-22T21:21:37.903Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "DENUNCIAN abandono de área cercada en malecón de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/denuncian-abandono-de-area-cercada-en.html",
+        "publishedAt": "2026-12-22T19:12:15.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEfgxFgWI40EfgbjA_C6-4risLs0lhhKJfMr-4pOPs2hAFHCX2PXsbwG3ZoZ1oZDSjEqYMzTqf6h0nOjygSWVuFeAf1iD8srgNWtY4UW4EjaseczsKL1ExACPoAelgv4lYWT5tp0KsbkuDqUCJvZJkmg7ryNS6qcv_27IHniCV7LP5b-1174uTmUKXoIE/s1200/e78662cf-5ee4-413f-8e16-dcd8a01ab2b3-1.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/denuncian-abandono-de-area-cercada-en.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Denuncian abandono de área cercada en el malecón de Barahona",
+    "summary": "Un oyente del programa Acción Mañanera denunció el deterioro y abandono de un área del malecón de Barahona que fue cercada con zinc tras el retiro de varios establecimientos comerciales. Yirber Santana señaló que el espacio permanece oscuro y con apariencia de abandono, afectando la imagen del litoral. Pidió a la alcaldía municipal recuperar y acondicionar la zona para el disfrute ciudadano.",
+    "slug": "2026-12-22-denuncian-abandono-de-area-cercada-en-el-malecon-de-barahona"
+  },
+  {
+    "id": "2026-12-22-1350ed20",
+    "createdAt": "2026-12-22T21:21:37.903Z",
+    "publishedAt": "2026-12-22T16:41:21.000Z",
+    "updatedAt": "2026-12-22T21:21:37.903Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Cabral",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Inundaciones en Cabral por más de 12 horas de lluvias",
+        "url": "https://lalupadelsur.com/2026/12/22/lluvias-en-cabral-inundaciones-sectores/",
+        "publishedAt": "2026-12-22T16:41:21.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
     "id": "2026-12-22-fc24869b",
     "createdAt": "2026-12-22T15:43:42.879Z",
     "publishedAt": "2026-12-22T15:22:39.000Z",
@@ -31,6 +118,7 @@
   },
   {
     "id": "2026-12-22-ef17ffdb",
+    "slug": "2026-12-22-indesur-aporta-a-competencia-de-powerlifting-en-barahona",
     "createdAt": "2026-12-22T15:43:42.879Z",
     "publishedAt": "2026-12-22T15:02:12.000Z",
     "updatedAt": "2026-12-22T15:43:42.879Z",
@@ -39,6 +127,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Indesur aporta a competencia de powerlifting en Barahona",
+    "summary": "El director ejecutivo del Indesur, Noel Octavio Suberví Nin, realizó un aporte económico al Barahona Powerlifting Challenge, según Diario Digital Barahona. La competencia, organizada por el gimnasio Cocoló Hierro, Cuna de Campeones, reunió a atletas masculinos y femeninos en Barahona. El evento busca impulsar el talento local en powerlifting en la región Enriquillo.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -55,13 +145,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-director-del-indesur-tavito_01542666939.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Indesur aporta a competencia de powerlifting en Barahona",
-    "summary": "El director ejecutivo del Indesur, Noel Octavio Suberví Nin, realizó un aporte económico al Barahona Powerlifting Challenge, según Diario Digital Barahona. La competencia, organizada por el gimnasio Cocoló Hierro, Cuna de Campeones, reunió a atletas masculinos y femeninos en Barahona. El evento busca impulsar el talento local en powerlifting en la región Enriquillo.",
-    "slug": "2026-12-22-indesur-aporta-a-competencia-de-powerlifting-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-22-8561aa15",
+    "slug": "2026-12-22-entregan-raciones-alimenticias-a-familias-de-el-penon-con-apoyo-de",
     "createdAt": "2026-12-22T15:43:42.879Z",
     "publishedAt": "2026-12-22T14:36:52.000Z",
     "updatedAt": "2026-12-22T15:43:42.879Z",
@@ -70,6 +158,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "El Peñón",
+    "headline": "Entregan raciones alimenticias a familias de El Peñón con apoyo de DASAC",
+    "summary": "Mujeres emprendedoras y la Dirección de Asistencia Social y Alimentación Comunitaria (DASAC), junto al dirigente Augusto Manuel Caraballo (Chiqui Can), repartieron raciones alimenticias a decenas de familias de El Peñón, según Diario Digital Barahona. La jornada benefició a hogares de escasos recursos. Caraballo agradeció el respaldo de DASAC y dijo que seguirán impulsando iniciativas similares en la provincia Barahona.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -86,13 +176,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/con-respaldo-de-dasac-y-chiqui-can.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Entregan raciones alimenticias a familias de El Peñón con apoyo de DASAC",
-    "summary": "Mujeres emprendedoras y la Dirección de Asistencia Social y Alimentación Comunitaria (DASAC), junto al dirigente Augusto Manuel Caraballo (Chiqui Can), repartieron raciones alimenticias a decenas de familias de El Peñón, según Diario Digital Barahona. La jornada benefició a hogares de escasos recursos. Caraballo agradeció el respaldo de DASAC y dijo que seguirán impulsando iniciativas similares en la provincia Barahona.",
-    "slug": "2026-12-22-entregan-raciones-alimenticias-a-familias-de-el-penon-con-apoyo-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-22-b9571c3e",
+    "slug": "2026-12-22-pastoral-social-de-la-catedral-celebra-decima-edicion-de-su-tarde-de",
     "createdAt": "2026-12-22T15:43:42.879Z",
     "publishedAt": "2026-12-22T14:17:55.000Z",
     "updatedAt": "2026-12-22T15:43:42.879Z",
@@ -101,6 +189,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Pastoral Social de la Catedral celebra décima edición de su Tarde de Té en Barahona",
+    "summary": "La Pastoral Social de la Catedral Nuestra Señora del Rosario celebró la décima edición de su tradicional Tarde de Té, un encuentro benéfico para recaudar fondos destinados a programas de asistencia a familias y personas en situación de vulnerabilidad del municipio y la región. La actividad se realizó en el jardín del templo matriz y reunió a feligreses, voluntarios y colaboradores. Los organizadores no divulgaron el monto exacto recaudado, según Diario Digital Barahona.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -117,13 +207,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-la-pastoral-social-de-la.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Pastoral Social de la Catedral celebra décima edición de su Tarde de Té en Barahona",
-    "summary": "La Pastoral Social de la Catedral Nuestra Señora del Rosario celebró la décima edición de su tradicional Tarde de Té, un encuentro benéfico para recaudar fondos destinados a programas de asistencia a familias y personas en situación de vulnerabilidad del municipio y la región. La actividad se realizó en el jardín del templo matriz y reunió a feligreses, voluntarios y colaboradores. Los organizadores no divulgaron el monto exacto recaudado, según Diario Digital Barahona.",
-    "slug": "2026-12-22-pastoral-social-de-la-catedral-celebra-decima-edicion-de-su-tarde-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-22-763f2b91",
+    "slug": "2026-12-22-redieba-reconoce-a-15-directores-con-30-anos-de-servicio-en-su-gala",
     "createdAt": "2026-12-22T15:43:42.879Z",
     "publishedAt": "2026-12-22T13:10:22.000Z",
     "updatedAt": "2026-12-22T15:43:42.879Z",
@@ -132,6 +220,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "REDIEBA reconoce a 15 directores con 30 años de servicio en su Gala Navideña 2026",
+    "summary": "La Red de Directores de Centros Educativos de Barahona (REDIEBA) celebró su Gala Navideña 2026 con la asistencia de 85 directores y directoras de la Regional 01 de Educación, según Diario Digital Barahona. Durante el evento se reconoció a 15 gestores escolares por tres décadas de labor en la dirección educativa. REDIEBA agradeció a la Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) por su patrocinio del evento.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -148,13 +238,42 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/redieba-reafirma-su-unidad.html"
     },
     "needsResummary": false,
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-22-2d01a289",
+    "createdAt": "2026-12-22T21:21:37.903Z",
+    "publishedAt": "2026-12-22T13:02:00.000Z",
+    "updatedAt": "2026-12-22T21:21:37.903Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "El Peñón",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/22/denuncian-robos-y-dificultades-para-reportarlos-en-barahona/3756325",
+        "publishedAt": "2026-12-22T13:02:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/22/denuncian-robos-y-dificultades-para-reportarlos-en-barahona-4447eb78-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/22/denuncian-robos-y-dificultades-para-reportarlos-en-barahona/3756325"
+    },
+    "needsResummary": false,
     "lastViolations": [],
-    "headline": "REDIEBA reconoce a 15 directores con 30 años de servicio en su Gala Navideña 2026",
-    "summary": "La Red de Directores de Centros Educativos de Barahona (REDIEBA) celebró su Gala Navideña 2026 con la asistencia de 85 directores y directoras de la Regional 01 de Educación, según Diario Digital Barahona. Durante el evento se reconoció a 15 gestores escolares por tres décadas de labor en la dirección educativa. REDIEBA agradeció a la Dirección de Asistencia Social y Alimentación Comunitaria (DASAC) por su patrocinio del evento.",
-    "slug": "2026-12-22-redieba-reconoce-a-15-directores-con-30-anos-de-servicio-en-su-gala"
+    "headline": "Denuncian fallas en recepción de querellas en la Policía Nacional en Barahona",
+    "summary": "Residentes de Barahona denuncian dificultades para formalizar querellas ante la Policía Nacional por supuestas fallas en el sistema de recepción, según Diario Libre. Una profesora aseguró que no le recibieron la denuncia del asalto a sus dos hijas adolescentes, ocurrido el jueves 17 de diciembre. Un músico también afirmó que no pudo formalizar la denuncia por el robo de un saxofón. No hay versión oficial de la Policía Nacional sobre estos hechos.",
+    "slug": "2026-12-22-denuncian-fallas-en-recepcion-de-querellas-en-la-policia-nacional-en"
   },
   {
     "id": "2026-12-22-bf48c961",
+    "slug": "2026-12-22-mineria-reporta-produccion-de-406-mil-libras-de-larimar-y-plantea",
     "createdAt": "2026-12-22T15:43:42.879Z",
     "publishedAt": "2026-12-22T12:16:40.000Z",
     "updatedAt": "2026-12-22T15:43:42.879Z",
@@ -163,6 +282,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Bahoruco",
+    "headline": "Minería reporta producción de 406 mil libras de larimar y plantea exportar excedentes",
+    "summary": "La producción de larimar en República Dominicana alcanzó las 406 mil libras este año, informó el director general de Minería, Rolando Muñoz, según La Lupa del Sur. Muñoz indicó que el volumen supera la demanda del mercado nacional y que el sector busca mercados internacionales para colocar los excedentes. La piedra se extrae en la loma Las Filipinas, en Bahoruco, La Ciénaga, provincia Barahona.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -179,10 +300,7 @@
       "articleUrl": "https://lalupadelsur.com/2026/12/22/produccion-larimar-406-mil-libras-anuales/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Minería reporta producción de 406 mil libras de larimar y plantea exportar excedentes",
-    "summary": "La producción de larimar en República Dominicana alcanzó las 406 mil libras este año, informó el director general de Minería, Rolando Muñoz, según La Lupa del Sur. Muñoz indicó que el volumen supera la demanda del mercado nacional y que el sector busca mercados internacionales para colocar los excedentes. La piedra se extrae en la loma Las Filipinas, en Bahoruco, La Ciénaga, provincia Barahona.",
-    "slug": "2026-12-22-mineria-reporta-produccion-de-406-mil-libras-de-larimar-y-plantea"
+    "lastViolations": []
   },
   {
     "id": "2026-12-21-c154e117",
