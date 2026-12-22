@@ -1,5 +1,97 @@
 [
   {
+    "id": "2026-12-21-53b34d1a",
+    "createdAt": "2026-12-22T01:16:34.365Z",
+    "publishedAt": "2026-12-21T20:25:42.000Z",
+    "updatedAt": "2026-12-22T01:16:34.365Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "INDESUR interviene y reacondiciona calles de Río Chill y El Alfa afectadas por las lluvias",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-interviene-y-reacondiciona.html",
+        "publishedAt": "2026-12-21T20:25:42.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE545UqMg6YK_pXbzGzH9ftJP9-m4sMQrqBlBwkRbvrWVaI_9kHWTKqbSmEPeoruYy9-Rjfp6D6LoezB5aeDVRC5GXR_93LyGYIQrK5Zz13aIam8BK2AIDbRBQF7IJj6VlLv6UogMggGBu2-jGhJiA1HmjCNjrONG9hQawzMffS9YcAmvawsGU3xKtT-Y/s1200/tavo%20watermarked_img_16034971325451081325.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-interviene-y-reacondiciona.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "INDESUR reacondiciona calles de Río Chill y El Alfa tras deterioro por lluvias",
+    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) dispuso el envío de equipos pesados para reacondicionar las vías de Río Chill y El Alfa, afectadas por las lluvias recientes, según Diario Digital Barahona. La disposición fue emitida por el director ejecutivo Noel Octavio Suberví Nin, quien instruyó al equipo técnico a trasladarse a las zonas. La intervención permitió restablecer la viabilidad y mejorar el tránsito en ambas localidades.",
+    "slug": "2026-12-21-indesur-reacondiciona-calles-de-rio-chill-y-el-alfa-tras-deterioro"
+  },
+  {
+    "id": "2026-12-21-8c169058",
+    "createdAt": "2026-12-22T01:16:34.365Z",
+    "publishedAt": "2026-12-21T19:56:36.000Z",
+    "updatedAt": "2026-12-22T01:16:34.365Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "VILLA CENTRAL: Hallan cadáver en estado de descomposición de una joven en muelle de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/villa-central-hallan-cadaver-en-estado.html",
+        "publishedAt": "2026-12-21T19:56:36.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3aska5xGgGtJvWlRsRWKxCnKsLa1znmdmq-mHSnkvGKX6IQDbSyojk2cirqlVZNS0AGWsTaTBg1tN5NNldh_P3QZmBFOSNpobrP9MudlO1Rz7Sq4eoVGvTUzStknU2QOBTElD2NGSUkKprJTMivsAfJPJ135QChvch_NphD7yAQnxBgfp2f5mM4_XKr8/s1200/6b292fe688a7a.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/villa-central-hallan-cadaver-en-estado.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-21-ce1ce499",
+    "createdAt": "2026-12-22T01:16:34.365Z",
+    "publishedAt": "2026-12-21T17:17:00.000Z",
+    "updatedAt": "2026-12-22T01:16:34.365Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "La Ciénaga",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Comerciantes de Barahona denuncian estafas con transferencias",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/21/comerciantes-de-barahona-denuncian-estafas-con-transferencias/3755631",
+        "publishedAt": "2026-12-21T17:17:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2024/12/09/imagen-12042024-fotos-celular-en-mano---kevin-rivas-03-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/21/comerciantes-de-barahona-denuncian-estafas-con-transferencias/3755631"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Denuncian en Barahona estafas mediante transferencias bancarias simuladas",
+    "summary": "Comerciantes de la provincia de Barahona reportaron ante la prensa casos de personas que, de forma presunta, obtienen mercancías simulando transferencias bancarias, según Diario Libre. Los hechos se han reportado en La Ciénaga y otros sectores del municipio. Un dueño de negocio denunció una compra de RD$8,250 cuyo pago no se reflejó, y otro reportó una operación similar por RD$7,650. La Policía Nacional no ha ofrecido una versión oficial.",
+    "slug": "2026-12-21-denuncian-en-barahona-estafas-mediante-transferencias-bancarias"
+  },
+  {
     "id": "2026-12-21-0110e556",
     "createdAt": "2026-12-21T15:49:31.391Z",
     "publishedAt": "2026-12-21T15:41:41.000Z",
@@ -31,6 +123,7 @@
   },
   {
     "id": "2026-12-21-5318c246",
+    "slug": "2026-12-21-emergenciologo-pide-prudencia-en-navidad-por-accidentes-y",
     "createdAt": "2026-12-21T18:48:56.877Z",
     "publishedAt": "2026-12-21T06:00:35.000Z",
     "updatedAt": "2026-12-21T18:48:56.877Z",
@@ -39,6 +132,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Cabral",
+    "headline": "Emergenciólogo pide prudencia en Navidad por accidentes y intoxicaciones",
+    "summary": "El emergenciólogo Leonardo Tavárez Morla exhortó a la población a celebrar las festividades con moderación, debido al alza de accidentes de tránsito e intoxicaciones que suele elevar la demanda hospitalaria, según La Lupa del Sur. Señaló que mezclar alcohol con la conducción, sobre todo en motocicletas sin casco, resulta peligroso. Añadió que perder la conciencia por alcohol exige atención médica inmediata y que en emergencias la prioridad depende de la gravedad del paciente, no del orden de llegada.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -55,10 +150,7 @@
       "articleUrl": "https://lalupadelsur.com/2026/12/21/accidentes-transito-navidad-alerta-medica/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Emergenciólogo pide prudencia en Navidad por accidentes y intoxicaciones",
-    "summary": "El emergenciólogo Leonardo Tavárez Morla exhortó a la población a celebrar las festividades con moderación, debido al alza de accidentes de tránsito e intoxicaciones que suele elevar la demanda hospitalaria, según La Lupa del Sur. Señaló que mezclar alcohol con la conducción, sobre todo en motocicletas sin casco, resulta peligroso. Añadió que perder la conciencia por alcohol exige atención médica inmediata y que en emergencias la prioridad depende de la gravedad del paciente, no del orden de llegada.",
-    "slug": "2026-12-21-emergenciologo-pide-prudencia-en-navidad-por-accidentes-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-21-22fff3f8",
