@@ -1,5 +1,123 @@
 [
   {
+    "id": "2026-12-23-d4567dc6",
+    "createdAt": "2026-12-23T16:27:38.144Z",
+    "publishedAt": "2026-12-23T14:15:37.000Z",
+    "updatedAt": "2026-12-23T16:27:38.144Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "EXCELENTE! Gobernación Provincial y Alcaldía de Barahona llevan alegría a los barrios con tradicionales aguinaldos navideños",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/excelente-gobernacion-provincial-y.html",
+        "publishedAt": "2026-12-23T14:15:37.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWdYSVfQhJNzQ5xfwMtUJiQDxrHSdilCRkw7gcnI4E2YpKqQMdSs9GDJ2w4I6QsMWlAwHYXcclWGO312IoAsf3XLJHh8FdcfgN-OXaWaMfrMLKN2FurWIZkvZub7uqaq_BKmJkqE96W-p57veJ5pqThSLnFD1tKQA_bDK9IhCuxIPEya31hAdWwXJQsi8/s1200/oneida%20watermarked_img_2560706301332177537.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/excelente-gobernacion-provincial-y.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Gobernación y Alcaldía de Barahona llevan aguinaldos navideños a varios sectores",
+    "summary": "La Gobernación Provincial y el Ayuntamiento de Barahona organizaron recorridos de aguinaldos navideños por distintos sectores del municipio, según Diario Digital Barahona. La actividad fue encabezada por la gobernadora Oneida Féliz y el alcalde Mictor Fernández, con acompañamiento de la banda de música del Ejército de la República Dominicana. Al finalizar cada jornada se compartió chocolate caliente con pan. Féliz anunció el cierre de los recorridos e invitó a los vecinos de Mejoramiento Social (30 de Mayo) y Blanquizales a la última cita.",
+    "slug": "2026-12-23-gobernacion-y-alcaldia-de-barahona-llevan-aguinaldos-navidenos-a"
+  },
+  {
+    "id": "2026-12-23-aaba37a6",
+    "createdAt": "2026-12-23T16:27:38.144Z",
+    "publishedAt": "2026-12-23T13:43:59.000Z",
+    "updatedAt": "2026-12-23T16:27:38.144Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BELFOND ENTERPRISE lleva solidaridad navideña con entrega de kits de alimentos a familias de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/belfond-enterprise-lleva-solidaridad.html",
+        "publishedAt": "2026-12-23T13:43:59.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6iMofOPXAxoZYEiyZLdZSpzlc4NkGwDMUV9eHxbxxET0rM6MHWaN2or0uFarc5akPA8STflrpHpvZNRAKM3toB4vgYqrxK6oSvf6BehRmTPTThwIYspi2CPeBAs05Vm6a_cFyawfQh1LyeUqy4izLx2nFUZw-AKVlUgjRDFQqqkOR1bdVaqIk-FmrpTQ/s1200/belfond%20watermarked_img_16673962895054552480.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/belfond-enterprise-lleva-solidaridad.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Belfond Enterprise entrega kits de alimentos navideños en comunidades de Barahona",
+    "summary": "Belfond Enterprise realizó un operativo de entrega de kits de alimentos navideños a familias de escasos recursos en las comunidades Santa Elena, Las Filipinas y Mundito, en Barahona, según Diario Digital Barahona. La jornada fue encabezada por el gerente de la compañía, Tim Davis, junto a colaboradores y personal de seguridad. El gerente social Eduardo Ramírez indicó que la iniciativa forma parte de los programas de responsabilidad social de la empresa.",
+    "slug": "2026-12-23-belfond-enterprise-entrega-kits-de-alimentos-navidenos-en-comunidades"
+  },
+  {
+    "id": "2026-12-23-5249f5f4",
+    "createdAt": "2026-12-23T16:27:38.144Z",
+    "publishedAt": "2026-12-23T10:48:27.000Z",
+    "updatedAt": "2026-12-23T16:27:38.144Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Indomet prevé lluvias aisladas en cuatro provincias",
+        "url": "https://lalupadelsur.com/2026/12/23/indomet-lluvias-aisladas-cuatro-provincias/",
+        "publishedAt": "2026-12-23T10:48:27.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Indomet prevé lluvias débiles y aisladas en Barahona, La Altagracia, Santiago y Azua",
+    "summary": "El Instituto Dominicano de Meteorología (Indomet) pronosticó cielo mayormente despejado en gran parte del territorio nacional, con lluvias débiles y aisladas en Barahona, La Altagracia, Santiago y Azua. Según el organismo, esas precipitaciones se deberían al calor diurno y a las nubes que arrastraría el viento del este/sureste.",
+    "slug": "2026-12-23-indomet-preve-lluvias-debiles-y-aisladas-en-barahona-la-altagracia"
+  },
+  {
+    "id": "2026-12-23-d4a17448",
+    "createdAt": "2026-12-23T16:27:38.144Z",
+    "publishedAt": "2026-12-23T08:53:00.000Z",
+    "updatedAt": "2026-12-23T16:27:38.144Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Condena por violencia intrafamiliar en Barahona",
+        "url": "https://www.diariolibre.com/actualidad/justicia/2026/12/23/condena-por-violencia-intrafamiliar-en-barahona/3757040",
+        "publishedAt": "2026-12-23T08:53:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/23/condena-por-violencia-intrafamiliar-en-barahona-b5b866ea-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/justicia/2026/12/23/condena-por-violencia-intrafamiliar-en-barahona/3757040"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
     "id": "2026-12-22-2359d61b",
     "createdAt": "2026-12-23T08:37:33.995Z",
     "publishedAt": "2026-12-22T21:30:00.000Z",
