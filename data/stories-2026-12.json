@@ -1,6 +1,69 @@
 [
   {
+    "id": "2026-12-23-d6248980",
+    "createdAt": "2026-12-23T21:28:39.967Z",
+    "publishedAt": "2026-12-23T21:19:09.000Z",
+    "updatedAt": "2026-12-23T21:28:39.967Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: Comité Hospitalario de Emergencias y Desastres del HRUJM coordinan fortalecer acciones de prevención, preparación y respuesta durante festividades de Navidad y Año Nuevo",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-comite-hospitalario-de.html",
+        "publishedAt": "2026-12-23T21:19:09.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkjGuSUGMzTmMh8UNoSkJlRGlY_XpnY8r56EX_xtmkjP1Ut6rAjXo3-PPtXjRgtFnFrE4po61d246M0NNHCtnI3GKBO51LKAT3kvQmBIg3hTXldrA6Xu-eKToQOKp76zAADm3oxQU0JHzneqs8eHKsB-JhPLxOTD5lK5EAs1NFT2JFvqi3QB-sINpxX60/s1200/jenny%20hospital%20watermarked_img_4685155842007982736.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-comite-hospitalario-de.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Hospital Jaime Mota coordina plan de contingencia para Navidad y Año Nuevo",
+    "summary": "La Dirección del Hospital Regional Universitario Jaime Mota (HRUJM) se reunió con su Comité Hospitalario de Emergencias y Desastres para coordinar acciones de prevención y respuesta durante las festividades, según Diario Digital Barahona. La directora del centro, doctora Jenny Olivero, informó que el plan contempla personal médico, de enfermería y de apoyo las 24 horas, así como abastecimiento de insumos, medicamentos y camas hospitalarias. Durante el encuentro se revisaron los protocolos internos de actuación, con énfasis en la capacidad de reacción del área de emergencias.",
+    "slug": "2026-12-23-hospital-jaime-mota-coordina-plan-de-contingencia-para-navidad-y-ano"
+  },
+  {
+    "id": "2026-12-23-dd96aaac",
+    "createdAt": "2026-12-23T21:28:39.967Z",
+    "publishedAt": "2026-12-23T21:01:23.000Z",
+    "updatedAt": "2026-12-23T21:28:39.967Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "INDESUR despliega jornada de fumigación en Barahona para prevenir enfermedades transmitidas por mosquitos",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-despliega-jornada-de-fumigacion.html",
+        "publishedAt": "2026-12-23T21:01:23.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdGvbUCyf7GUhZCRx7hfT-imcM21W0TVgQ1gW-vyKQBwtXUdOuBUzt2FkV2vDfEIJuPOSNRxkT6HF8J4wcLcdJIlUr9E66bK6x7GEXTxsdzfxzKQKlTAlgGrMx15f4YHhOhFAlXw7BJkfbULNhbaev_feGkPVJfDoMsYoFvcMju6eFMwC8D8uqWr4RgnM/s1200/964704746_18204827845381053_6894165282962293438_n.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/indesur-despliega-jornada-de-fumigacion.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "INDESUR fumiga sectores de Barahona para prevenir enfermedades por mosquitos",
+    "summary": "El Instituto para el Desarrollo del Suroeste (INDESUR) ejecuta una jornada de fumigación en distintos sectores del municipio cabecera de Barahona, según Diario Digital Barahona. El director ejecutivo, Noel Octavio Suberví Nin, indicó que el objetivo es controlar la proliferación de mosquitos y reducir el riesgo de enfermedades. La entidad recomienda a los residentes tapar recipientes de agua, eliminar envases en desuso y mantener limpios patios y alrededores.",
+    "slug": "2026-12-23-indesur-fumiga-sectores-de-barahona-para-prevenir-enfermedades-por"
+  },
+  {
     "id": "2026-12-23-d4567dc6",
+    "slug": "2026-12-23-gobernacion-y-alcaldia-de-barahona-llevan-aguinaldos-navidenos-a",
     "createdAt": "2026-12-23T16:27:38.144Z",
     "publishedAt": "2026-12-23T14:15:37.000Z",
     "updatedAt": "2026-12-23T16:27:38.144Z",
@@ -9,6 +72,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Gobernación y Alcaldía de Barahona llevan aguinaldos navideños a varios sectores",
+    "summary": "La Gobernación Provincial y el Ayuntamiento de Barahona organizaron recorridos de aguinaldos navideños por distintos sectores del municipio, según Diario Digital Barahona. La actividad fue encabezada por la gobernadora Oneida Féliz y el alcalde Mictor Fernández, con acompañamiento de la banda de música del Ejército de la República Dominicana. Al finalizar cada jornada se compartió chocolate caliente con pan. Féliz anunció el cierre de los recorridos e invitó a los vecinos de Mejoramiento Social (30 de Mayo) y Blanquizales a la última cita.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +90,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/excelente-gobernacion-provincial-y.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Gobernación y Alcaldía de Barahona llevan aguinaldos navideños a varios sectores",
-    "summary": "La Gobernación Provincial y el Ayuntamiento de Barahona organizaron recorridos de aguinaldos navideños por distintos sectores del municipio, según Diario Digital Barahona. La actividad fue encabezada por la gobernadora Oneida Féliz y el alcalde Mictor Fernández, con acompañamiento de la banda de música del Ejército de la República Dominicana. Al finalizar cada jornada se compartió chocolate caliente con pan. Féliz anunció el cierre de los recorridos e invitó a los vecinos de Mejoramiento Social (30 de Mayo) y Blanquizales a la última cita.",
-    "slug": "2026-12-23-gobernacion-y-alcaldia-de-barahona-llevan-aguinaldos-navidenos-a"
+    "lastViolations": []
   },
   {
     "id": "2026-12-23-aaba37a6",
+    "slug": "2026-12-23-belfond-enterprise-entrega-kits-de-alimentos-navidenos-en-comunidades",
     "createdAt": "2026-12-23T16:27:38.144Z",
     "publishedAt": "2026-12-23T13:43:59.000Z",
     "updatedAt": "2026-12-23T16:27:38.144Z",
@@ -40,6 +103,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Belfond Enterprise entrega kits de alimentos navideños en comunidades de Barahona",
+    "summary": "Belfond Enterprise realizó un operativo de entrega de kits de alimentos navideños a familias de escasos recursos en las comunidades Santa Elena, Las Filipinas y Mundito, en Barahona, según Diario Digital Barahona. La jornada fue encabezada por el gerente de la compañía, Tim Davis, junto a colaboradores y personal de seguridad. El gerente social Eduardo Ramírez indicó que la iniciativa forma parte de los programas de responsabilidad social de la empresa.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,13 +121,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/belfond-enterprise-lleva-solidaridad.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Belfond Enterprise entrega kits de alimentos navideños en comunidades de Barahona",
-    "summary": "Belfond Enterprise realizó un operativo de entrega de kits de alimentos navideños a familias de escasos recursos en las comunidades Santa Elena, Las Filipinas y Mundito, en Barahona, según Diario Digital Barahona. La jornada fue encabezada por el gerente de la compañía, Tim Davis, junto a colaboradores y personal de seguridad. El gerente social Eduardo Ramírez indicó que la iniciativa forma parte de los programas de responsabilidad social de la empresa.",
-    "slug": "2026-12-23-belfond-enterprise-entrega-kits-de-alimentos-navidenos-en-comunidades"
+    "lastViolations": []
   },
   {
     "id": "2026-12-23-5249f5f4",
+    "slug": "2026-12-23-indomet-preve-lluvias-debiles-y-aisladas-en-barahona-la-altagracia",
     "createdAt": "2026-12-23T16:27:38.144Z",
     "publishedAt": "2026-12-23T10:48:27.000Z",
     "updatedAt": "2026-12-23T16:27:38.144Z",
@@ -71,6 +134,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Indomet prevé lluvias débiles y aisladas en Barahona, La Altagracia, Santiago y Azua",
+    "summary": "El Instituto Dominicano de Meteorología (Indomet) pronosticó cielo mayormente despejado en gran parte del territorio nacional, con lluvias débiles y aisladas en Barahona, La Altagracia, Santiago y Azua. Según el organismo, esas precipitaciones se deberían al calor diurno y a las nubes que arrastraría el viento del este/sureste.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -82,10 +147,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Indomet prevé lluvias débiles y aisladas en Barahona, La Altagracia, Santiago y Azua",
-    "summary": "El Instituto Dominicano de Meteorología (Indomet) pronosticó cielo mayormente despejado en gran parte del territorio nacional, con lluvias débiles y aisladas en Barahona, La Altagracia, Santiago y Azua. Según el organismo, esas precipitaciones se deberían al calor diurno y a las nubes que arrastraría el viento del este/sureste.",
-    "slug": "2026-12-23-indomet-preve-lluvias-debiles-y-aisladas-en-barahona-la-altagracia"
+    "lastViolations": []
   },
   {
     "id": "2026-12-23-d4a17448",
