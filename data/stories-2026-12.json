@@ -1,6 +1,38 @@
 [
   {
+    "id": "2026-12-23-1aa7d0a5",
+    "createdAt": "2026-12-24T08:38:02.281Z",
+    "publishedAt": "2026-12-24T01:46:24.000Z",
+    "updatedAt": "2026-12-24T08:38:02.281Z",
+    "category": "Gobierno y obras",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "SUPÉRATE inaugura nueva oficina de servicios en Enriquillo, Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/superate-inaugura-nueva-oficina-de.html",
+        "publishedAt": "2026-12-24T01:46:24.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0nL4V6s6kqc_rqwNQ8E1ocLKTtexx4Ssuvv6-cL-hTc_Pmj3JRm6oFwpGdqz7vAAeDXSCTtS7jQflbQbr2wl8Wv2OndB_C-ODbj4J9J57OuyG19P4_ibFEB7eVIbw5Ke3pZ-kYC9AzyfzvKLecwAoYmtPVxlPJ57ptoyDOz83rOGIaOpQkH0s43RDn50/s1200/Foto%20web%20(4).jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/superate-inaugura-nueva-oficina-de.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Supérate inaugura oficina de servicios en Enriquillo, Barahona",
+    "summary": "La Dirección de Desarrollo Social Supérate inauguró una nueva oficina de servicios en Enriquillo, Barahona, según Diario Digital Barahona. La directora general de Supérate, Mayra Jiménez, indicó que la apertura evita que las familias deban trasladarse largas distancias para ser atendidas. El alcalde de Enriquillo, Heriberto Méndez Delgado, agradeció el aporte a la comunidad. En Barahona, Supérate brinda protección social a 39,176 hogares y en Enriquillo impacta a 2,548 familias.",
+    "slug": "2026-12-23-superate-inaugura-oficina-de-servicios-en-enriquillo-barahona"
+  },
+  {
     "id": "2026-12-23-7117185b",
+    "slug": "2026-12-23-hochosen-ho-entrega-bonos-navidenos-a-madres-en-varios-sectores-de",
     "createdAt": "2026-12-24T01:45:22.324Z",
     "publishedAt": "2026-12-24T01:37:19.000Z",
     "updatedAt": "2026-12-24T01:45:22.324Z",
@@ -9,6 +41,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Hochosen Ho entrega bonos navideños a madres en varios sectores de Barahona",
+    "summary": "El dirigente político Hochosen Ho realizó este miércoles su tradicional entrega de bonos navideños a madres de Barahona, según Diario Digital Barahona. La jornada abarcó los barracones de Camboya, La Hortaliza y el barrio Enriquillo. Ho indicó que la iniciativa se realiza de manera ininterrumpida desde 2019 y que busca respaldar a las familias con mayores necesidades.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +59,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/dirigente-politico-hochosen-ho-realiza.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Hochosen Ho entrega bonos navideños a madres en varios sectores de Barahona",
-    "summary": "El dirigente político Hochosen Ho realizó este miércoles su tradicional entrega de bonos navideños a madres de Barahona, según Diario Digital Barahona. La jornada abarcó los barracones de Camboya, La Hortaliza y el barrio Enriquillo. Ho indicó que la iniciativa se realiza de manera ininterrumpida desde 2019 y que busca respaldar a las familias con mayores necesidades.",
-    "slug": "2026-12-23-hochosen-ho-entrega-bonos-navidenos-a-madres-en-varios-sectores-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-23-e4b2522a",
+    "slug": "2026-12-23-alcaldia-de-barahona-y-fundacion-cristiana-celebran-encuentro",
     "createdAt": "2026-12-24T01:45:22.324Z",
     "publishedAt": "2026-12-23T21:33:16.000Z",
     "updatedAt": "2026-12-24T01:45:22.324Z",
@@ -40,6 +72,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Fundación",
+    "headline": "Alcaldía de Barahona y fundación cristiana celebran encuentro navideño para niños",
+    "summary": "La Alcaldía Municipal de Barahona y la Fundación Cristiana Horizontes de Esperanza y Cielo Abierto celebraron el martes 22 de diciembre un encuentro navideño en la Escuela Básica Clarence Hamilton Oxley, según Diario Digital Barahona. La actividad benefició a decenas de niños y sus familias y fue encabezada por la directora de la fundación, Narda Lidia Vélez. Ambas instituciones destacaron las alianzas interinstitucionales para apoyar a los sectores más vulnerables.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,10 +90,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-alcaldia-municipal-y-fundacion.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Alcaldía de Barahona y fundación cristiana celebran encuentro navideño para niños",
-    "summary": "La Alcaldía Municipal de Barahona y la Fundación Cristiana Horizontes de Esperanza y Cielo Abierto celebraron el martes 22 de diciembre un encuentro navideño en la Escuela Básica Clarence Hamilton Oxley, según Diario Digital Barahona. La actividad benefició a decenas de niños y sus familias y fue encabezada por la directora de la fundación, Narda Lidia Vélez. Ambas instituciones destacaron las alianzas interinstitucionales para apoyar a los sectores más vulnerables.",
-    "slug": "2026-12-23-alcaldia-de-barahona-y-fundacion-cristiana-celebran-encuentro"
+    "lastViolations": []
   },
   {
     "id": "2026-12-23-d6248980",
