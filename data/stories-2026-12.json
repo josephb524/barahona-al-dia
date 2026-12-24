@@ -1,6 +1,109 @@
 [
   {
+    "id": "2026-12-24-d5d50330",
+    "createdAt": "2026-12-24T16:18:03.303Z",
+    "publishedAt": "2026-12-24T16:00:59.000Z",
+    "updatedAt": "2026-12-24T16:18:03.303Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Escasea el pollo y la libra alcanza los RD$90 en Barahona durante Nochebuena",
+        "url": "https://lalupadelsur.com/2026/12/24/escasea-el-pollo-y-la-libra-alcanza-los-rd90-en-barahona-durante-nochebuena/",
+        "publishedAt": "2026-12-24T16:00:59.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Escasea el pollo en Barahona y la libra llega a RD$90 en Nochebuena",
+    "summary": "La escasez de pollo y los precios elevados marcan la venta del producto en Barahona durante la Nochebuena, según La Lupa del Sur. El vendedor Maikel Peguero Gómez dijo que solicitó 100 unidades a sus distribuidores y solo recibió 30. La libra se comercializa hasta a RD$90 en algunos barrios, lo que genera quejas entre consumidores.",
+    "slug": "2026-12-24-escasea-el-pollo-en-barahona-y-la-libra-llega-a-rd-90-en-nochebuena"
+  },
+  {
+    "id": "2026-12-24-f7c51f3a",
+    "createdAt": "2026-12-24T16:18:03.303Z",
+    "publishedAt": "2026-12-24T14:40:45.000Z",
+    "updatedAt": "2026-12-24T16:18:03.303Z",
+    "category": "Economía",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "La libra de cerdo se vende entre RD$600 y RD$650 en el malecón de Barahona por Nochebuena",
+        "url": "https://lalupadelsur.com/2026/12/24/la-libra-de-cerdo-se-vende-entre-rd600-y-rd650-en-el-malecon-de-barahona-por-nochebuena/",
+        "publishedAt": "2026-12-24T14:40:45.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-24-b4ce1055",
+    "createdAt": "2026-12-24T16:18:03.303Z",
+    "publishedAt": "2026-12-24T12:06:06.000Z",
+    "updatedAt": "2026-12-24T16:18:03.303Z",
+    "category": "Comunidad",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Cabral",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Cabral denuncia falta de agua potable en plena Nochebuena",
+        "url": "https://lalupadelsur.com/2026/12/24/falta-agua-potable-cabral-nochebuena/",
+        "publishedAt": "2026-12-24T12:06:06.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-24-1fda6bbc",
+    "createdAt": "2026-12-24T16:18:03.303Z",
+    "publishedAt": "2026-12-24T11:18:26.000Z",
+    "updatedAt": "2026-12-24T16:18:03.303Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Punta Palma lleva varios días sin agua en víspera de Nochebuena",
+        "url": "https://lalupadelsur.com/2026/12/24/punta-palma-lleva-varios-dias-sin-agua-en-vispera-de-nochebuena/",
+        "publishedAt": "2026-12-24T11:18:26.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Residentes de Punta Palma denuncian varios días sin agua antes de Nochebuena",
+    "summary": "Residentes del sector Punta Palma, en Barahona, denunciaron a La Lupa del Sur que llevan varios días sin servicio de agua potable, lo que los obliga a comprarla para las labores domésticas y la cena del 24 de diciembre. Señalaron que no han recibido explicaciones de las autoridades sobre las causas ni información del INAPA o ASURO sobre cuándo se restablecería el suministro. Los comunitarios pidieron al INAPA una solución rápida e información oportuna.",
+    "slug": "2026-12-24-residentes-de-punta-palma-denuncian-varios-dias-sin-agua-antes-de"
+  },
+  {
     "id": "2026-12-23-1aa7d0a5",
+    "slug": "2026-12-23-superate-inaugura-oficina-de-servicios-en-enriquillo-barahona",
     "createdAt": "2026-12-24T08:38:02.281Z",
     "publishedAt": "2026-12-24T01:46:24.000Z",
     "updatedAt": "2026-12-24T08:38:02.281Z",
@@ -9,6 +112,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Supérate inaugura oficina de servicios en Enriquillo, Barahona",
+    "summary": "La Dirección de Desarrollo Social Supérate inauguró una nueva oficina de servicios en Enriquillo, Barahona, según Diario Digital Barahona. La directora general de Supérate, Mayra Jiménez, indicó que la apertura evita que las familias deban trasladarse largas distancias para ser atendidas. El alcalde de Enriquillo, Heriberto Méndez Delgado, agradeció el aporte a la comunidad. En Barahona, Supérate brinda protección social a 39,176 hogares y en Enriquillo impacta a 2,548 familias.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +130,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/superate-inaugura-nueva-oficina-de.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Supérate inaugura oficina de servicios en Enriquillo, Barahona",
-    "summary": "La Dirección de Desarrollo Social Supérate inauguró una nueva oficina de servicios en Enriquillo, Barahona, según Diario Digital Barahona. La directora general de Supérate, Mayra Jiménez, indicó que la apertura evita que las familias deban trasladarse largas distancias para ser atendidas. El alcalde de Enriquillo, Heriberto Méndez Delgado, agradeció el aporte a la comunidad. En Barahona, Supérate brinda protección social a 39,176 hogares y en Enriquillo impacta a 2,548 familias.",
-    "slug": "2026-12-23-superate-inaugura-oficina-de-servicios-en-enriquillo-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-23-7117185b",
