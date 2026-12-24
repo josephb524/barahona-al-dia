@@ -1,6 +1,32 @@
 [
   {
+    "id": "2026-12-24-9fc1aa20",
+    "createdAt": "2026-12-24T21:25:11.833Z",
+    "publishedAt": "2026-12-24T19:40:17.000Z",
+    "updatedAt": "2026-12-24T21:25:11.833Z",
+    "category": "Comunidad",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Edesur deja a oscuras Palmarito y Los Guandules víspera de Nochebuena",
+        "url": "https://lalupadelsur.com/2026/12/24/edesur-apagon-palmarito-los-guandules-nochebuena/",
+        "publishedAt": "2026-12-24T19:40:17.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
     "id": "2026-12-24-d5d50330",
+    "slug": "2026-12-24-escasea-el-pollo-en-barahona-y-la-libra-llega-a-rd-90-en-nochebuena",
     "createdAt": "2026-12-24T16:18:03.303Z",
     "publishedAt": "2026-12-24T16:00:59.000Z",
     "updatedAt": "2026-12-24T16:18:03.303Z",
@@ -9,6 +35,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Escasea el pollo en Barahona y la libra llega a RD$90 en Nochebuena",
+    "summary": "La escasez de pollo y los precios elevados marcan la venta del producto en Barahona durante la Nochebuena, según La Lupa del Sur. El vendedor Maikel Peguero Gómez dijo que solicitó 100 unidades a sus distribuidores y solo recibió 30. La libra se comercializa hasta a RD$90 en algunos barrios, lo que genera quejas entre consumidores.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -20,10 +48,37 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Escasea el pollo en Barahona y la libra llega a RD$90 en Nochebuena",
-    "summary": "La escasez de pollo y los precios elevados marcan la venta del producto en Barahona durante la Nochebuena, según La Lupa del Sur. El vendedor Maikel Peguero Gómez dijo que solicitó 100 unidades a sus distribuidores y solo recibió 30. La libra se comercializa hasta a RD$90 en algunos barrios, lo que genera quejas entre consumidores.",
-    "slug": "2026-12-24-escasea-el-pollo-en-barahona-y-la-libra-llega-a-rd-90-en-nochebuena"
+    "lastViolations": []
+  },
+  {
+    "id": "2026-12-24-7d935422",
+    "createdAt": "2026-12-24T21:25:11.833Z",
+    "publishedAt": "2026-12-24T15:52:00.000Z",
+    "updatedAt": "2026-12-24T21:25:11.833Z",
+    "category": "Salud",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Vicente Noble",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/24/muerte-de-nino-por-presunto-dengue-enluta-a-vicente-noble-barahona/3754293",
+        "publishedAt": "2026-12-24T15:52:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/04/02/mejora-vigilancia-epidemiologica-con-algoritmo-conteo-huevos-mosquito-e2e3fb1d-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/24/muerte-de-nino-por-presunto-dengue-enluta-a-vicente-noble-barahona/3754293"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
   },
   {
     "id": "2026-12-24-f7c51f3a",
@@ -49,6 +104,37 @@
     "lastViolations": [
       "copy"
     ]
+  },
+  {
+    "id": "2026-12-24-469d7ad1",
+    "createdAt": "2026-12-24T21:25:11.833Z",
+    "publishedAt": "2026-12-24T13:08:00.000Z",
+    "updatedAt": "2026-12-24T21:25:11.833Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Polo",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Nochebuena en Barahona: comerciantes reportan bajas ventas",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/nochebuena-en-barahona-comerciantes-reportan-bajas-ventas/3758073",
+        "publishedAt": "2026-12-24T13:08:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/24/nochebuena-en-barahona-comerciantes-reportan-bajas-ventas-2c61af92-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/nochebuena-en-barahona-comerciantes-reportan-bajas-ventas/3758073"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Bajas ventas y poca afluencia reportan en el mercado de Barahona en Nochebuena",
+    "summary": "Comerciantes y compradores del mercado público de Barahona calificaron las festividades de este 24 de diciembre como unas de las más tristes de los últimos años, por la falta de circulante y el bajo poder adquisitivo, según Diario Libre. María Ruiz, encargada de caja de la Pollera Cocco, dijo que las ventas están \"por el suelo\". El motoconchista Edward Vélez indicó que a las 10:00 de la mañana no había reunido 500 pesos, frente a más de 2,000 en años anteriores. Emilia Jiménez y Lucy Mañón afirmaron que no recibieron bonos navideños.",
+    "slug": "2026-12-24-bajas-ventas-y-poca-afluencia-reportan-en-el-mercado-de-barahona-en"
   },
   {
     "id": "2026-12-24-b4ce1055",
@@ -77,6 +163,7 @@
   },
   {
     "id": "2026-12-24-1fda6bbc",
+    "slug": "2026-12-24-residentes-de-punta-palma-denuncian-varios-dias-sin-agua-antes-de",
     "createdAt": "2026-12-24T16:18:03.303Z",
     "publishedAt": "2026-12-24T11:18:26.000Z",
     "updatedAt": "2026-12-24T16:18:03.303Z",
@@ -85,6 +172,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Residentes de Punta Palma denuncian varios días sin agua antes de Nochebuena",
+    "summary": "Residentes del sector Punta Palma, en Barahona, denunciaron a La Lupa del Sur que llevan varios días sin servicio de agua potable, lo que los obliga a comprarla para las labores domésticas y la cena del 24 de diciembre. Señalaron que no han recibido explicaciones de las autoridades sobre las causas ni información del INAPA o ASURO sobre cuándo se restablecería el suministro. Los comunitarios pidieron al INAPA una solución rápida e información oportuna.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -96,10 +185,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Residentes de Punta Palma denuncian varios días sin agua antes de Nochebuena",
-    "summary": "Residentes del sector Punta Palma, en Barahona, denunciaron a La Lupa del Sur que llevan varios días sin servicio de agua potable, lo que los obliga a comprarla para las labores domésticas y la cena del 24 de diciembre. Señalaron que no han recibido explicaciones de las autoridades sobre las causas ni información del INAPA o ASURO sobre cuándo se restablecería el suministro. Los comunitarios pidieron al INAPA una solución rápida e información oportuna.",
-    "slug": "2026-12-24-residentes-de-punta-palma-denuncian-varios-dias-sin-agua-antes-de"
+    "lastViolations": []
   },
   {
     "id": "2026-12-23-1aa7d0a5",
