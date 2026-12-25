@@ -26,6 +26,7 @@
   },
   {
     "id": "2026-12-24-7d3b9eed",
+    "slug": "2026-12-24-denuncian-inseguridad-en-el-malecon-de-barahona-por-actos-atribuidos",
     "createdAt": "2026-12-25T01:39:58.122Z",
     "publishedAt": "2026-12-24T17:30:00.000Z",
     "updatedAt": "2026-12-25T01:39:58.122Z",
@@ -34,6 +35,8 @@
     "attempts": 0,
     "sensitive": true,
     "place": "Barahona",
+    "headline": "Denuncian inseguridad en el malecón de Barahona por actos atribuidos a menores",
+    "summary": "Una asociación de comerciantes de Barahona denunció inseguridad en la zona del malecón por actos de vandalismo atribuidos a un grupo de menores, según Diario Libre. Un propietario de un establecimiento en el barrio La Playa indicó que los menores, de entre ocho y 11 años, dañan comercios, rompen cristales de vehículos y sustraen pertenencias. El comerciante pidió la intervención de la Policía Nacional y del organismo de protección infantil para preservar la tranquilidad de la zona.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -50,10 +53,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/comerciantes-de-barahona-denuncian-inseguridad-por-menores/3757398"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Denuncian inseguridad en el malecón de Barahona por actos atribuidos a menores",
-    "summary": "Una asociación de comerciantes de Barahona denunció inseguridad en la zona del malecón por actos de vandalismo atribuidos a un grupo de menores, según Diario Libre. Un propietario de un establecimiento en el barrio La Playa indicó que los menores, de entre ocho y 11 años, dañan comercios, rompen cristales de vehículos y sustraen pertenencias. El comerciante pidió la intervención de la Policía Nacional y del organismo de protección infantil para preservar la tranquilidad de la zona.",
-    "slug": "2026-12-24-denuncian-inseguridad-en-el-malecon-de-barahona-por-actos-atribuidos"
+    "lastViolations": []
   },
   {
     "id": "2026-12-24-d5d50330",
