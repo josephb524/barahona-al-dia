@@ -25,6 +25,37 @@
     ]
   },
   {
+    "id": "2026-12-24-7d3b9eed",
+    "createdAt": "2026-12-25T01:39:58.122Z",
+    "publishedAt": "2026-12-24T17:30:00.000Z",
+    "updatedAt": "2026-12-25T01:39:58.122Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/comerciantes-de-barahona-denuncian-inseguridad-por-menores/3757398",
+        "publishedAt": "2026-12-24T17:30:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/23/comerciantes-de-barahona-denuncian-inseguridad-por-menores-a5dbd4ab-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/comerciantes-de-barahona-denuncian-inseguridad-por-menores/3757398"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Denuncian inseguridad en el malecón de Barahona por actos atribuidos a menores",
+    "summary": "Una asociación de comerciantes de Barahona denunció inseguridad en la zona del malecón por actos de vandalismo atribuidos a un grupo de menores, según Diario Libre. Un propietario de un establecimiento en el barrio La Playa indicó que los menores, de entre ocho y 11 años, dañan comercios, rompen cristales de vehículos y sustraen pertenencias. El comerciante pidió la intervención de la Policía Nacional y del organismo de protección infantil para preservar la tranquilidad de la zona.",
+    "slug": "2026-12-24-denuncian-inseguridad-en-el-malecon-de-barahona-por-actos-atribuidos"
+  },
+  {
     "id": "2026-12-24-d5d50330",
     "slug": "2026-12-24-escasea-el-pollo-en-barahona-y-la-libra-llega-a-rd-90-en-nochebuena",
     "createdAt": "2026-12-24T16:18:03.303Z",
@@ -107,6 +138,7 @@
   },
   {
     "id": "2026-12-24-469d7ad1",
+    "slug": "2026-12-24-bajas-ventas-y-poca-afluencia-reportan-en-el-mercado-de-barahona-en",
     "createdAt": "2026-12-24T21:25:11.833Z",
     "publishedAt": "2026-12-24T13:08:00.000Z",
     "updatedAt": "2026-12-24T21:25:11.833Z",
@@ -115,6 +147,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Polo",
+    "headline": "Bajas ventas y poca afluencia reportan en el mercado de Barahona en Nochebuena",
+    "summary": "Comerciantes y compradores del mercado público de Barahona calificaron las festividades de este 24 de diciembre como unas de las más tristes de los últimos años, por la falta de circulante y el bajo poder adquisitivo, según Diario Libre. María Ruiz, encargada de caja de la Pollera Cocco, dijo que las ventas están \"por el suelo\". El motoconchista Edward Vélez indicó que a las 10:00 de la mañana no había reunido 500 pesos, frente a más de 2,000 en años anteriores. Emilia Jiménez y Lucy Mañón afirmaron que no recibieron bonos navideños.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -131,10 +165,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/nochebuena-en-barahona-comerciantes-reportan-bajas-ventas/3758073"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Bajas ventas y poca afluencia reportan en el mercado de Barahona en Nochebuena",
-    "summary": "Comerciantes y compradores del mercado público de Barahona calificaron las festividades de este 24 de diciembre como unas de las más tristes de los últimos años, por la falta de circulante y el bajo poder adquisitivo, según Diario Libre. María Ruiz, encargada de caja de la Pollera Cocco, dijo que las ventas están \"por el suelo\". El motoconchista Edward Vélez indicó que a las 10:00 de la mañana no había reunido 500 pesos, frente a más de 2,000 en años anteriores. Emilia Jiménez y Lucy Mañón afirmaron que no recibieron bonos navideños.",
-    "slug": "2026-12-24-bajas-ventas-y-poca-afluencia-reportan-en-el-mercado-de-barahona-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-24-b4ce1055",
