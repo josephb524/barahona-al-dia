@@ -1194,7 +1194,23 @@
     "https://www.diariolibre.com/actualidad/salud/2026/12/24/la-nochebuena-encuentra-calles-de-sde-abarrotadas-de-basura/3758217": "2026-12-25T01:39:58.122Z",
     "https://www.diariolibre.com/actualidad/nacional/2026/12/24/pasajeros-de-santiago-viajan-hacia-localidades-del-cibao-para-celebrar-nochebuena/3758143": "2026-12-25T01:39:58.122Z",
     "https://www.diariolibre.com/actualidad/nacional/2026/12/24/pasajeros-de-santiago-viajan-al-cibao-para-celebrar-la-nochebuena-en-familia/3758144": "2026-12-25T01:39:58.122Z",
-    "https://www.diariolibre.com/actualidad/nacional/2026/12/24/comerciantes-de-barahona-denuncian-inseguridad-por-menores/3757398": "2026-12-25T01:39:58.122Z"
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/24/comerciantes-de-barahona-denuncian-inseguridad-por-menores/3757398": "2026-12-25T01:39:58.122Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/25/coe-reporta-nueve-muertos-y-278-afectados-por-accidentes-en-navidad/3758537": "2026-12-25T16:25:12.563Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/25/cinco-menores-intoxicados-con-alcohol-en-navidad-coe-acudira-a-pgr/3758536": "2026-12-25T16:25:12.563Z",
+    "https://www.diariolibre.com/actualidad/salud/2026/12/25/enfermedades-bajo-control-en-rd-que-afectan-a-paises-desarrollados/3758520": "2026-12-25T16:25:12.563Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/25/haiti-mantiene-la-ofensiva-contra-las-bandas-en-navidad-con-apoyo/3758515": "2026-12-25T16:25:12.563Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/25/los-12-acontecimientos-que-marcaron-a-los-dominicanos-en-2026/3758503": "2026-12-25T16:25:12.563Z",
+    "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/los-mayores-decomisos-de-cocaina-en-republica-dominicana/3758500": "2026-12-25T16:25:12.563Z",
+    "https://www.diariolibre.com/actualidad/salud/2026/12/25/dengue-y-virus-respiratorios-neumologos-pediatras-alertan-en-navidad/3758466": "2026-12-25T16:25:12.563Z",
+    "https://www.diariolibre.com/actualidad/justicia/2026/12/25/tc-rechaza-incluir-la-orientacion-sexual-como-motivo-de-discriminacion/3758446": "2026-12-25T16:25:12.563Z",
+    "https://lalupadelsur.com/2026/12/25/vaguada-provocara-lluvias-en-varias-provincias-en-navidad/": "2026-12-25T16:25:12.563Z",
+    "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/accidentes-de-transito-encabezan-atenciones-medicas-por-nochebuena/3758535": "2026-12-25T16:25:12.563Z",
+    "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/barahona-registra-dos-incidentes-durante-nochebuena/3758518": "2026-12-25T16:25:12.563Z",
+    "https://lalupadelsur.com/2026/12/25/inapa-restablece-el-agua-en-cabral-tras-20-dias-de-interrupcion/": "2026-12-25T16:25:12.563Z",
+    "https://lalupadelsur.com/2026/12/25/hospital-jaime-mota-pocas-emergencias-navidad/": "2026-12-25T16:25:12.563Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/al-cuadrado-radio-show-talento-femenil.html": "2026-12-25T16:25:12.563Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/comerciantes-denuncian-robos-y.html": "2026-12-25T16:25:12.563Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/empresario-de-banca-de-loteria-es.html": "2026-12-25T16:25:12.563Z"
   },
   "spend": {
     "2026-12-04": 0.005868,
@@ -1217,7 +1233,8 @@
     "2026-12-21": 0.004032,
     "2026-12-22": 0.005369,
     "2026-12-23": 0.00376,
-    "2026-12-24": 0.004331
+    "2026-12-24": 0.004331,
+    "2026-12-25": 0.001949
   },
   "health": {
     "status": "ok",

@@ -1,5 +1,92 @@
 [
   {
+    "id": "2026-12-25-72e47c27",
+    "createdAt": "2026-12-25T16:25:12.563Z",
+    "publishedAt": "2026-12-25T13:20:45.000Z",
+    "updatedAt": "2026-12-25T16:25:12.563Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "AL CUADRADO RADIO SHOW: Talento femenil en cuatro beldades que se impusieron en 2026 y van con todo para el 2027",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/al-cuadrado-radio-show-talento-femenil.html",
+        "publishedAt": "2026-12-25T13:20:45.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1zVRu8S24xrFh3_0xpgeve3tySnJ8Q8argf0X-xZ5V_QtrpC-O0Sdy5T35KId36Eexdl-ZwE6aP9oT12oyRyI80ojylGfyJhj4SACo749N0VYmLqF3pvn8nw2zzXd_SBTBRhWpFiMn150KLEcFjT1NdghURceZvpd0NvDTDtwZCWKcp-SJnyZe19NF5o/s1200/cuadrado%20watermarked_img_6833894591704643541.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/al-cuadrado-radio-show-talento-femenil.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Al Cuadrado Radio Show destaca en 2026 con cuatro conductoras en Barahona",
+    "summary": "El espacio digital Al Cuadrado Radio Show se consolidó en 2026 como un fenómeno comunicacional en las plataformas sociales de la región Enriquillo, según Diario Digital Barahona. El programa, transmitido por Facebook, es conducido por Kilssy Méndez, Kessia Cuevas, Loribet Vargas y Ana Polanco. La publicación señala que el formato combina análisis de actualidad y entrevistas a personalidades de diversos ámbitos.",
+    "slug": "2026-12-25-al-cuadrado-radio-show-destaca-en-2026-con-cuatro-conductoras-en"
+  },
+  {
+    "id": "2026-12-25-a3f9b999",
+    "createdAt": "2026-12-25T16:25:12.563Z",
+    "publishedAt": "2026-12-25T12:40:04.000Z",
+    "updatedAt": "2026-12-25T16:25:12.563Z",
+    "category": "Salud",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Hospital Jaime Mota registra pocas emergencias en Navidad",
+        "url": "https://lalupadelsur.com/2026/12/25/hospital-jaime-mota-pocas-emergencias-navidad/",
+        "publishedAt": "2026-12-25T12:40:04.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
+    "id": "2026-12-25-a408eaf3",
+    "createdAt": "2026-12-25T16:25:12.563Z",
+    "publishedAt": "2026-12-25T11:13:00.000Z",
+    "updatedAt": "2026-12-25T16:25:12.563Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Quita Coraza",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Barahona registra dos incidentes durante Nochebuena",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/barahona-registra-dos-incidentes-durante-nochebuena/3758518",
+        "publishedAt": "2026-12-25T11:13:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/25/barahona-registra-dos-incidentes-durante-nochebuena-0e80d5bc-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/barahona-registra-dos-incidentes-durante-nochebuena/3758518"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Reportan dos incidentes en Barahona durante las festividades navideñas",
+    "summary": "El director regional de la Defensa Civil, Carlos Confidente, informó que en Barahona se registraron dos incidentes este jueves 24 de diciembre: un militar herido de bala y un motociclista accidentado. El cabo Isaac Leonardo Suero López, del Ejército de República Dominicana, sufrió una herida de bala en un tobillo cuando supuestamente limpiaba su arma de reglamento, y fue trasladado a la clínica Santo Tomás. La institución mantiene desplegados a 180 voluntarios en la provincia durante el operativo «Prevención por la Vida 360°, Navidad y Año Nuevo 2026-2027».",
+    "slug": "2026-12-25-reportan-dos-incidentes-en-barahona-durante-las-festividades-navidenas"
+  },
+  {
     "id": "2026-12-24-9fc1aa20",
     "createdAt": "2026-12-24T21:25:11.833Z",
     "publishedAt": "2026-12-24T19:40:17.000Z",
@@ -29,7 +116,7 @@
     "slug": "2026-12-24-denuncian-inseguridad-en-el-malecon-de-barahona-por-actos-atribuidos",
     "createdAt": "2026-12-25T01:39:58.122Z",
     "publishedAt": "2026-12-24T17:30:00.000Z",
-    "updatedAt": "2026-12-25T01:39:58.122Z",
+    "updatedAt": "2026-12-25T16:25:12.563Z",
     "category": "Sucesos",
     "status": "summarized",
     "attempts": 0,
@@ -45,6 +132,14 @@
         "publishedAt": "2026-12-24T17:30:00.000Z",
         "feedId": "diariolibre",
         "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/comerciantes-denuncian-robos-y.html",
+        "publishedAt": "2026-12-25T12:27:04.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
       }
     ],
     "image": {
@@ -171,7 +266,7 @@
     "id": "2026-12-24-b4ce1055",
     "createdAt": "2026-12-24T16:18:03.303Z",
     "publishedAt": "2026-12-24T12:06:06.000Z",
-    "updatedAt": "2026-12-24T16:18:03.303Z",
+    "updatedAt": "2026-12-25T16:25:12.563Z",
     "category": "Comunidad",
     "status": "guard_failed",
     "attempts": 0,
@@ -183,6 +278,14 @@
         "title": "Cabral denuncia falta de agua potable en plena Nochebuena",
         "url": "https://lalupadelsur.com/2026/12/24/falta-agua-potable-cabral-nochebuena/",
         "publishedAt": "2026-12-24T12:06:06.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      },
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Inapa restablece el agua en Cabral tras 20 días de interrupción",
+        "url": "https://lalupadelsur.com/2026/12/25/inapa-restablece-el-agua-en-cabral-tras-20-dias-de-interrupcion/",
+        "publishedAt": "2026-12-25T14:23:29.000Z",
         "feedId": "lalupadelsur",
         "mode": "filter"
       }
