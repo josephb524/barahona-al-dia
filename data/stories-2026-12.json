@@ -1,6 +1,69 @@
 [
   {
+    "id": "2026-12-25-eadc4e00",
+    "createdAt": "2026-12-25T21:29:20.404Z",
+    "publishedAt": "2026-12-25T21:26:47.000Z",
+    "updatedAt": "2026-12-25T21:29:20.404Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "SRSEN activa plan de contingencia y refuerza emergencias en la región Enriquillo por festividades de fin de año",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/srsen-activa-plan-de-contingencia-y.html",
+        "publishedAt": "2026-12-25T21:26:47.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvHtEe-vZgTG0hZzm0UEOwqphS8AeVtfY_GVoo_Llc6vVMH37vUzY27Xn8j-_BfCNCtM3DJrlGHlYOJOK3RgIhewzeDPYOqYU3OoUslKgKBl7ohooGuojfAPzITL1ro8sUHQfuNWCEBE8i6eiYVOMOM184mhpgKY4d90f3TBD0GKJ9P-gXtspsMEZ1PGk/s1200/operativo%20srs.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/srsen-activa-plan-de-contingencia-y.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "SRSEN activa plan de contingencia por festividades de fin de año en la región Enriquillo",
+    "summary": "El Servicio Regional de Salud Enriquillo (SRSEN) informó que sus establecimientos están en alerta y preparados para responder a emergencias durante las festividades de Navidad y Año Nuevo. El director del SRSEN, doctor Alfonzo Herasme, explicó que el despliegue forma parte del operativo nacional \"Prevención por la Vida 360°\". Se dispuso disponibilidad de camas hospitalarias y refuerzo de emergencias, siguiendo directrices del director ejecutivo del SNS, doctor Julio Landrón.",
+    "slug": "2026-12-25-srsen-activa-plan-de-contingencia-por-festividades-de-fin-de-ano-en"
+  },
+  {
+    "id": "2026-12-25-731a6ad7",
+    "createdAt": "2026-12-25T21:29:20.404Z",
+    "publishedAt": "2026-12-25T13:56:00.000Z",
+    "updatedAt": "2026-12-25T21:29:20.404Z",
+    "category": "Salud",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "",
+        "url": "https://www.diariolibre.com/actualidad/salud/2026/12/25/se-registra-baja-incidencia-de-emergencias-en-el-hospital-jaime-mota/3758604",
+        "publishedAt": "2026-12-25T13:56:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/25/se-registra-baja-incidencia-de-emergencias-en-el-hospital-jaime-mota-47e866e8-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/salud/2026/12/25/se-registra-baja-incidencia-de-emergencias-en-el-hospital-jaime-mota/3758604"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Hospital Jaime Mota reporta baja incidencia de emergencias durante las festividades navideñas",
+    "summary": "El Hospital Regional Universitario Jaime Mota, de Barahona, registró una baja afluencia de pacientes en el área de emergencias durante las celebraciones navideñas, según Diario Libre. Para la tarde del viernes 25 de diciembre solo se habían reportado dos adultos con intoxicación alcohólica, y en pediatría no hubo ingresos por intoxicación alcohólica o alimentaria, informó una médica de servicio. Entre los atendidos hubo pacientes con heridas cortopunzantes, cortantes, trauma craneoencefálico leve y múltiples heridas de arma blanca, además de un ciudadano haitiano referido desde Pedernales que perdió el ojo derecho.",
+    "slug": "2026-12-25-hospital-jaime-mota-reporta-baja-incidencia-de-emergencias-durante"
+  },
+  {
     "id": "2026-12-25-72e47c27",
+    "slug": "2026-12-25-al-cuadrado-radio-show-destaca-en-2026-con-cuatro-conductoras-en",
     "createdAt": "2026-12-25T16:25:12.563Z",
     "publishedAt": "2026-12-25T13:20:45.000Z",
     "updatedAt": "2026-12-25T16:25:12.563Z",
@@ -9,6 +72,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Al Cuadrado Radio Show destaca en 2026 con cuatro conductoras en Barahona",
+    "summary": "El espacio digital Al Cuadrado Radio Show se consolidó en 2026 como un fenómeno comunicacional en las plataformas sociales de la región Enriquillo, según Diario Digital Barahona. El programa, transmitido por Facebook, es conducido por Kilssy Méndez, Kessia Cuevas, Loribet Vargas y Ana Polanco. La publicación señala que el formato combina análisis de actualidad y entrevistas a personalidades de diversos ámbitos.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +90,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/al-cuadrado-radio-show-talento-femenil.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Al Cuadrado Radio Show destaca en 2026 con cuatro conductoras en Barahona",
-    "summary": "El espacio digital Al Cuadrado Radio Show se consolidó en 2026 como un fenómeno comunicacional en las plataformas sociales de la región Enriquillo, según Diario Digital Barahona. El programa, transmitido por Facebook, es conducido por Kilssy Méndez, Kessia Cuevas, Loribet Vargas y Ana Polanco. La publicación señala que el formato combina análisis de actualidad y entrevistas a personalidades de diversos ámbitos.",
-    "slug": "2026-12-25-al-cuadrado-radio-show-destaca-en-2026-con-cuatro-conductoras-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-25-a3f9b999",
@@ -56,7 +118,39 @@
     ]
   },
   {
+    "id": "2026-12-25-2f32c160",
+    "createdAt": "2026-12-25T21:29:20.404Z",
+    "publishedAt": "2026-12-25T12:34:00.000Z",
+    "updatedAt": "2026-12-25T21:29:20.404Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Vicente Noble",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Hombre de 70 años muere en incendio de vivienda en Vicente Noble",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/hombre-de-70-anos-muere-en-incendio-de-vivienda-en-vicente-noble/3758576",
+        "publishedAt": "2026-12-25T12:34:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/25/hombre-de-70-anos-muere-en-incendio-de-vivienda-en-vicente-noble-583e25d0-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/hombre-de-70-anos-muere-en-incendio-de-vivienda-en-vicente-noble/3758576"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Muere hombre de 70 años en incendio de su vivienda en Vicente Noble",
+    "summary": "Un hombre de 70 años falleció durante la madrugada de este viernes 25 de diciembre en un incendio que afectó su vivienda en el sector El Capá, en Vicente Noble, según Diario Libre. El fuego se registró alrededor de las 5:00 de la madrugada y la víctima fue hallada sin signos vitales en el baño de la residencia. Las autoridades aún no han confirmado la causa de la muerte ni el origen del siniestro.",
+    "slug": "2026-12-25-muere-hombre-de-70-anos-en-incendio-de-su-vivienda-en-vicente-noble"
+  },
+  {
     "id": "2026-12-25-a408eaf3",
+    "slug": "2026-12-25-reportan-dos-incidentes-en-barahona-durante-las-festividades-navidenas",
     "createdAt": "2026-12-25T16:25:12.563Z",
     "publishedAt": "2026-12-25T11:13:00.000Z",
     "updatedAt": "2026-12-25T16:25:12.563Z",
@@ -65,6 +159,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Quita Coraza",
+    "headline": "Reportan dos incidentes en Barahona durante las festividades navideñas",
+    "summary": "El director regional de la Defensa Civil, Carlos Confidente, informó que en Barahona se registraron dos incidentes este jueves 24 de diciembre: un militar herido de bala y un motociclista accidentado. El cabo Isaac Leonardo Suero López, del Ejército de República Dominicana, sufrió una herida de bala en un tobillo cuando supuestamente limpiaba su arma de reglamento, y fue trasladado a la clínica Santo Tomás. La institución mantiene desplegados a 180 voluntarios en la provincia durante el operativo «Prevención por la Vida 360°, Navidad y Año Nuevo 2026-2027».",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -81,10 +177,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/barahona-registra-dos-incidentes-durante-nochebuena/3758518"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Reportan dos incidentes en Barahona durante las festividades navideñas",
-    "summary": "El director regional de la Defensa Civil, Carlos Confidente, informó que en Barahona se registraron dos incidentes este jueves 24 de diciembre: un militar herido de bala y un motociclista accidentado. El cabo Isaac Leonardo Suero López, del Ejército de República Dominicana, sufrió una herida de bala en un tobillo cuando supuestamente limpiaba su arma de reglamento, y fue trasladado a la clínica Santo Tomás. La institución mantiene desplegados a 180 voluntarios en la provincia durante el operativo «Prevención por la Vida 360°, Navidad y Año Nuevo 2026-2027».",
-    "slug": "2026-12-25-reportan-dos-incidentes-en-barahona-durante-las-festividades-navidenas"
+    "lastViolations": []
   },
   {
     "id": "2026-12-24-9fc1aa20",
