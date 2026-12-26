@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-25-eadc4e00",
+    "slug": "2026-12-25-srsen-activa-plan-de-contingencia-por-festividades-de-fin-de-ano-en",
     "createdAt": "2026-12-25T21:29:20.404Z",
     "publishedAt": "2026-12-25T21:26:47.000Z",
     "updatedAt": "2026-12-25T21:29:20.404Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "SRSEN activa plan de contingencia por festividades de fin de año en la región Enriquillo",
+    "summary": "El Servicio Regional de Salud Enriquillo (SRSEN) informó que sus establecimientos están en alerta y preparados para responder a emergencias durante las festividades de Navidad y Año Nuevo. El director del SRSEN, doctor Alfonzo Herasme, explicó que el despliegue forma parte del operativo nacional \"Prevención por la Vida 360°\". Se dispuso disponibilidad de camas hospitalarias y refuerzo de emergencias, siguiendo directrices del director ejecutivo del SNS, doctor Julio Landrón.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +28,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/srsen-activa-plan-de-contingencia-y.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "SRSEN activa plan de contingencia por festividades de fin de año en la región Enriquillo",
-    "summary": "El Servicio Regional de Salud Enriquillo (SRSEN) informó que sus establecimientos están en alerta y preparados para responder a emergencias durante las festividades de Navidad y Año Nuevo. El director del SRSEN, doctor Alfonzo Herasme, explicó que el despliegue forma parte del operativo nacional \"Prevención por la Vida 360°\". Se dispuso disponibilidad de camas hospitalarias y refuerzo de emergencias, siguiendo directrices del director ejecutivo del SNS, doctor Julio Landrón.",
-    "slug": "2026-12-25-srsen-activa-plan-de-contingencia-por-festividades-de-fin-de-ano-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-25-731a6ad7",
+    "slug": "2026-12-25-hospital-jaime-mota-reporta-baja-incidencia-de-emergencias-durante",
     "createdAt": "2026-12-25T21:29:20.404Z",
     "publishedAt": "2026-12-25T13:56:00.000Z",
     "updatedAt": "2026-12-25T21:29:20.404Z",
@@ -40,6 +41,8 @@
     "attempts": 0,
     "sensitive": true,
     "place": "Enriquillo",
+    "headline": "Hospital Jaime Mota reporta baja incidencia de emergencias durante las festividades navideñas",
+    "summary": "El Hospital Regional Universitario Jaime Mota, de Barahona, registró una baja afluencia de pacientes en el área de emergencias durante las celebraciones navideñas, según Diario Libre. Para la tarde del viernes 25 de diciembre solo se habían reportado dos adultos con intoxicación alcohólica, y en pediatría no hubo ingresos por intoxicación alcohólica o alimentaria, informó una médica de servicio. Entre los atendidos hubo pacientes con heridas cortopunzantes, cortantes, trauma craneoencefálico leve y múltiples heridas de arma blanca, además de un ciudadano haitiano referido desde Pedernales que perdió el ojo derecho.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -56,10 +59,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/salud/2026/12/25/se-registra-baja-incidencia-de-emergencias-en-el-hospital-jaime-mota/3758604"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Hospital Jaime Mota reporta baja incidencia de emergencias durante las festividades navideñas",
-    "summary": "El Hospital Regional Universitario Jaime Mota, de Barahona, registró una baja afluencia de pacientes en el área de emergencias durante las celebraciones navideñas, según Diario Libre. Para la tarde del viernes 25 de diciembre solo se habían reportado dos adultos con intoxicación alcohólica, y en pediatría no hubo ingresos por intoxicación alcohólica o alimentaria, informó una médica de servicio. Entre los atendidos hubo pacientes con heridas cortopunzantes, cortantes, trauma craneoencefálico leve y múltiples heridas de arma blanca, además de un ciudadano haitiano referido desde Pedernales que perdió el ojo derecho.",
-    "slug": "2026-12-25-hospital-jaime-mota-reporta-baja-incidencia-de-emergencias-durante"
+    "lastViolations": []
   },
   {
     "id": "2026-12-25-72e47c27",
@@ -119,6 +119,7 @@
   },
   {
     "id": "2026-12-25-2f32c160",
+    "slug": "2026-12-25-muere-hombre-de-70-anos-en-incendio-de-su-vivienda-en-vicente-noble",
     "createdAt": "2026-12-25T21:29:20.404Z",
     "publishedAt": "2026-12-25T12:34:00.000Z",
     "updatedAt": "2026-12-25T21:29:20.404Z",
@@ -127,6 +128,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Vicente Noble",
+    "headline": "Muere hombre de 70 años en incendio de su vivienda en Vicente Noble",
+    "summary": "Un hombre de 70 años falleció durante la madrugada de este viernes 25 de diciembre en un incendio que afectó su vivienda en el sector El Capá, en Vicente Noble, según Diario Libre. El fuego se registró alrededor de las 5:00 de la madrugada y la víctima fue hallada sin signos vitales en el baño de la residencia. Las autoridades aún no han confirmado la causa de la muerte ni el origen del siniestro.",
     "sources": [
       {
         "outlet": "Diario Libre",
@@ -143,10 +146,7 @@
       "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/hombre-de-70-anos-muere-en-incendio-de-vivienda-en-vicente-noble/3758576"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Muere hombre de 70 años en incendio de su vivienda en Vicente Noble",
-    "summary": "Un hombre de 70 años falleció durante la madrugada de este viernes 25 de diciembre en un incendio que afectó su vivienda en el sector El Capá, en Vicente Noble, según Diario Libre. El fuego se registró alrededor de las 5:00 de la madrugada y la víctima fue hallada sin signos vitales en el baño de la residencia. Las autoridades aún no han confirmado la causa de la muerte ni el origen del siniestro.",
-    "slug": "2026-12-25-muere-hombre-de-70-anos-en-incendio-de-su-vivienda-en-vicente-noble"
+    "lastViolations": []
   },
   {
     "id": "2026-12-25-a408eaf3",
