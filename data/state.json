@@ -1236,7 +1236,9 @@
     "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/muertes-de-jovenes-en-san-pedro-de-macoris-tras-hecho-violento/3758696": "2026-12-26T01:33:15.205Z",
     "https://www.diariolibre.com/actualidad/sucesos/2026/12/25/cuerpo-de-arsenio-rodriguez-hallado-en-haras-nacionales-en-navidad/3758662": "2026-12-26T01:33:15.205Z",
     "https://www.diariolibre.com/actualidad/nacional/2026/12/25/las-provincias-con-mas-muertos-en-intercambios-de-disparos-2026/3758084": "2026-12-26T01:33:15.205Z",
-    "https://diariodigitalbarahona.blogspot.com/2026/12/que-lamentable-cuatro-miembros-de-una.html": "2026-12-26T01:33:15.205Z"
+    "https://diariodigitalbarahona.blogspot.com/2026/12/que-lamentable-cuatro-miembros-de-una.html": "2026-12-26T01:33:15.205Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/honor-la-feria-de-cali-agrupaciones.html": "2026-12-26T07:44:53.273Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/el-gran-evento-de-la-salsa-la-feria-de.html": "2026-12-26T07:44:53.273Z"
   },
   "spend": {
     "2026-12-04": 0.005868,
@@ -1260,7 +1262,8 @@
     "2026-12-22": 0.005369,
     "2026-12-23": 0.00376,
     "2026-12-24": 0.004331,
-    "2026-12-25": 0.003469
+    "2026-12-25": 0.003469,
+    "2026-12-26": 0.000199
   },
   "health": {
     "status": "ok",
