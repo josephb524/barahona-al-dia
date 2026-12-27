@@ -1,5 +1,28 @@
 [
   {
+    "id": "2026-12-27-742c3064",
+    "createdAt": "2026-12-27T16:30:28.792Z",
+    "publishedAt": "2026-12-27T15:32:30.000Z",
+    "updatedAt": "2026-12-27T16:30:28.792Z",
+    "category": "Sucesos",
+    "status": "pending",
+    "attempts": 1,
+    "sensitive": true,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "CDN",
+        "title": "",
+        "url": "https://cdn.com.do/nacionales/sobrino-hirio-de-un-disparo-a-su-tio-en-medio-de-una-discusion-en-barahona/",
+        "publishedAt": "2026-12-27T15:32:30.000Z",
+        "feedId": "cdn",
+        "mode": "tag"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": []
+  },
+  {
     "id": "2026-12-25-eadc4e00",
     "slug": "2026-12-25-srsen-activa-plan-de-contingencia-por-festividades-de-fin-de-ano-en",
     "createdAt": "2026-12-25T21:29:20.404Z",
