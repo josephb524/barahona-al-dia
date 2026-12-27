@@ -1,12 +1,43 @@
 [
   {
+    "id": "2026-12-27-059c0e40",
+    "createdAt": "2026-12-27T20:55:14.795Z",
+    "publishedAt": "2026-12-27T18:45:38.000Z",
+    "updatedAt": "2026-12-27T20:55:14.795Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "LA PUSIERON DIFÍCIL! Dirección Regional Sur P.N. retiene más de 400 motocicletas en operativos preventivos durante los últimos cuatro días en Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/la-pusieron-dificil-direccion-regional.html",
+        "publishedAt": "2026-12-27T18:45:38.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirzB2TFrBtasJx36Q_g09B4_aFY3rByrNng7jkA1kFJDsvgRzRvQyyk82dNUsfmgEhjx3cOeW4mrscmB0XdEA7f94GgkblL3Apl9yS4ZJ1LiLYSKeGwYI46P2dPubksoVg2Yklq4L-3-nuEEiXfFuSXSdc5BySEqylbxEakVPEUDjNoplrYzoOfXSbfMM/s1200/982504287_1702754178197781_3929837468898106417_n.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/la-pusieron-dificil-direccion-regional.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Policía retiene más de 400 motocicletas en operativos en Barahona",
+    "summary": "La Dirección Regional Sur de la Policía Nacional informó que, junto a la Digesett, retuvo más de 400 motocicletas durante operativos preventivos de los últimos cuatro días en Barahona. Según la institución, las retenciones responden a faltas como conducir sin placa ni documentación, chasis o motor ilegible, carreras clandestinas y manejo temerario. La Policía indicó que ya inició la entrega de los vehículos a sus propietarios, bajo cumplimiento de la normativa vigente.",
+    "slug": "2026-12-27-policia-retiene-mas-de-400-motocicletas-en-operativos-en-barahona"
+  },
+  {
     "id": "2026-12-27-742c3064",
     "createdAt": "2026-12-27T16:30:28.792Z",
     "publishedAt": "2026-12-27T15:32:30.000Z",
     "updatedAt": "2026-12-27T16:30:28.792Z",
     "category": "Sucesos",
     "status": "pending",
-    "attempts": 1,
+    "attempts": 2,
     "sensitive": true,
     "place": "Barahona",
     "sources": [
@@ -21,6 +52,36 @@
     ],
     "needsResummary": false,
     "lastViolations": []
+  },
+  {
+    "id": "2026-12-27-b0dfb5d3",
+    "createdAt": "2026-12-27T20:55:14.795Z",
+    "publishedAt": "2026-12-27T12:11:00.000Z",
+    "updatedAt": "2026-12-27T20:55:14.795Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Las Salinas",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Autoridades detienen dos hombres y ocupan drogas en Barahona",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/27/autoridades-detienen-dos-hombres-y-ocupan-drogas-en-barahona/3759417",
+        "publishedAt": "2026-12-27T12:11:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/27/autoridades-detienen-dos-hombres-y-ocupan-drogas-en-barahona-ee12b079-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/27/autoridades-detienen-dos-hombres-y-ocupan-drogas-en-barahona/3759417"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
   },
   {
     "id": "2026-12-25-eadc4e00",
