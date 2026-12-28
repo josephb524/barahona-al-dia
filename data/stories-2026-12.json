@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-28-dfc32615",
+    "slug": "2026-12-28-fallece-un-hombre-de-70-anos-durante-un-incendio-en-su-vivienda-en",
     "createdAt": "2026-12-28T16:58:38.583Z",
     "publishedAt": "2026-12-28T15:40:13.000Z",
     "updatedAt": "2026-12-28T16:58:38.583Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Vicente Noble",
+    "headline": "Fallece un hombre de 70 años durante un incendio en su vivienda en Vicente Noble",
+    "summary": "Un hombre de 70 años falleció la madrugada de este viernes 25 de diciembre tras un incendio en su residencia en el sector El Capá, en el municipio de Vicente Noble, según Diario Digital Barahona. El cuerpo fue hallado sin signos vitales en el área del baño de la vivienda. Los reportes preliminares indican que no presentaba quemaduras visibles, aunque las autoridades aún no confirman la causa clínica del deceso. El origen del incendio permanece bajo investigación.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +28,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-rd.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Fallece un hombre de 70 años durante un incendio en su vivienda en Vicente Noble",
-    "summary": "Un hombre de 70 años falleció la madrugada de este viernes 25 de diciembre tras un incendio en su residencia en el sector El Capá, en el municipio de Vicente Noble, según Diario Digital Barahona. El cuerpo fue hallado sin signos vitales en el área del baño de la vivienda. Los reportes preliminares indican que no presentaba quemaduras visibles, aunque las autoridades aún no confirman la causa clínica del deceso. El origen del incendio permanece bajo investigación.",
-    "slug": "2026-12-28-fallece-un-hombre-de-70-anos-durante-un-incendio-en-su-vivienda-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-27-c751eb40",
