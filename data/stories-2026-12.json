@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-27-059c0e40",
+    "slug": "2026-12-27-policia-retiene-mas-de-400-motocicletas-en-operativos-en-barahona",
     "createdAt": "2026-12-27T20:55:14.795Z",
     "publishedAt": "2026-12-27T18:45:38.000Z",
     "updatedAt": "2026-12-27T20:55:14.795Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Policía retiene más de 400 motocicletas en operativos en Barahona",
+    "summary": "La Dirección Regional Sur de la Policía Nacional informó que, junto a la Digesett, retuvo más de 400 motocicletas durante operativos preventivos de los últimos cuatro días en Barahona. Según la institución, las retenciones responden a faltas como conducir sin placa ni documentación, chasis o motor ilegible, carreras clandestinas y manejo temerario. La Policía indicó que ya inició la entrega de los vehículos a sus propietarios, bajo cumplimiento de la normativa vigente.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +28,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/la-pusieron-dificil-direccion-regional.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Policía retiene más de 400 motocicletas en operativos en Barahona",
-    "summary": "La Dirección Regional Sur de la Policía Nacional informó que, junto a la Digesett, retuvo más de 400 motocicletas durante operativos preventivos de los últimos cuatro días en Barahona. Según la institución, las retenciones responden a faltas como conducir sin placa ni documentación, chasis o motor ilegible, carreras clandestinas y manejo temerario. La Policía indicó que ya inició la entrega de los vehículos a sus propietarios, bajo cumplimiento de la normativa vigente.",
-    "slug": "2026-12-27-policia-retiene-mas-de-400-motocicletas-en-operativos-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-27-742c3064",
@@ -36,8 +36,8 @@
     "publishedAt": "2026-12-27T15:32:30.000Z",
     "updatedAt": "2026-12-27T16:30:28.792Z",
     "category": "Sucesos",
-    "status": "pending",
-    "attempts": 2,
+    "status": "gave_up",
+    "attempts": 3,
     "sensitive": true,
     "place": "Barahona",
     "sources": [
