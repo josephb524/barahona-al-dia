@@ -1,5 +1,36 @@
 [
   {
+    "id": "2026-12-27-c751eb40",
+    "createdAt": "2026-12-28T07:55:30.073Z",
+    "publishedAt": "2026-12-28T01:31:21.000Z",
+    "updatedAt": "2026-12-28T07:55:30.073Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "MANUEL BOLÍVAR PÉREZ: Momentos de calidad y calidez, en el encuentro de barahoneros de la diáspora y residentes.",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/manuel-bolivar-perez-momentos-de.html",
+        "publishedAt": "2026-12-28T01:31:21.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxgg6EwuInA5r6UJCh4RCDND4Ucl0UEtsbfUaxxB_u8WXi6wluwdjJmU2iroSA8kQ5paDyFp17DVuKJpylw2cJaXoCE68BXqOPuHAgIxywOyaPd_nAp6eolHZ2t6WQCU4nv71r2f9cQRuYP3cPKRQVZPpyGSO6x1PbxCOfJ6WQDlJO6as1PNQ9z5bIKQ/s1200/FOTO%20ENCUENTRO%20COBO%202026.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/manuel-bolivar-perez-momentos-de.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Barahoneros de la diáspora y residentes se reencuentran en Cobo Country Club",
+    "summary": "El pasado sábado 26 de este mes de diciembre se celebró en Cobo Country Club un encuentro entre barahoneros de la diáspora y residentes, promovido por Francisco Batista, conocido como Tintico, según Diario Digital Barahona. La actividad incluyó un intercambio de dominó, karaoke y la entrega de medallas a los asistentes. También contó con la presencia de seguidores del programa radial Acción Mañanera y de Lino Gómez Pérez, su hilo conductor.",
+    "slug": "2026-12-27-barahoneros-de-la-diaspora-y-residentes-se-reencuentran-en-cobo"
+  },
+  {
     "id": "2026-12-27-059c0e40",
     "slug": "2026-12-27-policia-retiene-mas-de-400-motocicletas-en-operativos-en-barahona",
     "createdAt": "2026-12-27T20:55:14.795Z",
