@@ -1,6 +1,38 @@
 [
   {
+    "id": "2026-12-28-dfc32615",
+    "createdAt": "2026-12-28T16:58:38.583Z",
+    "publishedAt": "2026-12-28T15:40:13.000Z",
+    "updatedAt": "2026-12-28T16:58:38.583Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Vicente Noble",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ADULTO MAYOR fallece durante incendio en vivienda",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-rd.html",
+        "publishedAt": "2026-12-28T15:40:13.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhh9ShWy00eUKcZiAy9JK_dYHvZYRrWnVFDbFWAcexH6K8vjUNGoxSiAQ6hg_hdx3nB9tP_PsJ4jTpBB1ggTGYq7Hnz46abDf4m5zTguHFfraYxKE95TCYVQT1eHn7PNy0yua3T3cVNd45vJNTJ4TODLS-UyKbR-rnDJQzQe_-Y7x7kz0btYoSQhUolC5A/s1200/1002978767-1.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-rd.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Fallece un hombre de 70 años durante un incendio en su vivienda en Vicente Noble",
+    "summary": "Un hombre de 70 años falleció la madrugada de este viernes 25 de diciembre tras un incendio en su residencia en el sector El Capá, en el municipio de Vicente Noble, según Diario Digital Barahona. El cuerpo fue hallado sin signos vitales en el área del baño de la vivienda. Los reportes preliminares indican que no presentaba quemaduras visibles, aunque las autoridades aún no confirman la causa clínica del deceso. El origen del incendio permanece bajo investigación.",
+    "slug": "2026-12-28-fallece-un-hombre-de-70-anos-durante-un-incendio-en-su-vivienda-en"
+  },
+  {
     "id": "2026-12-27-c751eb40",
+    "slug": "2026-12-27-barahoneros-de-la-diaspora-y-residentes-se-reencuentran-en-cobo",
     "createdAt": "2026-12-28T07:55:30.073Z",
     "publishedAt": "2026-12-28T01:31:21.000Z",
     "updatedAt": "2026-12-28T07:55:30.073Z",
@@ -9,6 +41,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Barahoneros de la diáspora y residentes se reencuentran en Cobo Country Club",
+    "summary": "El pasado sábado 26 de este mes de diciembre se celebró en Cobo Country Club un encuentro entre barahoneros de la diáspora y residentes, promovido por Francisco Batista, conocido como Tintico, según Diario Digital Barahona. La actividad incluyó un intercambio de dominó, karaoke y la entrega de medallas a los asistentes. También contó con la presencia de seguidores del programa radial Acción Mañanera y de Lino Gómez Pérez, su hilo conductor.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +59,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/manuel-bolivar-perez-momentos-de.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Barahoneros de la diáspora y residentes se reencuentran en Cobo Country Club",
-    "summary": "El pasado sábado 26 de este mes de diciembre se celebró en Cobo Country Club un encuentro entre barahoneros de la diáspora y residentes, promovido por Francisco Batista, conocido como Tintico, según Diario Digital Barahona. La actividad incluyó un intercambio de dominó, karaoke y la entrega de medallas a los asistentes. También contó con la presencia de seguidores del programa radial Acción Mañanera y de Lino Gómez Pérez, su hilo conductor.",
-    "slug": "2026-12-27-barahoneros-de-la-diaspora-y-residentes-se-reencuentran-en-cobo"
+    "lastViolations": []
   },
   {
     "id": "2026-12-27-059c0e40",
