@@ -1,5 +1,128 @@
 [
   {
+    "id": "2026-12-28-12328e50",
+    "createdAt": "2026-12-29T02:17:12.771Z",
+    "publishedAt": "2026-12-29T01:40:35.000Z",
+    "updatedAt": "2026-12-29T02:17:12.771Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "CUERPO DE BOMBEROS DE BARAHONA informa sobre el incendio ocurrido en sector Pueblo Nuevo el pasado sábado a las 3:00 de la madrugada",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/cuerpo-de-bomberos-de-barahona-informa.html",
+        "publishedAt": "2026-12-29T01:40:35.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgH8x9lB1JDy8KekxKALDJ6wVEnlUIcUT5Qoiq8TIZDbr3REu01hB9-vEDubVx19TfL3U63qCf1CbSjG5D88tL1Wa8fqNd1_s8YgcXcXadh7fxYj5XkV_1TO9jVe0ixkDu_JIruh5uUtrNU4E9Xyy484BsNOIYL51ROkJBZ3N6Qh4eMsQp8jDN5VAiX9ks/s1200/N4.jpg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/cuerpo-de-bomberos-de-barahona-informa.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Bomberos sofocan incendio estructural en Barahona sin personas lesionadas",
+    "summary": "El Cuerpo de Bomberos de Barahona informó que la madrugada del sábado 26 de diciembre acudió a un incendio estructural en el sector Pueblo Nuevo, en la calle 2, cerca de la panadería de Chocha. El siniestro fue sofocado sin personas lesionadas y, según la inspección preliminar, fue provocado por un cortocircuito interno. Las labores concluyeron a las 3:21 a. m.",
+    "slug": "2026-12-28-bomberos-sofocan-incendio-estructural-en-barahona-sin-personas"
+  },
+  {
+    "id": "2026-12-28-a79ca38d",
+    "createdAt": "2026-12-29T02:17:12.771Z",
+    "publishedAt": "2026-12-29T00:50:13.000Z",
+    "updatedAt": "2026-12-29T02:17:12.771Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*POLICIA NACIONAL informa apresa a hombre en posesión de arma de fuego ilegal durante operativos en Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-apresa-hombre.html",
+        "publishedAt": "2026-12-29T00:50:13.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-cnMK8JU4gQilbn50_mzeKE4YwMtI3sUNDi1LDRShay57XZ01PX7JwpBY0VL5240UzTe-YfXlv287q-seP0na4H6owU0yBtInogZs8abHwVqxZFLx9RaG7E4mQl5Dplok2TIRxe-rDy2shlyp3iLwK-y0TfLU-HDsR7xFMPkYeiZRX4gsfI6N5AraOH8/s1200/f4849895-b5bc-4833-8575-45c1d47d89e4.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-apresa-hombre.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Policía apresa a un hombre con una pistola ilegal en Barahona",
+    "summary": "La Policía Nacional informó que detuvo a un hombre en el sector Los Gandules, en Barahona, durante operativos preventivos. Según el reporte, al detenido se le ocupó una pistola Glock calibre 9 mm con tres cápsulas, sin la documentación correspondiente. El detenido y el arma serán puestos a disposición del Ministerio Público.",
+    "slug": "2026-12-28-policia-apresa-a-un-hombre-con-una-pistola-ilegal-en-barahona"
+  },
+  {
+    "id": "2026-12-28-93f0d1a6",
+    "createdAt": "2026-12-29T02:17:12.771Z",
+    "publishedAt": "2026-12-28T19:31:22.000Z",
+    "updatedAt": "2026-12-29T02:17:12.771Z",
+    "category": "Cultura",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "03 DE ENERO, MALECÓN BARAHONA: Shadow Blow y Daniel Segura encabezarán las Fiestas de Año Nuevo, desde las 7:00 de la noche",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/03-de-enero-malecon-barahona-shadow.html",
+        "publishedAt": "2026-12-28T19:31:22.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGMYKSzdxN4vMhlOq4qageToO7o3vvrdgP_U4FCO_uYjF_67Yz1limATWAy_P7qzqMpXNe6GOPpMrRumou7yYvDUVj1uTNBQZ4Bv0IhmQKpHkr3irxBnK-yn55Gyf8hW2-mJ_HiNmkiwIKO-kNcl6hExwdRpmScd7TRQvkpx73mjAYQvx6LIMd7wUsvBM/s1200/daniel.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/03-de-enero-malecon-barahona-shadow.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Shadow Blow y Daniel Segura encabezarán las Fiestas de Año Nuevo en el malecón de Barahona",
+    "summary": "El malecón de Barahona acogerá las Fiestas del Nuevo Año el domingo 3 de enero, a partir de las 7:00 p. m., con las actuaciones de Shadow Blow y Daniel Segura, según Diario Digital Barahona. La jornada artística es gratuita y cuenta con el respaldo de la Presidencia de la República Dominicana, Fedomu, la Liga Municipal Dominicana y la Alcaldía de Barahona, y es promocionada por WZS Events.",
+    "slug": "2026-12-28-shadow-blow-y-daniel-segura-encabezaran-las-fiestas-de-ano-nuevo-en"
+  },
+  {
+    "id": "2026-12-28-0fe38ed8",
+    "createdAt": "2026-12-29T02:17:12.771Z",
+    "publishedAt": "2026-12-28T16:25:00.000Z",
+    "updatedAt": "2026-12-29T02:17:12.771Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Paraíso",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Muerte de joven en accidente tractor agrícola en Oviedo",
+        "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/28/muerte-de-joven-en-accidente-tractor-agricola-en-oviedo/3760525",
+        "publishedAt": "2026-12-28T16:25:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/28/muerte-de-joven-en-accidente-tractor-agricola-en-oviedo-06839573-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/sucesos/2026/12/28/muerte-de-joven-en-accidente-tractor-agricola-en-oviedo/3760525"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
     "id": "2026-12-28-dfc32615",
     "slug": "2026-12-28-fallece-un-hombre-de-70-anos-durante-un-incendio-en-su-vivienda-en",
     "createdAt": "2026-12-28T16:58:38.583Z",
