@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-28-12328e50",
+    "slug": "2026-12-28-bomberos-sofocan-incendio-estructural-en-barahona-sin-personas",
     "createdAt": "2026-12-29T02:17:12.771Z",
     "publishedAt": "2026-12-29T01:40:35.000Z",
     "updatedAt": "2026-12-29T02:17:12.771Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Bomberos sofocan incendio estructural en Barahona sin personas lesionadas",
+    "summary": "El Cuerpo de Bomberos de Barahona informó que la madrugada del sábado 26 de diciembre acudió a un incendio estructural en el sector Pueblo Nuevo, en la calle 2, cerca de la panadería de Chocha. El siniestro fue sofocado sin personas lesionadas y, según la inspección preliminar, fue provocado por un cortocircuito interno. Las labores concluyeron a las 3:21 a. m.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,13 +28,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/cuerpo-de-bomberos-de-barahona-informa.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Bomberos sofocan incendio estructural en Barahona sin personas lesionadas",
-    "summary": "El Cuerpo de Bomberos de Barahona informó que la madrugada del sábado 26 de diciembre acudió a un incendio estructural en el sector Pueblo Nuevo, en la calle 2, cerca de la panadería de Chocha. El siniestro fue sofocado sin personas lesionadas y, según la inspección preliminar, fue provocado por un cortocircuito interno. Las labores concluyeron a las 3:21 a. m.",
-    "slug": "2026-12-28-bomberos-sofocan-incendio-estructural-en-barahona-sin-personas"
+    "lastViolations": []
   },
   {
     "id": "2026-12-28-a79ca38d",
+    "slug": "2026-12-28-policia-apresa-a-un-hombre-con-una-pistola-ilegal-en-barahona",
     "createdAt": "2026-12-29T02:17:12.771Z",
     "publishedAt": "2026-12-29T00:50:13.000Z",
     "updatedAt": "2026-12-29T02:17:12.771Z",
@@ -40,6 +41,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Policía apresa a un hombre con una pistola ilegal en Barahona",
+    "summary": "La Policía Nacional informó que detuvo a un hombre en el sector Los Gandules, en Barahona, durante operativos preventivos. Según el reporte, al detenido se le ocupó una pistola Glock calibre 9 mm con tres cápsulas, sin la documentación correspondiente. El detenido y el arma serán puestos a disposición del Ministerio Público.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -56,13 +59,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-informa-apresa-hombre.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Policía apresa a un hombre con una pistola ilegal en Barahona",
-    "summary": "La Policía Nacional informó que detuvo a un hombre en el sector Los Gandules, en Barahona, durante operativos preventivos. Según el reporte, al detenido se le ocupó una pistola Glock calibre 9 mm con tres cápsulas, sin la documentación correspondiente. El detenido y el arma serán puestos a disposición del Ministerio Público.",
-    "slug": "2026-12-28-policia-apresa-a-un-hombre-con-una-pistola-ilegal-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-28-93f0d1a6",
+    "slug": "2026-12-28-shadow-blow-y-daniel-segura-encabezaran-las-fiestas-de-ano-nuevo-en",
     "createdAt": "2026-12-29T02:17:12.771Z",
     "publishedAt": "2026-12-28T19:31:22.000Z",
     "updatedAt": "2026-12-29T02:17:12.771Z",
@@ -71,6 +72,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Shadow Blow y Daniel Segura encabezarán las Fiestas de Año Nuevo en el malecón de Barahona",
+    "summary": "El malecón de Barahona acogerá las Fiestas del Nuevo Año el domingo 3 de enero, a partir de las 7:00 p. m., con las actuaciones de Shadow Blow y Daniel Segura, según Diario Digital Barahona. La jornada artística es gratuita y cuenta con el respaldo de la Presidencia de la República Dominicana, Fedomu, la Liga Municipal Dominicana y la Alcaldía de Barahona, y es promocionada por WZS Events.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -87,10 +90,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/03-de-enero-malecon-barahona-shadow.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Shadow Blow y Daniel Segura encabezarán las Fiestas de Año Nuevo en el malecón de Barahona",
-    "summary": "El malecón de Barahona acogerá las Fiestas del Nuevo Año el domingo 3 de enero, a partir de las 7:00 p. m., con las actuaciones de Shadow Blow y Daniel Segura, según Diario Digital Barahona. La jornada artística es gratuita y cuenta con el respaldo de la Presidencia de la República Dominicana, Fedomu, la Liga Municipal Dominicana y la Alcaldía de Barahona, y es promocionada por WZS Events.",
-    "slug": "2026-12-28-shadow-blow-y-daniel-segura-encabezaran-las-fiestas-de-ano-nuevo-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-28-0fe38ed8",
