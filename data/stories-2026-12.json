@@ -1,5 +1,156 @@
 [
   {
+    "id": "2026-12-29-db8c724b",
+    "createdAt": "2026-12-29T17:50:26.871Z",
+    "publishedAt": "2026-12-29T14:17:00.000Z",
+    "updatedAt": "2026-12-29T17:50:26.871Z",
+    "category": "Deportes",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "BARAHONA: JPD pasa a la gran final del Torneo de Baloncesto Superior 2026 al derrotar nuevamente al Club Cacique Enriquillo 87-72 en el bajo techo de Villa Central",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-jpd-pasa-la-gran-final-del.html",
+        "publishedAt": "2026-12-29T14:17:00.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSLnSsy7dRxZuIutsaGIQ4ZHH8upSQe2tQt96A06bAPtdvdjKEALYFlXp62C2rmhxVWZ5ioBj5FZ9mzWjZ5mvCSHa9TAcX5l7MNFhk_zqf0jWoaZ0O9z30by9ZYRzd1umW_WiKibMPg8X7hZqS8ZH9BWy5KWhX3ntkufE-YJsAC-BU1eitBsOnAyAUl0E/s1200/tbs.png",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-jpd-pasa-la-gran-final-del.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "JPD vence 87-72 al Cacique Enriquillo y avanza a la final del TBS 2026",
+    "summary": "El Club Juan Pablo Duarte (JPD) se impuso 87-72 al Cacique Enriquillo en el partido decisivo de la Serie Semifinal B y clasificó a la gran final del Torneo de Baloncesto Superior 2026, según Diario Digital Barahona. Wilmer Féliz lideró al JPD con 27 puntos y 9 rebotes, mientras que por los derrotados Jhery Flores anotó 29 puntos y Ezequiel Pérez capturó 18 rebotes. El JPD enfrentará en la final al Club Los Cachorros, de Pueblo Nuevo.",
+    "slug": "2026-12-29-jpd-vence-87-72-al-cacique-enriquillo-y-avanza-a-la-final-del-tbs-2026"
+  },
+  {
+    "id": "2026-12-29-e560874a",
+    "createdAt": "2026-12-29T17:50:26.871Z",
+    "publishedAt": "2026-12-29T13:16:31.000Z",
+    "updatedAt": "2026-12-29T17:50:26.871Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Paraíso",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "PEDERNALES: Joven fallece tras volcarse un tractor en El Valle de Juancho",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/pedernales-joven-fallece-tras-volcarse.html",
+        "publishedAt": "2026-12-29T13:16:31.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC4P1E62EtJ82rTc0pWOJUIzoGqe_kivwr-q4uYOPM-xhhrm_8OwyaDD3wuWEVIOG_QibM3v_VGN2OfZm0VvrkA7zp3ZZcg9dLxwpT3V8sHJrsKb71gxj68NxWjPoamM9wTMW1xLLiZAFnwx5vh1SxrOyZYyk7mgGo35gJdH-2bcXUH3hZRUUYg2AJKBE/s1200/adc77083-7c75-43e6-89fb-3fdd79540db3.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/pedernales-joven-fallece-tras-volcarse.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Fallece un trabajador tras volcarse un tractor en Pedernales",
+    "summary": "Un hombre de 29 años falleció tras volcarse el tractor que operaba en una comunidad de Pedernales, según datos preliminares difundidos por Diario Digital Barahona. El suceso ocurrió en las proximidades del proyecto agrícola PRODEVAJ. La fuente indica que el fallecido era residente del municipio de Paraíso.",
+    "slug": "2026-12-29-fallece-un-trabajador-tras-volcarse-un-tractor-en-pedernales"
+  },
+  {
+    "id": "2026-12-29-68332e0d",
+    "createdAt": "2026-12-29T17:50:26.871Z",
+    "publishedAt": "2026-12-29T13:07:20.000Z",
+    "updatedAt": "2026-12-29T17:50:26.871Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-muere-nino-de-un-ano-tras.html",
+        "publishedAt": "2026-12-29T13:07:20.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQcF-vXiBcxKSKB1IaBrXTc6J65oHqV_wom6wJo_gvoqJlD38dU4jzc3kjbnVpDdkR_jOSY5TIh9RWgAOre00c8xdH7dPGJZ6p15TKReiJsLfwOmNodMhRfJWQdaJce9dAI7mIZYJZhrgQdTwEuYxPO1B5wt_WxdLXVEyWUl4NLQmwS9B1b4u83XWZ4vs/s1200/938280107_1704073898065809_9014859125109326791_n.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-muere-nino-de-un-ano-tras.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive",
+      "sensitive",
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-29-5f63c8bf",
+    "createdAt": "2026-12-29T17:50:26.871Z",
+    "publishedAt": "2026-12-29T12:46:28.000Z",
+    "updatedAt": "2026-12-29T17:50:26.871Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Residentes denuncian basura en Los Resbaladeros de Barahona",
+        "url": "https://lalupadelsur.com/2026/12/29/basura-los-resbaladeros-barahona/",
+        "publishedAt": "2026-12-29T12:46:28.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Residentes de Las Flores denuncian acumulación de basura en Los Resbaladeros",
+    "summary": "Residentes del sector Las Flores, en la zona conocida como Los Resbaladeros, denunciaron deficiencias en la recogida de basura y pidieron al Ayuntamiento de Barahona mayor frecuencia en el servicio, según La Lupa del Sur. Los comunitarios valoraron la colocación de recipientes, pero señalaron que la medida pierde efectividad si los desperdicios permanecen acumulados. Advirtieron sobre malos olores, deterioro ambiental y la aparición de ratas e insectos, y solicitaron la limpieza del área.",
+    "slug": "2026-12-29-residentes-de-las-flores-denuncian-acumulacion-de-basura-en-los"
+  },
+  {
+    "id": "2026-12-29-ddc306ba",
+    "createdAt": "2026-12-29T17:50:26.871Z",
+    "publishedAt": "2026-12-29T10:25:00.000Z",
+    "updatedAt": "2026-12-29T17:50:26.871Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Villa Central",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Dos detenidos tras decomiso de drogas y clerén en Barahona",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/dos-detenidos-tras-decomiso-de-drogas-y-cleren-en-barahona/3761135",
+        "publishedAt": "2026-12-29T10:25:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2026/12/29/dos-detenidos-tras-decomiso-de-drogas-y-cleren-en-barahona-bfb9279f-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/dos-detenidos-tras-decomiso-de-drogas-y-cleren-en-barahona/3761135"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Dos detenidos en Barahona tras decomiso de drogas y clerén en Villa Central",
+    "summary": "Dos hombres fueron detenidos durante operativos policiales contra presuntos puntos de venta de drogas en el distrito municipal de Villa Central, en Barahona, según Diario Libre. Las autoridades ocuparon 83 envases de clerén, unos 40 gramos de drogas, dos balanzas y 10 cajetillas de hojas para liar tabaco. Los detenidos serán puestos a disposición del Ministerio Público, informó la Policía Nacional.",
+    "slug": "2026-12-29-dos-detenidos-en-barahona-tras-decomiso-de-drogas-y-cleren-en-villa"
+  },
+  {
     "id": "2026-12-28-12328e50",
     "slug": "2026-12-28-bomberos-sofocan-incendio-estructural-en-barahona-sin-personas",
     "createdAt": "2026-12-29T02:17:12.771Z",
