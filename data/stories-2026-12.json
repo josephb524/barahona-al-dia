@@ -1,14 +1,56 @@
 [
   {
+    "id": "2026-12-30-442b98d3",
+    "createdAt": "2026-12-30T19:20:06.957Z",
+    "publishedAt": "2026-12-30T18:42:44.000Z",
+    "updatedAt": "2026-12-30T19:20:06.957Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Cabral",
+    "sources": [
+      {
+        "outlet": "El Nuevo Diario",
+        "title": "Director de la PN entrega vivienda a cabo que perdió su hogar durante incendio en Barahona",
+        "url": "https://elnuevodiario.com.do/director-general-de-la-pn-entrega-vivienda-a-cabo-que-perdio-su-hogar-durante-incendio-en-barahona/",
+        "publishedAt": "2026-12-30T18:42:44.000Z",
+        "feedId": "elnuevodiario",
+        "mode": "tag"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "CABO que perdió su casa en un incendio recibe nueva vivienda en Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/cabo-que-perdio-su-casa-en-un-incendio.html",
+        "publishedAt": "2026-12-30T18:53:30.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://i0.wp.com/nuevodiario-assets.s3.us-east-2.amazonaws.com/wp-content/uploads/2026/12/En-el-centro-mayor-general-Ernesto-Rafael-Rodriguez-Garcia-y-el-cabo-Erasmin-Moreta-junto-a-otras-autoridades-y-personalidades-Foto-Prensa-Policia-Nacional.jpeg?fit=640%2C462&quality=100&ssl=1",
+      "outlet": "El Nuevo Diario",
+      "articleUrl": "https://elnuevodiario.com.do/director-general-de-la-pn-entrega-vivienda-a-cabo-que-perdio-su-hogar-durante-incendio-en-barahona/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Entregan vivienda a cabo policial que perdió su casa en incendio en Cabral",
+    "summary": "El cabo de la Policía Nacional Erasmin Moreta recibió este miércoles las llaves de una nueva vivienda en el municipio de Cabral, provincia Barahona, tras perder su hogar en un incendio ocurrido el pasado 5 de septiembre. La entrega la realizó el director de la institución, mayor general Ernesto Rafael Rodríguez García, según El Nuevo Diario y Diario Digital Barahona. La casa fue construida por el Departamento de Ingeniería de la Policía Nacional y amueblada por la gobernadora provincial, Oneida Catalina Féliz Medina.",
+    "slug": "2026-12-30-entregan-vivienda-a-cabo-policial-que-perdio-su-casa-en-incendio-en"
+  },
+  {
     "id": "2026-12-30-3beb550b",
+    "slug": "2026-12-30-cierre-de-mina-de-sal-y-disputa-por-yeso-afectan-economia-de-las",
     "createdAt": "2026-12-30T11:43:05.487Z",
     "publishedAt": "2026-12-30T04:32:19.000Z",
-    "updatedAt": "2026-12-30T11:43:05.487Z",
+    "updatedAt": "2026-12-30T19:20:06.957Z",
     "category": "Economía",
     "status": "summarized",
     "attempts": 0,
     "sensitive": false,
     "place": "Las Salinas",
+    "headline": "Cierre de mina de sal y disputa por yeso afectan economía de Las Salinas",
+    "summary": "La paralización de la extracción artesanal de sal dejó sin empleo directo a unos 25 trabajadores en Las Salinas, según el alcalde Pedro Asunción Echavarría Moscoso. El Ayuntamiento espera desde hace seis o siete meses permisos de Bienes Nacionales para reanudar la actividad. Además, el cabildo acudió a los tribunales para reclamar pagos retroactivos y mayores aportes por la explotación de yeso, administrada por Cemento Progreso.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -17,6 +59,14 @@
         "publishedAt": "2026-12-30T04:32:19.000Z",
         "feedId": "lalupadelsur",
         "mode": "filter"
+      },
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "LAS SALINAS añora los años en que sus minas de sal y yeso movían la economía del municipio",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/las-salinas-anora-los-anos-en-que-sus.html",
+        "publishedAt": "2026-12-30T18:46:13.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
       }
     ],
     "image": {
@@ -25,13 +75,11 @@
       "articleUrl": "https://lalupadelsur.com/2026/12/30/crisis-economica-las-salinas-minas-sal-yeso/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Cierre de mina de sal y disputa por yeso afectan economía de Las Salinas",
-    "summary": "La paralización de la extracción artesanal de sal dejó sin empleo directo a unos 25 trabajadores en Las Salinas, según el alcalde Pedro Asunción Echavarría Moscoso. El Ayuntamiento espera desde hace seis o siete meses permisos de Bienes Nacionales para reanudar la actividad. Además, el cabildo acudió a los tribunales para reclamar pagos retroactivos y mayores aportes por la explotación de yeso, administrada por Cemento Progreso.",
-    "slug": "2026-12-30-cierre-de-mina-de-sal-y-disputa-por-yeso-afectan-economia-de-las"
+    "lastViolations": []
   },
   {
     "id": "2026-12-30-ef897333",
+    "slug": "2026-12-30-andres-ruiz-denuncia-abandono-del-sector-agropecuario",
     "createdAt": "2026-12-30T11:43:05.487Z",
     "publishedAt": "2026-12-30T04:00:51.000Z",
     "updatedAt": "2026-12-30T11:43:05.487Z",
@@ -40,6 +88,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Andrés Ruiz denuncia abandono del sector agropecuario",
+    "summary": "El exdirector regional de Agricultura en Barahona, Andrés Ruiz, afirmó que el sector agropecuario dominicano atravesó un año de falta de atención oficial, según La Lupa del Sur. Mencionó dificultades en la producción porcina, avícola y arrocera, problemas fitosanitarios en el mango y el mal estado de los caminos vecinales. También reclamó mejores salarios para los profesionales del sector, que siguen en RD$50,000 pese a una inflación que, según dijo, supera el 6 %.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -56,10 +106,7 @@
       "articleUrl": "https://lalupadelsur.com/2026/12/30/andres-ruiz-denuncia-abandono-sector-agropecuario/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Andrés Ruiz denuncia abandono del sector agropecuario",
-    "summary": "El exdirector regional de Agricultura en Barahona, Andrés Ruiz, afirmó que el sector agropecuario dominicano atravesó un año de falta de atención oficial, según La Lupa del Sur. Mencionó dificultades en la producción porcina, avícola y arrocera, problemas fitosanitarios en el mango y el mal estado de los caminos vecinales. También reclamó mejores salarios para los profesionales del sector, que siguen en RD$50,000 pese a una inflación que, según dijo, supera el 6 %.",
-    "slug": "2026-12-30-andres-ruiz-denuncia-abandono-del-sector-agropecuario"
+    "lastViolations": []
   },
   {
     "id": "2026-12-29-789a99b5",
