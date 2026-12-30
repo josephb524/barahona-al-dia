@@ -1422,7 +1422,18 @@
     "https://diariodigitalbarahona.blogspot.com/2026/12/villa-central-cachorros-avanzan-la-gran.html": "2026-12-29T23:22:45.075Z",
     "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-consolida-caida-historica-de.html": "2026-12-29T23:22:45.075Z",
     "https://diariodigitalbarahona.blogspot.com/2026/12/noticias-nba-los-wizards-traspasan.html": "2026-12-29T23:22:45.075Z",
-    "https://diariodigitalbarahona.blogspot.com/2026/12/advierten-sobre-el-sindrome-del-corazon.html": "2026-12-29T23:22:45.075Z"
+    "https://diariodigitalbarahona.blogspot.com/2026/12/advierten-sobre-el-sindrome-del-corazon.html": "2026-12-29T23:22:45.075Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/29/fallece-ana-teresa-margarita-perez-baez-exmiembro-de-la-jce/3761778": "2026-12-30T03:41:15.485Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/29/pn-desmantela-fabrica-de-armas-blancas-en-bonao-y-ocupa-2928-punales/3761706": "2026-12-30T03:41:15.485Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/29/fallece-el-periodista-pedro-guzman-badia/3761665": "2026-12-30T03:41:15.485Z",
+    "https://www.diariolibre.com/actualidad/justicia/2026/12/29/estado-buscara-recuperar-hasta-el-ultimo-centavo-del-caso-senasa/3761657": "2026-12-30T03:41:15.485Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/29/retorno-de-dominicanos-desde-cuba-tras-ataque-de-ee-uu-a-la-isla/3761639": "2026-12-30T03:41:15.485Z",
+    "https://www.diariolibre.com/actualidad/justicia/2026/12/29/depositan-acusacion-formal-contra-hazim-y-otros-por-el-caso-senasa/3761623": "2026-12-30T03:41:15.485Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/29/abajo-el-comunismo-cubanos-en-rd-exigen-libertad-pais/3761622": "2026-12-30T03:41:15.485Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/29/-intrant-prohibe-circulacion-de-vehiculos-pesados-por-ano-nuevo/3761773": "2026-12-30T03:41:15.485Z",
+    "https://lalupadelsur.com/2026/12/29/abinader-respalda-estados-unidos-habla-sobre-cuba/": "2026-12-30T03:41:15.485Z",
+    "https://lalupadelsur.com/2026/12/29/diaz-canel-agradece-lula-solidaridad-cuba/": "2026-12-30T03:41:15.485Z",
+    "https://lalupadelsur.com/2026/12/29/gonzalo-castillo-se-distancia-gustavo-sanchez-cuba/": "2026-12-30T03:41:15.485Z"
   },
   "spend": {
     "2026-12-04": 0.005868,
@@ -1453,8 +1464,8 @@
     "2026-12-29": 0.003576
   },
   "health": {
-    "status": "ok",
-    "streak": 0,
+    "status": "llm_down",
+    "streak": 1,
     "lastAlertAt": null
   }
 }

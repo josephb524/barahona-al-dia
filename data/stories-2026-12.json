@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-29-789a99b5",
+    "slug": "2026-12-29-grietas-en-puente-vicente-noble-tamayo-preocupan-a-conductores",
     "createdAt": "2026-12-29T23:22:45.075Z",
     "publishedAt": "2026-12-29T22:48:18.000Z",
     "updatedAt": "2026-12-29T23:22:45.075Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Vicente Noble",
+    "headline": "Grietas en puente Vicente Noble-Tamayo preocupan a conductores",
+    "summary": "Usuarios del puente que conecta Vicente Noble y Tamayo reportan grietas verticales y horizontales, además de una hendidura en la parte central de la estructura, según La Lupa del Sur. Conductores y motociclistas deben hacer maniobras para esquivarla. Los comunitarios piden al Ministerio de Obras Públicas y Comunicaciones enviar técnicos para evaluar la estructura y determinar medidas correctivas.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -20,13 +23,11 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Grietas en puente Vicente Noble-Tamayo preocupan a conductores",
-    "summary": "Usuarios del puente que conecta Vicente Noble y Tamayo reportan grietas verticales y horizontales, además de una hendidura en la parte central de la estructura, según La Lupa del Sur. Conductores y motociclistas deben hacer maniobras para esquivarla. Los comunitarios piden al Ministerio de Obras Públicas y Comunicaciones enviar técnicos para evaluar la estructura y determinar medidas correctivas.",
-    "slug": "2026-12-29-grietas-en-puente-vicente-noble-tamayo-preocupan-a-conductores"
+    "lastViolations": []
   },
   {
     "id": "2026-12-29-f4749c72",
+    "slug": "2026-12-29-los-cachorros-vencen-98-97-al-gregorio-luperon-y-avanzan-a-la-gran",
     "createdAt": "2026-12-29T23:22:45.075Z",
     "publishedAt": "2026-12-29T20:39:58.000Z",
     "updatedAt": "2026-12-29T23:22:45.075Z",
@@ -35,6 +36,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Los Cachorros vencen 98-97 al Gregorio Luperón y avanzan a la Gran Final del TBS de Barahona",
+    "summary": "El Club Deportivo y Cultural Los Cachorros se impuso 98-97 al Club Gregorio Luperón en el tercer choque de la serie y selló su boleto a la Gran Final del TBS de Barahona 2026, según Diario Digital Barahona. Manuel Montero anotó 29 puntos, Wilber Carmona sumó 27 con 14 rebotes y Jefferson Rivas aportó 24 con 13 rebotes. Por el Gregorio Luperón, Diego Colón lideró con 36 puntos. Los Cachorros se medirán al Club Juan Pablo Duarte.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -51,13 +54,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/villa-central-cachorros-avanzan-la-gran.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Los Cachorros vencen 98-97 al Gregorio Luperón y avanzan a la Gran Final del TBS de Barahona",
-    "summary": "El Club Deportivo y Cultural Los Cachorros se impuso 98-97 al Club Gregorio Luperón en el tercer choque de la serie y selló su boleto a la Gran Final del TBS de Barahona 2026, según Diario Digital Barahona. Manuel Montero anotó 29 puntos, Wilber Carmona sumó 27 con 14 rebotes y Jefferson Rivas aportó 24 con 13 rebotes. Por el Gregorio Luperón, Diego Colón lideró con 36 puntos. Los Cachorros se medirán al Club Juan Pablo Duarte.",
-    "slug": "2026-12-29-los-cachorros-vencen-98-97-al-gregorio-luperon-y-avanzan-a-la-gran"
+    "lastViolations": []
   },
   {
     "id": "2026-12-29-31ea3ebe",
+    "slug": "2026-12-29-fiscalia-de-barahona-presenta-resultados-de-gestion-2019-2026-y",
     "createdAt": "2026-12-29T23:22:45.075Z",
     "publishedAt": "2026-12-29T19:53:33.000Z",
     "updatedAt": "2026-12-29T23:22:45.075Z",
@@ -66,6 +67,8 @@
     "attempts": 0,
     "sensitive": true,
     "place": "Barahona",
+    "headline": "Fiscalía de Barahona presenta resultados de gestión 2019-2026 y destaca reducción de homicidios",
+    "summary": "La Procuraduría Fiscal de Barahona dio a conocer las cifras de su labor entre 2019 y 2026, según informó la institución. La tasa de homicidios bajó de más de 25 casos por cada 100,000 habitantes al inicio del ciclo a un mínimo histórico de 5.74, con un índice general de criminalidad de 6.47% en 2025. Al 28 de diciembre de 2026 se ubica en 7%, incluyendo 2.16 de extranjeros, según la Fiscalía.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -82,10 +85,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/barahona-consolida-caida-historica-de.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Fiscalía de Barahona presenta resultados de gestión 2019-2026 y destaca reducción de homicidios",
-    "summary": "La Procuraduría Fiscal de Barahona dio a conocer las cifras de su labor entre 2019 y 2026, según informó la institución. La tasa de homicidios bajó de más de 25 casos por cada 100,000 habitantes al inicio del ciclo a un mínimo histórico de 5.74, con un índice general de criminalidad de 6.47% en 2025. Al 28 de diciembre de 2026 se ubica en 7%, incluyendo 2.16 de extranjeros, según la Fiscalía.",
-    "slug": "2026-12-29-fiscalia-de-barahona-presenta-resultados-de-gestion-2019-2026-y"
+    "lastViolations": []
   },
   {
     "id": "2026-12-29-db8c724b",
