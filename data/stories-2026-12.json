@@ -1,5 +1,67 @@
 [
   {
+    "id": "2026-12-30-3beb550b",
+    "createdAt": "2026-12-30T11:43:05.487Z",
+    "publishedAt": "2026-12-30T04:32:19.000Z",
+    "updatedAt": "2026-12-30T11:43:05.487Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Las Salinas",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Crisis económica en Las Salinas por caída minera",
+        "url": "https://lalupadelsur.com/2026/12/30/crisis-economica-las-salinas-minas-sal-yeso/",
+        "publishedAt": "2026-12-30T04:32:19.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2026/12/yesomina.jpeg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/30/crisis-economica-las-salinas-minas-sal-yeso/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Cierre de mina de sal y disputa por yeso afectan economía de Las Salinas",
+    "summary": "La paralización de la extracción artesanal de sal dejó sin empleo directo a unos 25 trabajadores en Las Salinas, según el alcalde Pedro Asunción Echavarría Moscoso. El Ayuntamiento espera desde hace seis o siete meses permisos de Bienes Nacionales para reanudar la actividad. Además, el cabildo acudió a los tribunales para reclamar pagos retroactivos y mayores aportes por la explotación de yeso, administrada por Cemento Progreso.",
+    "slug": "2026-12-30-cierre-de-mina-de-sal-y-disputa-por-yeso-afectan-economia-de-las"
+  },
+  {
+    "id": "2026-12-30-ef897333",
+    "createdAt": "2026-12-30T11:43:05.487Z",
+    "publishedAt": "2026-12-30T04:00:51.000Z",
+    "updatedAt": "2026-12-30T11:43:05.487Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Andrés Ruiz denuncia abandono del sector agropecuario",
+        "url": "https://lalupadelsur.com/2026/12/30/andres-ruiz-denuncia-abandono-sector-agropecuario/",
+        "publishedAt": "2026-12-30T04:00:51.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://lalupadelsur.com/wp-content/uploads/2025/10/agronomos.jpeg",
+      "outlet": "La Lupa del Sur",
+      "articleUrl": "https://lalupadelsur.com/2026/12/30/andres-ruiz-denuncia-abandono-sector-agropecuario/"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Andrés Ruiz denuncia abandono del sector agropecuario",
+    "summary": "El exdirector regional de Agricultura en Barahona, Andrés Ruiz, afirmó que el sector agropecuario dominicano atravesó un año de falta de atención oficial, según La Lupa del Sur. Mencionó dificultades en la producción porcina, avícola y arrocera, problemas fitosanitarios en el mango y el mal estado de los caminos vecinales. También reclamó mejores salarios para los profesionales del sector, que siguen en RD$50,000 pese a una inflación que, según dijo, supera el 6 %.",
+    "slug": "2026-12-30-andres-ruiz-denuncia-abandono-del-sector-agropecuario"
+  },
+  {
     "id": "2026-12-29-789a99b5",
     "slug": "2026-12-29-grietas-en-puente-vicente-noble-tamayo-preocupan-a-conductores",
     "createdAt": "2026-12-29T23:22:45.075Z",

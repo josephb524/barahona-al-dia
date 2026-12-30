@@ -1433,7 +1433,21 @@
     "https://www.diariolibre.com/actualidad/nacional/2026/12/29/-intrant-prohibe-circulacion-de-vehiculos-pesados-por-ano-nuevo/3761773": "2026-12-30T03:41:15.485Z",
     "https://lalupadelsur.com/2026/12/29/abinader-respalda-estados-unidos-habla-sobre-cuba/": "2026-12-30T03:41:15.485Z",
     "https://lalupadelsur.com/2026/12/29/diaz-canel-agradece-lula-solidaridad-cuba/": "2026-12-30T03:41:15.485Z",
-    "https://lalupadelsur.com/2026/12/29/gonzalo-castillo-se-distancia-gustavo-sanchez-cuba/": "2026-12-30T03:41:15.485Z"
+    "https://lalupadelsur.com/2026/12/29/gonzalo-castillo-se-distancia-gustavo-sanchez-cuba/": "2026-12-30T03:41:15.485Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/30/peajes-seran-gratis-el-31-de-diciembre-por-ano-nuevo/3761792": "2026-12-30T11:43:05.487Z",
+    "https://www.diariolibre.com/actualidad/justicia/2026/12/30/juez-presenta-denuncia-contra-ramon-tolentino-ante-ministerio-publico/3761556": "2026-12-30T11:43:05.487Z",
+    "https://www.diariolibre.com/actualidad/ciudad/2026/12/30/alcaldia-dice-son-los-residentes-que-reclaman-cierre-de-parques/3761496": "2026-12-30T11:43:05.487Z",
+    "https://www.diariolibre.com/actualidad/jose-boquete/2026/12/30/laguna-en-la-avenida-la-pista/3761869": "2026-12-30T11:43:05.487Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/29/pn-entrega-a-la-justicia-a-dos-hermanos-vinculados-a-homicidio/3761766": "2026-12-30T11:43:05.487Z",
+    "https://lalupadelsur.com/2026/12/30/agropecuaria-dominicana-agoniza-sanchez-roa/": "2026-12-30T11:43:05.487Z",
+    "https://lalupadelsur.com/2026/12/30/aba-balances-minimos-cuentas-ahorro/": "2026-12-30T11:43:05.487Z",
+    "https://lalupadelsur.com/2026/12/30/crisis-economica-las-salinas-minas-sal-yeso/": "2026-12-30T11:43:05.487Z",
+    "https://lalupadelsur.com/2026/12/30/andres-ruiz-denuncia-abandono-sector-agropecuario/": "2026-12-30T11:43:05.487Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/round-robin-2026-martes-estrellas.html": "2026-12-30T11:43:05.487Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/round-robin-martes-aguilas-aguantan-y.html": "2026-12-30T11:43:05.487Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/abinader-en-reunion-escudo-de-las.html": "2026-12-30T11:43:05.487Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/abogados-del-estado-reclamaran.html": "2026-12-30T11:43:05.487Z",
+    "https://diariodigitalbarahona.blogspot.com/2026/12/posicion-dubitativa-secretaria-de.html": "2026-12-30T11:43:05.487Z"
   },
   "spend": {
     "2026-12-04": 0.005868,
@@ -1461,11 +1475,12 @@
     "2026-12-26": 0.000644,
     "2026-12-27": 0.001232,
     "2026-12-28": 0.002821,
-    "2026-12-29": 0.003576
+    "2026-12-29": 0.003576,
+    "2026-12-30": 0.001003
   },
   "health": {
-    "status": "llm_down",
-    "streak": 1,
+    "status": "ok",
+    "streak": 0,
     "lastAlertAt": null
   }
 }
