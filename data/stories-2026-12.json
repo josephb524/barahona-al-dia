@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-30-442b98d3",
+    "slug": "2026-12-30-entregan-vivienda-a-cabo-policial-que-perdio-su-casa-en-incendio-en",
     "createdAt": "2026-12-30T19:20:06.957Z",
     "publishedAt": "2026-12-30T18:42:44.000Z",
     "updatedAt": "2026-12-30T19:20:06.957Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Cabral",
+    "headline": "Entregan vivienda a cabo policial que perdió su casa en incendio en Cabral",
+    "summary": "El cabo de la Policía Nacional Erasmin Moreta recibió este miércoles las llaves de una nueva vivienda en el municipio de Cabral, provincia Barahona, tras perder su hogar en un incendio ocurrido el pasado 5 de septiembre. La entrega la realizó el director de la institución, mayor general Ernesto Rafael Rodríguez García, según El Nuevo Diario y Diario Digital Barahona. La casa fue construida por el Departamento de Ingeniería de la Policía Nacional y amueblada por la gobernadora provincial, Oneida Catalina Féliz Medina.",
     "sources": [
       {
         "outlet": "El Nuevo Diario",
@@ -33,10 +36,7 @@
       "articleUrl": "https://elnuevodiario.com.do/director-general-de-la-pn-entrega-vivienda-a-cabo-que-perdio-su-hogar-durante-incendio-en-barahona/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Entregan vivienda a cabo policial que perdió su casa en incendio en Cabral",
-    "summary": "El cabo de la Policía Nacional Erasmin Moreta recibió este miércoles las llaves de una nueva vivienda en el municipio de Cabral, provincia Barahona, tras perder su hogar en un incendio ocurrido el pasado 5 de septiembre. La entrega la realizó el director de la institución, mayor general Ernesto Rafael Rodríguez García, según El Nuevo Diario y Diario Digital Barahona. La casa fue construida por el Departamento de Ingeniería de la Policía Nacional y amueblada por la gobernadora provincial, Oneida Catalina Féliz Medina.",
-    "slug": "2026-12-30-entregan-vivienda-a-cabo-policial-que-perdio-su-casa-en-incendio-en"
+    "lastViolations": []
   },
   {
     "id": "2026-12-30-3beb550b",
