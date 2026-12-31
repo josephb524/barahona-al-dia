@@ -1,10 +1,40 @@
 [
   {
+    "id": "2026-12-30-b3140ddd",
+    "createdAt": "2026-12-31T07:13:52.291Z",
+    "publishedAt": "2026-12-31T01:34:30.000Z",
+    "updatedAt": "2026-12-31T07:13:52.291Z",
+    "category": "Deportes",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "ASOBAPROBA condena incidentes y llama a preservar el baloncesto superior de Barahona",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/asobaproba-condena-incidentes-y-llama.html",
+        "publishedAt": "2026-12-31T01:34:30.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEibIyLq47wqNl0PTFFDjy9padMWUEZW6F6B7YUpOszE7J874YwZ8OAjgKwLf3XZq7_LOw2kzjcCeKLnm2dtOhcrXWIGv6eCf6TKQJZI4eGJKlmR4rEgkAe-gWo_NIoPHCkN7r1aVeh_5Q1lBH43QK2WtLaMPdioC5_iugXQmguwahsi-y7pkWiKRCOb27Y/s1200/d9373df2-b90b-45e4-b56b-f1100224d259.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/asobaproba-condena-incidentes-y-llama.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
     "id": "2026-12-30-442b98d3",
     "slug": "2026-12-30-entregan-vivienda-a-cabo-policial-que-perdio-su-casa-en-incendio-en",
     "createdAt": "2026-12-30T19:20:06.957Z",
     "publishedAt": "2026-12-30T18:42:44.000Z",
-    "updatedAt": "2026-12-30T19:20:06.957Z",
+    "updatedAt": "2026-12-31T07:13:52.291Z",
     "category": "Comunidad",
     "status": "summarized",
     "attempts": 0,
@@ -28,6 +58,14 @@
         "publishedAt": "2026-12-30T18:53:30.000Z",
         "feedId": "diariodigitalbarahona",
         "mode": "local"
+      },
+      {
+        "outlet": "Diario Libre",
+        "title": "Cabo Barahona recibe casa tras incendio de vivienda",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/30/cabo-barahona-recibe-casa-tras-incendio-de-vivienda/3762615",
+        "publishedAt": "2026-12-30T20:00:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
       }
     ],
     "image": {
