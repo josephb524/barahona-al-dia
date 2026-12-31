@@ -1,5 +1,87 @@
 [
   {
+    "id": "2026-12-31-d5301e2c",
+    "createdAt": "2026-12-31T15:38:48.047Z",
+    "publishedAt": "2026-12-31T14:14:30.000Z",
+    "updatedAt": "2026-12-31T15:38:48.047Z",
+    "category": "Sucesos",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Vicente Noble",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "*POLICIA NACIONAL y Ministerio Público apresan a un hombre y ocupan dos armas de fuego ilegales en Barahona.*",
+        "url": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-y-ministerio-publico_0339014805.html",
+        "publishedAt": "2026-12-31T14:14:30.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtad1GCtVKs3fA6IGbWoJ9wlIM0xfMXubYv69lEsgObwllvWa3dYbFRIe3RoLCIDTQIZXtDprHQlsqlAZ2lQcgP5_6gxjI_iOHpLu8gFxaNCC1cUX05PV9EdCNK8pI_9IGDJa7RIhLio4ybnrUW6OHjqqX879-tkX1L1_A6b_4FiQB4Ed21zDtaIze-8Q/s1200/incollage_save.jpeg",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-y-ministerio-publico_0339014805.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Apresan a un hombre y ocupan dos armas ilegales en Barahona",
+    "summary": "La Dirección Central de Investigación (DICRIM), en coordinación con el Ministerio Público, realizó un allanamiento en la calle El Proyecto del municipio de Vicente Noble, donde detuvo a un hombre de 54 años y ocupó un revólver calibre .38 con seis cápsulas sin documentación, según el Diario Digital Barahona. En otra intervención en el centro de Barahona, los agentes ocuparon un arma de fabricación artesanal. El detenido y lo ocupado serán puestos a disposición del Ministerio Público.",
+    "slug": "2026-12-31-apresan-a-un-hombre-y-ocupan-dos-armas-ilegales-en-barahona"
+  },
+  {
+    "id": "2026-12-31-227ba94e",
+    "createdAt": "2026-12-31T15:38:48.047Z",
+    "publishedAt": "2026-12-31T12:23:06.000Z",
+    "updatedAt": "2026-12-31T15:38:48.047Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": true,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "",
+        "url": "https://lalupadelsur.com/2026/12/31/prision-preventiva-violacion-adolescente-barahona/",
+        "publishedAt": "2026-12-31T12:23:06.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
+    "id": "2026-12-31-899d5fba",
+    "createdAt": "2026-12-31T15:38:48.047Z",
+    "publishedAt": "2026-12-31T12:06:30.000Z",
+    "updatedAt": "2026-12-31T15:38:48.047Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Enriquillo",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Lluvias en Barahona: así despide el 2026 la Perla del Sur",
+        "url": "https://lalupadelsur.com/2026/12/31/lluvias-en-barahona-despide-2026/",
+        "publishedAt": "2026-12-31T12:06:30.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Lluvias acompañan la despedida del 2026 en Barahona",
+    "summary": "Las precipitaciones comenzaron la noche anterior, se extendieron durante la madrugada y continuaban en la mañana de este jueves 31 de diciembre en Barahona, según La Lupa del Sur. El Instituto Dominicano de Meteorología (INDOMET) advierte sobre una vaguada frontal al nor/noroeste del país, con aguaceros de moderados a fuertes, tormentas eléctricas y ráfagas de viento. El pronóstico general señala mayor incidencia en el Cibao, la zona fronteriza y Puerto Plata.",
+    "slug": "2026-12-31-lluvias-acompanan-la-despedida-del-2026-en-barahona"
+  },
+  {
     "id": "2026-12-30-b3140ddd",
     "createdAt": "2026-12-31T07:13:52.291Z",
     "publishedAt": "2026-12-31T01:34:30.000Z",
