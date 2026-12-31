@@ -1,6 +1,33 @@
 [
   {
+    "id": "2026-12-31-9c3cfa0f",
+    "createdAt": "2026-12-31T21:47:24.008Z",
+    "publishedAt": "2026-12-31T17:15:21.000Z",
+    "updatedAt": "2026-12-31T21:47:24.008Z",
+    "category": "Comunidad",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Malecón de Barahona será peatonal por Año Nuevo",
+        "url": "https://lalupadelsur.com/2026/12/31/malecon-barahona-peatonal-ano-nuevo/",
+        "publishedAt": "2026-12-31T17:15:21.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Policía habilita el Malecón de Barahona como peatonal por Año Nuevo",
+    "summary": "La Dirección Regional Sur de la Policía Nacional informó que el Malecón de Barahona será espacio exclusivamente peatonal desde las 4:00 de la tarde del jueves 31 de diciembre y durante el viernes 1 de enero. La institución prohibirá la circulación y el estacionamiento de vehículos en el tramo intervenido, y estableció las calles José Francisco Peña Gómez y Nuestra Señora del Rosario como rutas alternas, según una nota de prensa.",
+    "slug": "2026-12-31-policia-habilita-el-malecon-de-barahona-como-peatonal-por-ano-nuevo"
+  },
+  {
     "id": "2026-12-31-d5301e2c",
+    "slug": "2026-12-31-apresan-a-un-hombre-y-ocupan-dos-armas-ilegales-en-barahona",
     "createdAt": "2026-12-31T15:38:48.047Z",
     "publishedAt": "2026-12-31T14:14:30.000Z",
     "updatedAt": "2026-12-31T15:38:48.047Z",
@@ -9,6 +36,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Vicente Noble",
+    "headline": "Apresan a un hombre y ocupan dos armas ilegales en Barahona",
+    "summary": "La Dirección Central de Investigación (DICRIM), en coordinación con el Ministerio Público, realizó un allanamiento en la calle El Proyecto del municipio de Vicente Noble, donde detuvo a un hombre de 54 años y ocupó un revólver calibre .38 con seis cápsulas sin documentación, según el Diario Digital Barahona. En otra intervención en el centro de Barahona, los agentes ocuparon un arma de fabricación artesanal. El detenido y lo ocupado serán puestos a disposición del Ministerio Público.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +54,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2026/12/policia-nacional-y-ministerio-publico_0339014805.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Apresan a un hombre y ocupan dos armas ilegales en Barahona",
-    "summary": "La Dirección Central de Investigación (DICRIM), en coordinación con el Ministerio Público, realizó un allanamiento en la calle El Proyecto del municipio de Vicente Noble, donde detuvo a un hombre de 54 años y ocupó un revólver calibre .38 con seis cápsulas sin documentación, según el Diario Digital Barahona. En otra intervención en el centro de Barahona, los agentes ocuparon un arma de fabricación artesanal. El detenido y lo ocupado serán puestos a disposición del Ministerio Público.",
-    "slug": "2026-12-31-apresan-a-un-hombre-y-ocupan-dos-armas-ilegales-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-31-227ba94e",
@@ -57,6 +83,7 @@
   },
   {
     "id": "2026-12-31-899d5fba",
+    "slug": "2026-12-31-lluvias-acompanan-la-despedida-del-2026-en-barahona",
     "createdAt": "2026-12-31T15:38:48.047Z",
     "publishedAt": "2026-12-31T12:06:30.000Z",
     "updatedAt": "2026-12-31T15:38:48.047Z",
@@ -65,6 +92,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Enriquillo",
+    "headline": "Lluvias acompañan la despedida del 2026 en Barahona",
+    "summary": "Las precipitaciones comenzaron la noche anterior, se extendieron durante la madrugada y continuaban en la mañana de este jueves 31 de diciembre en Barahona, según La Lupa del Sur. El Instituto Dominicano de Meteorología (INDOMET) advierte sobre una vaguada frontal al nor/noroeste del país, con aguaceros de moderados a fuertes, tormentas eléctricas y ráfagas de viento. El pronóstico general señala mayor incidencia en el Cibao, la zona fronteriza y Puerto Plata.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -76,10 +105,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Lluvias acompañan la despedida del 2026 en Barahona",
-    "summary": "Las precipitaciones comenzaron la noche anterior, se extendieron durante la madrugada y continuaban en la mañana de este jueves 31 de diciembre en Barahona, según La Lupa del Sur. El Instituto Dominicano de Meteorología (INDOMET) advierte sobre una vaguada frontal al nor/noroeste del país, con aguaceros de moderados a fuertes, tormentas eléctricas y ráfagas de viento. El pronóstico general señala mayor incidencia en el Cibao, la zona fronteriza y Puerto Plata.",
-    "slug": "2026-12-31-lluvias-acompanan-la-despedida-del-2026-en-barahona"
+    "lastViolations": []
   },
   {
     "id": "2026-12-30-b3140ddd",
