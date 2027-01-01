@@ -1,6 +1,63 @@
 [
   {
+    "id": "2027-01-01-d28274c7",
+    "createdAt": "2027-01-01T23:59:43.905Z",
+    "publishedAt": "2027-01-01T23:27:23.000Z",
+    "updatedAt": "2027-01-01T23:59:43.905Z",
+    "category": "Economía",
+    "status": "summarized",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "Diario Digital Barahona",
+        "title": "¿QUO VADIS, NEGOCIOS? Comercio de Barahona ante la encrucijada: expansión de cadenas foráneas, apalancamiento financiero y el imperativo del \"Océano Azul\"",
+        "url": "https://diariodigitalbarahona.blogspot.com/2027/01/quo-vadis-negocios-comercio-de-barahona.html",
+        "publishedAt": "2027-01-01T23:27:23.000Z",
+        "feedId": "diariodigitalbarahona",
+        "mode": "local"
+      }
+    ],
+    "image": {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCh3eO5JFx8JKGTXMkitXaXtIfDLWQGk_TqYi-XDs62LEJIoUE_7Wwa-K6WBjTA62CV7u0Hzp6A-ofpI-QCIsT812818UgmlF0zOmNKmTlDadlsZHVPllt_e6ideAPwImgTblPRfVycn7nFiX_F_EdQmyJlPBLbI0tI6yBhoavORgnMgOQI81MeDmzNec/s1200/watermarked_img_4537912861809513830.webp",
+      "outlet": "Diario Digital Barahona",
+      "articleUrl": "https://diariodigitalbarahona.blogspot.com/2027/01/quo-vadis-negocios-comercio-de-barahona.html"
+    },
+    "needsResummary": false,
+    "lastViolations": [],
+    "headline": "Comercio de Barahona enfrenta contracción por cadenas foráneas y evalúa financiamiento",
+    "summary": "La incursión de conglomerados comerciales foráneos ha provocado una severa contracción en las ventas de los establecimientos locales de Barahona, según Diario Digital Barahona. Los comerciantes han solicitado préstamos con condiciones blandas y respaldo gubernamental, cuyo desembolso se proyecta para 2027. El sector analiza entre mantener la competencia frontal o reorientarse hacia nuevos nichos de mercado.",
+    "slug": "2027-01-01-comercio-de-barahona-enfrenta-contraccion-por-cadenas-foraneas-y"
+  },
+  {
+    "id": "2027-01-01-d7207d4a",
+    "createdAt": "2027-01-01T23:59:43.905Z",
+    "publishedAt": "2027-01-01T23:07:04.000Z",
+    "updatedAt": "2027-01-01T23:59:43.905Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Barahona",
+    "sources": [
+      {
+        "outlet": "La Lupa del Sur",
+        "title": "Joven militar resulta gravemente herido tras deslizarse en motocicleta en la costa de Barahona",
+        "url": "https://lalupadelsur.com/2027/01/01/joven-militar-resulta-gravemente-herido-tras-deslizarse-en-motocicleta-en-la-costa-de-barahona/",
+        "publishedAt": "2027-01-01T23:07:04.000Z",
+        "feedId": "lalupadelsur",
+        "mode": "filter"
+      }
+    ],
+    "needsResummary": false,
+    "lastViolations": [
+      "sensitive"
+    ]
+  },
+  {
     "id": "2027-01-01-d7fce868",
+    "slug": "2027-01-01-barahona-espera-conclusion-de-obras-clave-en-2027-segun-medio-local",
     "createdAt": "2027-01-01T18:26:37.522Z",
     "publishedAt": "2027-01-01T17:20:18.000Z",
     "updatedAt": "2027-01-01T18:26:37.522Z",
@@ -9,6 +66,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Barahona espera conclusión de obras clave en 2027, según medio local",
+    "summary": "Diversos sectores de Barahona aguardan la culminación de proyectos de infraestructura, turismo, vivienda y seguridad vial, según Diario Digital Barahona. Entre las prioridades mencionadas están la intervención del derrumbe de San Rafael, el proyecto Ciudad Esperanza, las terminales del puerto y el complejo de la Armada. El medio señala que también se espera la entrega del nuevo matadero municipal y que el parque litoral María Montez presenta deterioro.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +84,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2027/01/barahona-cifra-sus-esperanzas-en-un.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Barahona espera conclusión de obras clave en 2027, según medio local",
-    "summary": "Diversos sectores de Barahona aguardan la culminación de proyectos de infraestructura, turismo, vivienda y seguridad vial, según Diario Digital Barahona. Entre las prioridades mencionadas están la intervención del derrumbe de San Rafael, el proyecto Ciudad Esperanza, las terminales del puerto y el complejo de la Armada. El medio señala que también se espera la entrega del nuevo matadero municipal y que el parque litoral María Montez presenta deterioro.",
-    "slug": "2027-01-01-barahona-espera-conclusion-de-obras-clave-en-2027-segun-medio-local"
+    "lastViolations": []
   },
   {
     "id": "2027-01-01-87f4c2dc",
@@ -37,7 +93,7 @@
     "updatedAt": "2027-01-01T18:26:37.522Z",
     "category": "Sucesos",
     "status": "pending",
-    "attempts": 1,
+    "attempts": 2,
     "sensitive": false,
     "place": "Barahona",
     "sources": [
@@ -55,6 +111,7 @@
   },
   {
     "id": "2027-01-01-6f1a62d2",
+    "slug": "2027-01-01-barahona-cierra-2026-con-operativo-social-fiestas-y-repunte-comercial",
     "createdAt": "2027-01-01T18:26:37.522Z",
     "publishedAt": "2027-01-01T16:46:52.000Z",
     "updatedAt": "2027-01-01T18:26:37.522Z",
@@ -63,6 +120,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Barahona cierra 2026 con operativo social, fiestas y repunte comercial",
+    "summary": "Instituciones estatales, ayuntamientos, legisladores, partidos y el sector privado realizaron en diciembre un amplio operativo de asistencia social en Barahona, según Diario Digital Barahona. Los ayuntamientos desplegaron la \"Brisita Navideña\" con insumos de la DASAC y fondos propios, mientras los legisladores distribuyeron dádivas. El comercio local reportó mayor movilidad de clientes y ventas, aunque un segmento empresarial se quejó por la competencia foránea.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -79,13 +138,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2027/01/despliegue-social-algarabia-popular-y.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Barahona cierra 2026 con operativo social, fiestas y repunte comercial",
-    "summary": "Instituciones estatales, ayuntamientos, legisladores, partidos y el sector privado realizaron en diciembre un amplio operativo de asistencia social en Barahona, según Diario Digital Barahona. Los ayuntamientos desplegaron la \"Brisita Navideña\" con insumos de la DASAC y fondos propios, mientras los legisladores distribuyeron dádivas. El comercio local reportó mayor movilidad de clientes y ventas, aunque un segmento empresarial se quejó por la competencia foránea.",
-    "slug": "2027-01-01-barahona-cierra-2026-con-operativo-social-fiestas-y-repunte-comercial"
+    "lastViolations": []
   },
   {
     "id": "2027-01-01-22dfc2c3",
+    "slug": "2027-01-01-barahona-recibe-el-2027-con-celebraciones-y-fuegos-artificiales",
     "createdAt": "2027-01-01T18:26:37.522Z",
     "publishedAt": "2027-01-01T16:17:39.000Z",
     "updatedAt": "2027-01-01T18:26:37.522Z",
@@ -94,6 +151,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Barahona recibe el 2027 con celebraciones y fuegos artificiales",
+    "summary": "Barahona celebró la llegada del 2027 con reuniones familiares, actividad comercial nocturna y fuegos artificiales, según Diario Digital Barahona. El Malecón fue el principal punto de encuentro durante la madrugada, mientras discotecas y restaurantes operaron a plena capacidad. Los ciudadanos manifestaron expectativas de empleo, dinamización económica y proyectos públicos y privados.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -110,13 +169,11 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2027/01/barahona-disfruto-en-grande-los.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Barahona recibe el 2027 con celebraciones y fuegos artificiales",
-    "summary": "Barahona celebró la llegada del 2027 con reuniones familiares, actividad comercial nocturna y fuegos artificiales, según Diario Digital Barahona. El Malecón fue el principal punto de encuentro durante la madrugada, mientras discotecas y restaurantes operaron a plena capacidad. Los ciudadanos manifestaron expectativas de empleo, dinamización económica y proyectos públicos y privados.",
-    "slug": "2027-01-01-barahona-recibe-el-2027-con-celebraciones-y-fuegos-artificiales"
+    "lastViolations": []
   },
   {
     "id": "2027-01-01-81f274b9",
+    "slug": "2027-01-01-reportan-enfrentamientos-en-el-malecon-de-barahona-durante",
     "createdAt": "2027-01-01T18:26:37.522Z",
     "publishedAt": "2027-01-01T14:52:44.000Z",
     "updatedAt": "2027-01-01T18:26:37.522Z",
@@ -125,6 +182,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Bahoruco",
+    "headline": "Reportan enfrentamientos en el Malecón de Barahona durante festividades de fin de año",
+    "summary": "El Malecón de Barahona, habilitado como espacio peatonal por la Dirección Regional Sur de la Policía Nacional, registró enfrentamientos la noche del jueves durante las celebraciones de fin de año, según La Lupa del Sur. El origen del conflicto no había sido establecido. El Hospital Regional Docente Universitario Jaime Mota reportó pocas incidencias, sin fallecidos ni casos graves. La Defensa Civil desplegó voluntarios en puntos estratégicos de Barahona.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -141,9 +200,6 @@
       "articleUrl": "https://lalupadelsur.com/2027/01/01/enfrentamientos-malecon-barahona-ano-nuevo/"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Reportan enfrentamientos en el Malecón de Barahona durante festividades de fin de año",
-    "summary": "El Malecón de Barahona, habilitado como espacio peatonal por la Dirección Regional Sur de la Policía Nacional, registró enfrentamientos la noche del jueves durante las celebraciones de fin de año, según La Lupa del Sur. El origen del conflicto no había sido establecido. El Hospital Regional Docente Universitario Jaime Mota reportó pocas incidencias, sin fallecidos ni casos graves. La Defensa Civil desplegó voluntarios en puntos estratégicos de Barahona.",
-    "slug": "2027-01-01-reportan-enfrentamientos-en-el-malecon-de-barahona-durante"
+    "lastViolations": []
   }
 ]
