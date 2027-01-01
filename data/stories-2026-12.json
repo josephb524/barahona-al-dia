@@ -1,6 +1,7 @@
 [
   {
     "id": "2026-12-31-9c3cfa0f",
+    "slug": "2026-12-31-policia-habilita-el-malecon-de-barahona-como-peatonal-por-ano-nuevo",
     "createdAt": "2026-12-31T21:47:24.008Z",
     "publishedAt": "2026-12-31T17:15:21.000Z",
     "updatedAt": "2026-12-31T21:47:24.008Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Policía habilita el Malecón de Barahona como peatonal por Año Nuevo",
+    "summary": "La Dirección Regional Sur de la Policía Nacional informó que el Malecón de Barahona será espacio exclusivamente peatonal desde las 4:00 de la tarde del jueves 31 de diciembre y durante el viernes 1 de enero. La institución prohibirá la circulación y el estacionamiento de vehículos en el tramo intervenido, y estableció las calles José Francisco Peña Gómez y Nuestra Señora del Rosario como rutas alternas, según una nota de prensa.",
     "sources": [
       {
         "outlet": "La Lupa del Sur",
@@ -20,10 +23,7 @@
       }
     ],
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Policía habilita el Malecón de Barahona como peatonal por Año Nuevo",
-    "summary": "La Dirección Regional Sur de la Policía Nacional informó que el Malecón de Barahona será espacio exclusivamente peatonal desde las 4:00 de la tarde del jueves 31 de diciembre y durante el viernes 1 de enero. La institución prohibirá la circulación y el estacionamiento de vehículos en el tramo intervenido, y estableció las calles José Francisco Peña Gómez y Nuestra Señora del Rosario como rutas alternas, según una nota de prensa.",
-    "slug": "2026-12-31-policia-habilita-el-malecon-de-barahona-como-peatonal-por-ano-nuevo"
+    "lastViolations": []
   },
   {
     "id": "2026-12-31-d5301e2c",
