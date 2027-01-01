@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-31-defed789",
+    "createdAt": "2027-01-01T10:08:15.736Z",
+    "publishedAt": "2026-12-31T23:34:00.000Z",
+    "updatedAt": "2027-01-01T10:08:15.736Z",
+    "category": "Sucesos",
+    "status": "guard_failed",
+    "attempts": 0,
+    "sensitive": false,
+    "place": "Quita Coraza",
+    "sources": [
+      {
+        "outlet": "Diario Libre",
+        "title": "Joven muere en accidente de tránsito en Barahona",
+        "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/joven-muere-en-accidente-de-transito-en-barahona/3763448",
+        "publishedAt": "2026-12-31T23:34:00.000Z",
+        "feedId": "diariolibre",
+        "mode": "filter"
+      }
+    ],
+    "image": {
+      "url": "https://resources.diariolibre.com/images/2024/03/04/accidente-de-transito-fatal-en-la-autopista-del-coral-focus-0-0-400-300.jpg",
+      "outlet": "Diario Libre",
+      "articleUrl": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/joven-muere-en-accidente-de-transito-en-barahona/3763448"
+    },
+    "needsResummary": false,
+    "lastViolations": [
+      "copy"
+    ]
+  },
+  {
     "id": "2026-12-31-9c3cfa0f",
     "slug": "2026-12-31-policia-habilita-el-malecon-de-barahona-como-peatonal-por-ano-nuevo",
     "createdAt": "2026-12-31T21:47:24.008Z",

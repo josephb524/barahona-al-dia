@@ -1524,7 +1524,10 @@
     "https://www.diariolibre.com/actualidad/nacional/2026/12/31/embajada-de-ee-uu-en-rd-alerta-sobre-seguridad-en-cuba/3763355": "2027-01-01T02:35:05.024Z",
     "https://www.diariolibre.com/actualidad/nacional/2026/12/31/defensa-civil-incorpora-privados-libertad-al-operativo-navideno/3763325": "2027-01-01T02:35:05.024Z",
     "https://www.diariolibre.com/actualidad/nacional/2026/12/31/familiares-piden-pena-maxima-por-asesinato-de-fiordaliza-disla/3763303": "2027-01-01T02:35:05.024Z",
-    "https://www.diariolibre.com/actualidad/sucesos/2026/12/31/intoxicacion-alcoholica-menores-en-operativo-prevencion-por-la-vida-36/3763146": "2027-01-01T02:35:05.024Z"
+    "https://www.diariolibre.com/actualidad/sucesos/2026/12/31/intoxicacion-alcoholica-menores-en-operativo-prevencion-por-la-vida-36/3763146": "2027-01-01T02:35:05.024Z",
+    "https://www.diariolibre.com/actualidad/justicia/2027/01/01/tc-confirma-reintegro-de-jueza-destituida-por-comunicarse-con-abogado/3763187": "2027-01-01T10:08:15.736Z",
+    "https://lalupadelsur.com/2027/01/01/dominicanos-reciben-2027/": "2027-01-01T10:08:15.736Z",
+    "https://www.diariolibre.com/actualidad/nacional/2026/12/31/joven-muere-en-accidente-de-transito-en-barahona/3763448": "2027-01-01T10:08:15.736Z"
   },
   "spend": {
     "2026-12-04": 0.005868,
@@ -1554,7 +1557,8 @@
     "2026-12-28": 0.002821,
     "2026-12-29": 0.003576,
     "2026-12-30": 0.002873,
-    "2026-12-31": 0.003002
+    "2026-12-31": 0.003002,
+    "2027-01-01": 0.000476
   },
   "health": {
     "status": "ok",
