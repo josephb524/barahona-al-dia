@@ -1,6 +1,7 @@
 [
   {
     "id": "2027-01-01-d28274c7",
+    "slug": "2027-01-01-comercio-de-barahona-enfrenta-contraccion-por-cadenas-foraneas-y",
     "createdAt": "2027-01-01T23:59:43.905Z",
     "publishedAt": "2027-01-01T23:27:23.000Z",
     "updatedAt": "2027-01-01T23:59:43.905Z",
@@ -9,6 +10,8 @@
     "attempts": 0,
     "sensitive": false,
     "place": "Barahona",
+    "headline": "Comercio de Barahona enfrenta contracción por cadenas foráneas y evalúa financiamiento",
+    "summary": "La incursión de conglomerados comerciales foráneos ha provocado una severa contracción en las ventas de los establecimientos locales de Barahona, según Diario Digital Barahona. Los comerciantes han solicitado préstamos con condiciones blandas y respaldo gubernamental, cuyo desembolso se proyecta para 2027. El sector analiza entre mantener la competencia frontal o reorientarse hacia nuevos nichos de mercado.",
     "sources": [
       {
         "outlet": "Diario Digital Barahona",
@@ -25,10 +28,7 @@
       "articleUrl": "https://diariodigitalbarahona.blogspot.com/2027/01/quo-vadis-negocios-comercio-de-barahona.html"
     },
     "needsResummary": false,
-    "lastViolations": [],
-    "headline": "Comercio de Barahona enfrenta contracción por cadenas foráneas y evalúa financiamiento",
-    "summary": "La incursión de conglomerados comerciales foráneos ha provocado una severa contracción en las ventas de los establecimientos locales de Barahona, según Diario Digital Barahona. Los comerciantes han solicitado préstamos con condiciones blandas y respaldo gubernamental, cuyo desembolso se proyecta para 2027. El sector analiza entre mantener la competencia frontal o reorientarse hacia nuevos nichos de mercado.",
-    "slug": "2027-01-01-comercio-de-barahona-enfrenta-contraccion-por-cadenas-foraneas-y"
+    "lastViolations": []
   },
   {
     "id": "2027-01-01-d7207d4a",
@@ -92,8 +92,8 @@
     "publishedAt": "2027-01-01T17:17:19.000Z",
     "updatedAt": "2027-01-01T18:26:37.522Z",
     "category": "Sucesos",
-    "status": "pending",
-    "attempts": 2,
+    "status": "gave_up",
+    "attempts": 3,
     "sensitive": false,
     "place": "Barahona",
     "sources": [
